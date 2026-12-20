@@ -1,0 +1,3264 @@
+
+<!doctype html>
+<html lang="vi" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Game design wiki of Ocean Restaurant">
+      
+      
+      
+        <link rel="canonical" href="https://whoohoo-game.github.io/ocean-restaurant-wiki/gdd/lamp-colour-reveal/">
+      
+      
+        <link rel="prev" href="../diver-movement/">
+      
+      
+        <link rel="next" href="../oxygen-bag/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>Lamp & Colour Reveal - Ocean Restaurant</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Be+Vietnam+Pro:300,300i,400,400i,700,700i%7CJetBrains+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Be Vietnam Pro";--md-code-font:"JetBrains Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../wiki/theme.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  <!-- The wiki is public but should not show up in search engines. -->
+  <meta name="robots" content="noindex, nofollow">
+
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#lamp-colour-reveal" class="md-skip">
+          Bỏ qua
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Đầu trang">
+    <a href="../.." title="Ocean Restaurant" class="md-header__button md-logo" aria-label="Ocean Restaurant" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Ocean Restaurant
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Lamp &amp; Colour Reveal
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Tìm kiếm" placeholder="Tìm kiếm" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Tìm kiếm">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Xoá" aria-label="Xoá" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/Whoohoo-Game/ocean-restaurant" title="Xem mã nguồn" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Whoohoo-Game/ocean-restaurant
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Trang chủ
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../species/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Loài và món
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../needs-update/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Cần cập nhật (4)
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../game-concept/" class="md-tabs__link">
+          
+  
+  
+  Nền tảng
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../diver-movement/" class="md-tabs__link">
+          
+  
+  
+  Dưới nước
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../idle-restaurant/" class="md-tabs__link">
+          
+  
+  
+  Trên tàu
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../hud-menus/" class="md-tabs__link">
+          
+  
+  
+  Giao diện và âm thanh
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../art/art-bible/" class="md-tabs__link">
+          
+  
+  
+  Art
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../gdd-cross-review-2026-12-16/" class="md-tabs__link">
+          
+  
+  
+  Nội bộ
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Thanh điều hướng" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Ocean Restaurant" class="md-nav__button md-logo" aria-label="Ocean Restaurant" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Ocean Restaurant
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/Whoohoo-Game/ocean-restaurant" title="Xem mã nguồn" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Whoohoo-Game/ocean-restaurant
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Trang chủ
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Loài và món
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../needs-update/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cần cập nhật (4)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Nền tảng
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Nền tảng
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../game-concept/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Game Concept: Ocean Restaurant
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../systems-index/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Systems Index: Ocean Restaurant
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../game-flow/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Game Flow
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../species-dish-database/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Species &amp; Dish Database
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../save-offline-time/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Save &amp; Offline Time
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Dưới nước
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Dưới nước
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../diver-movement/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Diver Movement &amp; One-Finger Controls
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lamp &amp; Colour Reveal
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lamp &amp; Colour Reveal
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Mục lục">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Mục lục
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#summary" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Summary
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#overview" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Overview
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#detailed-design" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Detailed Design
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Detailed Design">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#core-rules" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Core Rules
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#states-and-transitions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        States and Transitions
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#interactions-with-other-systems" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Interactions with Other Systems
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#formulas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Formulas
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Formulas">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#co-en" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cỡ đèn
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#o-hien-mau-tai-mot-iem" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Độ hiện màu tại một điểm
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#mau-cuoi-cung" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Màu cuối cùng
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#anh-sang-tren-nuoc" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ánh sáng trên nước
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#chan-cau-hinh-sai" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Chặn cấu hình sai
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#cac-so-khac-trong-file-cau-hinh" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Các số khác trong file cấu hình
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#edge-cases" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Edge Cases
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#dependencies" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dependencies
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cross-references" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cross-References
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#acceptance-criteria" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Acceptance Criteria
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#open-questions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Open Questions
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#trong-game" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Trong game
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../oxygen-bag/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Oxygen &amp; Bag
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../creature-behaviour/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Creature Behaviour
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../hunting-tools/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Hunting Tools
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../dive-generation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Dive Generation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../rare-events/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Rare Events
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Trên tàu
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Trên tàu
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../idle-restaurant/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Idle Restaurant
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../meat-storage/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Meat Storage
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../recipe-book/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Recipes &amp; Recipe Book
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../upgrades/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Upgrades
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../special-guests/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Special Guests
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Giao diện và âm thanh
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Giao diện và âm thanh
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../hud-menus/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HUD &amp; Menus
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../audio-haptics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Audio &amp; Haptics
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../accessibility-requirements/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Accessibility Requirements
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ux/interaction-patterns/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Interaction Pattern Library
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ux/hud/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HUD Design
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ux/bag-choice/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UX Spec: Bag Choice (bag-full panel)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ux/haul/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UX Spec: Haul (after-dive results)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ux/hold/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UX Spec: Hold (packing screen)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ux/meat-store/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UX Spec: Meat Store (ship panel)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ux/pause/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UX Spec: Pause (dive pause menu)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ux/ship/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UX Spec: Ship (main ship screen)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8" >
+        
+          
+          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Art
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Art
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../art/art-bible/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Art Bible: Ocean Restaurant
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../assets/asset-manifest/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Asset Manifest
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../assets/entity-inventory/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Visual Entity &amp; Screen Inventory
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../assets/specs/characters-assets/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Asset Specs — System: Characters
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../assets/specs/creatures-assets/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Asset Specs — System: Creatures
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../assets/specs/environment-assets/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Asset Specs — System: Environment &amp; VFX
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../assets/specs/ship-assets/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Asset Specs — System: Ship
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../assets/specs/ui-assets/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Asset Specs — System: UI
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_9" >
+        
+          
+          <label class="md-nav__link" for="__nav_9" id="__nav_9_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Nội bộ
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_9_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_9">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Nội bộ
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../gdd-cross-review-2026-12-16/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Review chéo các GDD
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../gdd-cross-review-2026-12-16-r2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Review chéo GDD lần 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../gdd-cross-review-2026-12-16-r3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Review chéo GDD lần 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reviews/meat-storage-review-log/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Review Log — Meat Storage
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Mục lục">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Mục lục
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#summary" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Summary
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#overview" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Overview
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#detailed-design" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Detailed Design
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Detailed Design">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#core-rules" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Core Rules
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#states-and-transitions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        States and Transitions
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#interactions-with-other-systems" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Interactions with Other Systems
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#formulas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Formulas
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Formulas">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#co-en" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cỡ đèn
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#o-hien-mau-tai-mot-iem" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Độ hiện màu tại một điểm
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#mau-cuoi-cung" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Màu cuối cùng
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#anh-sang-tren-nuoc" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ánh sáng trên nước
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#chan-cau-hinh-sai" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Chặn cấu hình sai
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#cac-so-khac-trong-file-cau-hinh" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Các số khác trong file cấu hình
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#edge-cases" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Edge Cases
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#dependencies" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dependencies
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cross-references" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cross-References
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#acceptance-criteria" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Acceptance Criteria
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#open-questions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Open Questions
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#trong-game" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Trong game
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+    <a href="https://github.com/Whoohoo-Game/ocean-restaurant/edit/main/design/gdd/lamp-colour-reveal.md" title="Chỉnh sửa" class="md-content__button md-icon" rel="edit">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20.71 7.04c.39-.39.39-1.04 0-1.41l-2.34-2.34c-.37-.39-1.02-.39-1.41 0l-1.84 1.83 3.75 3.75M3 17.25V21h3.75L17.81 9.93l-3.75-3.75z"/></svg>
+    </a>
+  
+  
+
+
+<h1 id="lamp-colour-reveal">Lamp &amp; Colour Reveal<a class="headerlink" href="#lamp-colour-reveal" title="Permanent link">&para;</a></h1>
+<aside class="wk-infobox"><div class="wk-ib-head"><img class="wk-sprite" src="../../art/Ship/Decks/ship_lamp_big.png" alt="" width="16" height="24" loading="lazy"><span class="wk-px">Lamp &amp; Colour Reveal</span></div><img class="wk-shot" src="../../shots/05-middle-lamp-reveal.png" alt="05-middle-lamp-reveal" loading="lazy"><div class="wk-ib-status"><span class="wk-chip wk-chip-designed">Designed</span></div><dl class="wk-facts"><dt>Creative Director Review (CD-GDD-ALIGN)</dt><dd>SKIPPED 2026-12-16 — lean mode</dd><dt>Author</dt><dd>người làm + Claude</dd><dt>Last Updated</dt><dd>2026-12-17</dd><dt>Last Verified</dt><dd>2026-12-16</dd><dt>Implements Pillar</dt><dd>Pillar 1 (Biển luôn có điều bất ngờ), Pillar 4 (Nhìn thấy mình lớn lên)</dd></dl><a class="wk-edit" href="https://github.com/Whoohoo-Game/ocean-restaurant/edit/main/design/gdd/lamp-colour-reveal.md">Sửa trang này trên GitHub</a></aside>
+
+<div class="wk-alert wk-alert-stale"><div class="wk-alert-title">Có thể đã cũ: code của hệ này đổi 1 lần từ khi trang được sửa lần cuối</div><ul class="wk-commits"><li><a href="https://github.com/Whoohoo-Game/ocean-restaurant/commit/c872b9bd43ffbacb3b6a5757d6c73ba40926bd68"><code>c872b9b</code></a> <span class="wk-dim">2026-12-18</span> feat: seat ferry diners, run the Silver Run shoal, save forced rare and lamp quality, polish the HUD</li></ul><div class="wk-note">Xem các thay đổi trên rồi sửa GDD nếu mechanic đã khác. GDD vẫn đúng thì chỉ cần cập nhật dòng <code>Last Verified</code> và commit: banner sẽ tự tắt.</div></div>
+
+<h2 id="summary">Summary<a class="headerlink" href="#summary" title="Permanent link">&para;</a></h2>
+<p>Dưới nước, mọi sinh vật chỉ là bóng cho tới khi quầng đèn của người lặn chạm vào và làm hiện màu thật. Người chơi
+thấy một cái bóng, đoán, rồi bơi lại gần để biết. Nâng cấp đèn làm vùng có màu rộng hơn.</p>
+<blockquote>
+<p><strong>Quick reference</strong> — Layer: <code>Core</code> · Priority: <code>MVP</code> · Key deps: <code>Diver Movement &amp; One-Finger Controls</code></p>
+</blockquote>
+<h2 id="overview">Overview<a class="headerlink" href="#overview" title="Permanent link">&para;</a></h2>
+<p>Hệ thống này quyết định mỗi điểm trong cảnh lặn hiện bao nhiêu màu thật, và vẽ quầng sáng lên nước. Người chơi không
+điều khiển đèn riêng: đèn đi theo người lặn, nên bơi lại gần chính là rọi. Đèn chỉ ảnh hưởng tới thứ nhìn thấy; nó
+không chặn việc bắn, không làm cá bỏ chạy và không mở gì trong sổ công thức. Nếu thiếu nó, biển chỉ còn là một cảnh đủ
+màu như mọi game khác, và mất luật hình ảnh riêng của game.</p>
+<h2 id="detailed-design">Detailed Design<a class="headerlink" href="#detailed-design" title="Permanent link">&para;</a></h2>
+<h3 id="core-rules">Core Rules<a class="headerlink" href="#core-rules" title="Permanent link">&para;</a></h3>
+<p><strong>Cái gì theo luật đèn</strong></p>
+<ol>
+<li>Sinh vật, vật nguy hiểm và địa hình đặc ở lớp chơi theo luật đèn: ngoài đèn là bóng, trong đèn là màu thật.</li>
+<li>Những thứ sau luôn đủ màu: người lặn, lao, lưới, dây lao, dây phao, dây kéo, bọt khí và HUD. Đây là những thứ người
+   chơi cần thấy ngay.</li>
+<li>Nước và địa hình xa không theo luật đèn. Đèn chỉ cộng thêm ánh sáng lên nước, không bao giờ làm nước tối đi.</li>
+<li>Viền Mực của mọi sprite giữ nguyên màu, ở trong và ngoài đèn. San hô đỏ gần như chìm vào nước được rọi ở tầng giữa
+   và sâu, nên vật nguy hiểm đọc được nhờ viền và góc nhọn, không nhờ màu.</li>
+</ol>
+<p><strong>Quầng đèn</strong></p>
+<ol>
+<li>Quầng là hình tròn, tâm lệch nhẹ về phía người lặn đang quay mặt. Giữa quầng hiện đủ màu, ra rìa phai mịn.</li>
+<li>Trong chuyến lặn đèn luôn bật, không tốn gì, người chơi không cần bật tắt. Cỡ đèn như nhau ở mọi độ sâu.</li>
+<li>Đèn đi xuyên qua địa hình và không tạo bóng đổ.</li>
+</ol>
+<p><strong>Màu hiện và phai</strong></p>
+<ol>
+<li>Phần sinh vật nằm trong quầng hiện màu ngay. Cá lớn bơi ngang rìa đèn thì chỉ phần trong đèn có màu.</li>
+<li>Khi con vật rời đèn, màu của nó phai dần về bóng, mất <code>afterglow_time</code> nếu phai từ đủ màu. Phần phai bắt đầu từ mức
+   màu ở chỗ ít được rọi nhất trên thân, nên cá mới chạm rìa đèn thì không phai mà về bóng ngay. Địa hình không có
+   phần phai.</li>
+<li>Cá lớn dài 56–72 px vượt ra ngoài phần giữa của đèn ban đầu, nên màu nhạt hơn ở đầu và đuôi và phai nhanh hơn. Nâng
+    cấp đèn hết thì cả con hiện đủ màu (Pillar 4). Ba điểm mẫu nằm ở đúng đầu, giữa và đuôi cá, không lùi vào trong thân
+    (Formulas, Màu cuối cùng).</li>
+<li>Ở tầng nông, bóng ngả nhẹ theo màu thật; ở tầng giữa và sâu, bóng là Mực hoàn toàn (art bible Mục 4.3).</li>
+</ol>
+<p><strong>Không ảnh hưởng tới luật chơi</strong></p>
+<ol>
+<li>Người chơi bắn được cả bóng chưa rọi. Rọi đèn giúp biết mình đang bắn gì, không phải điều kiện để bắn.</li>
+<li>Sinh vật không phản ứng với đèn.</li>
+<li>Sổ công thức chỉ ghi nhận loài khi <strong>bắt được</strong>. Rọi thấy mà chưa bắt thì trang vẫn là bóng đen.</li>
+<li>Lần đầu một con vật hiện quá nửa màu, hệ thống gửi tín hiệu <code>revealed</code> đúng một lần cho con đó, để âm thanh và
+    rung phản hồi.</li>
+</ol>
+<p><strong>Nước theo độ sâu</strong></p>
+<ol>
+<li>Màu nước chuyển mịn giữa ba tầng theo bảng ở art bible Mục 4.3. Không hiệu ứng nào được làm nước tối hơn mức "nền
+    tối nhất" của tầng đó.</li>
+</ol>
+<p><strong>Mức chất lượng</strong></p>
+<ol>
+<li>Có ba mức. Cỡ quầng, màu hiện và thời gian phai giống nhau ở cả ba, nên máy yếu không bị thiệt khi chơi.</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Mức</th>
+<th>Màu hiện</th>
+<th>Ánh sáng trên nước</th>
+<th>Hạt nước trong đèn</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>High</td>
+<td>Chuyển mịn</td>
+<td>Chuyển mịn</td>
+<td>Sáng lên</td>
+</tr>
+<tr>
+<td>Medium</td>
+<td>Chuyển mịn</td>
+<td>Chuyển mịn</td>
+<td>Không</td>
+</tr>
+<tr>
+<td>Low</td>
+<td>Chia 4 bậc</td>
+<td>Quầng vẽ sẵn</td>
+<td>Không</td>
+</tr>
+</tbody>
+</table>
+<ol>
+<li>Game bắt đầu ở High. Nếu thời gian khung hình trung bình vượt <code>frame_budget</code> trong 5 giây liền, chuyến lặn <strong>sau</strong>
+    hạ một mức. Không đổi giữa chuyến lặn và không tự tăng lại.</li>
+</ol>
+<h3 id="states-and-transitions">States and Transitions<a class="headerlink" href="#states-and-transitions" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Trạng thái</th>
+<th>Vào khi</th>
+<th>Ra khi</th>
+<th>Quầng đèn</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Normal</strong></td>
+<td>Bắt đầu lặn</td>
+<td>Hết chuyến lặn</td>
+<td>Tròn, cỡ bình thường</td>
+</tr>
+<tr>
+<td><strong>Breathing</strong></td>
+<td>Oxygen &amp; Bag báo oxy thấp</td>
+<td>Hết oxy thấp hoặc hết chuyến</td>
+<td>Nở ra rồi về cỡ bình thường, không bao giờ nhỏ hơn</td>
+</tr>
+<tr>
+<td><strong>Stretched</strong></td>
+<td>Hunting Tools báo giằng co</td>
+<td>Giằng co kết thúc</td>
+<td>Kéo dài từ người lặn tới con cá</td>
+</tr>
+<tr>
+<td><strong>Frozen</strong></td>
+<td>Tạm dừng, app vào nền, hoặc đang chọn đồ khi túi đầy</td>
+<td>Tiếp tục</td>
+<td>Đứng yên, màu không phai thêm</td>
+</tr>
+</tbody>
+</table>
+<p>Breathing và Stretched có thể cùng lúc: quầng vừa kéo dài vừa phập phồng. Trên tàu không có quầng này; đèn tàu theo
+art bible Mục 8.3.</p>
+<h3 id="interactions-with-other-systems">Interactions with Other Systems<a class="headerlink" href="#interactions-with-other-systems" title="Permanent link">&para;</a></h3>
+<p>Mọi hệ thống MVP trong bảng đã có thiết kế. Settings &amp; Accessibility thì chưa, nên dòng của nó là <strong>tạm thời</strong>.</p>
+<table>
+<thead>
+<tr>
+<th>Hệ thống</th>
+<th>Nhận vào</th>
+<th>Gửi ra</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Diver Movement &amp; One-Finger Controls</td>
+<td>Vị trí, hướng mặt</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Oxygen &amp; Bag</td>
+<td>Oxy thấp hay không</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Hunting Tools</td>
+<td>Giằng co bắt đầu, kết thúc, vị trí cá</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Creature Behaviour</td>
+<td>Vị trí, hình bao của từng sinh vật</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Upgrades</td>
+<td><code>lamp_radius_mult</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>Dive Generation</td>
+<td>Ranh giới ba tầng sâu</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Rare Events</td>
+<td>Vùng nước cần sáng lên sau bóng lạ; chỉ sáng nước, không hiện màu sinh vật</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Audio &amp; Haptics</td>
+<td>—</td>
+<td><code>revealed</code>, kèm loài và độ hiếm</td>
+</tr>
+<tr>
+<td>Settings &amp; Accessibility</td>
+<td>Giảm chuyển động</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<h2 id="formulas">Formulas<a class="headerlink" href="#formulas" title="Permanent link">&para;</a></h2>
+<div class="wk-registry"><div class="wk-label">Công thức trong registry · kéo thanh trượt để thử số</div><div class="wk-grid wk-grid-wide"><div class="wk-card wk-formula" data-name="lamp_radius" data-expr="lamp_radius_base * lamp_radius_mult * (1 + breathe_amp * (0.5 - 0.5 * cos(2 * pi * t / breathe_period)))" data-vars="[{&quot;name&quot;: &quot;lamp_radius_base&quot;, &quot;value&quot;: 48, &quot;unit&quot;: &quot;px&quot;, &quot;src&quot;: &quot;lamp_radius_base&quot;}, {&quot;name&quot;: &quot;lamp_radius_mult&quot;, &quot;value&quot;: 1.6, &quot;unit&quot;: &quot;multiplier&quot;, &quot;src&quot;: &quot;lamp_radius_mult_max&quot;}, {&quot;name&quot;: &quot;breathe_amp&quot;, &quot;value&quot;: null, &quot;unit&quot;: &quot;&quot;, &quot;src&quot;: &quot;&quot;}, {&quot;name&quot;: &quot;t&quot;, &quot;value&quot;: null, &quot;unit&quot;: &quot;&quot;, &quot;src&quot;: &quot;&quot;}, {&quot;name&quot;: &quot;breathe_period&quot;, &quot;value&quot;: null, &quot;unit&quot;: &quot;&quot;, &quot;src&quot;: &quot;&quot;}]" data-range="[36, 103.1]"><div class="wk-formula-name wk-px">lamp_radius</div><code class="wk-expr">lamp_radius_base * lamp_radius_mult * (1 + breathe_amp * (0.5 - 0.5 * cos(2 * pi * t / breathe_period)))</code><div class="wk-note">px on the 180 px wide base frame. Defaults give 48 to 76.8, 82.9 while breathing</div><div class="wk-note">Khoảng thiết kế: 36 – 103.1</div><div class="wk-play"></div></div></div><div class="wk-label">Hằng số trong registry</div><div class="wk-knobs"><div class="wk-knob"><span class="wk-knob-v wk-px">48</span><span class="wk-knob-u">px</span><code>lamp_radius_base</code></div><div class="wk-knob"><span class="wk-knob-v wk-px">1.6</span><span class="wk-knob-u">multiplier</span><code>lamp_radius_mult_max</code></div><div class="wk-knob"><span class="wk-knob-v wk-px">1.0</span><span class="wk-knob-u">seconds</span><code>afterglow_time</code></div></div></div>
+
+<p>Đơn vị <code>px</code> là pixel của khung hình gốc (cạnh ngắn 180 px), như <code>diver-movement.md</code>.</p>
+<h3 id="co-en">Cỡ đèn<a class="headerlink" href="#co-en" title="Permanent link">&para;</a></h3>
+<p>The <code>lamp_radius</code> formula is defined as:</p>
+<p><code>lamp_radius = lamp_radius_base × lamp_radius_mult × (1 + breathe_amp × (0.5 - 0.5 × cos(2π × t / breathe_period)))</code></p>
+<p>Ngoài trạng thái Breathing, <code>breathe_amp</code> là 0.</p>
+<table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Type</th>
+<th>Range</th>
+<th>Source</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>lamp_radius_base</td>
+<td>float</td>
+<td>36–56, mặc định 48 px</td>
+<td>data file</td>
+<td>Bán kính khi chưa nâng cấp</td>
+</tr>
+<tr>
+<td>lamp_radius_mult</td>
+<td>float</td>
+<td>1,0–1,6</td>
+<td>Upgrades</td>
+<td>Hệ số nâng cấp, mặc định 1,0</td>
+</tr>
+<tr>
+<td>breathe_amp</td>
+<td>float</td>
+<td>0–0,15, mặc định 0,08</td>
+<td>data file</td>
+<td>Độ phập phồng; bằng 0 khi bật giảm chuyển động</td>
+</tr>
+<tr>
+<td>breathe_period</td>
+<td>float</td>
+<td>1,2–3, mặc định 1,6 s</td>
+<td>data file</td>
+<td>Chậm hơn 1 lần mỗi giây, theo art bible Mục 7.4</td>
+</tr>
+<tr>
+<td>t</td>
+<td>float</td>
+<td>0 trở lên, s</td>
+<td>calculated</td>
+<td>Thời gian từ khi vào Breathing</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Output Range:</strong> 48 px lúc đầu, 76,8 px khi nâng cấp hết, tối đa 82,9 px khi phập phồng. Đường kính lớn nhất 165,9 px vẫn
+hẹp hơn màn hình 180 px, nên luôn còn vùng tối.
+<strong>Example:</strong> nâng cấp ×1,25, oxy bình thường → 48 × 1,25 = 60 px.</p>
+<h3 id="o-hien-mau-tai-mot-iem">Độ hiện màu tại một điểm<a class="headerlink" href="#o-hien-mau-tai-mot-iem" title="Permanent link">&para;</a></h3>
+<p>The <code>lamp_mask</code> formula is defined as:</p>
+<p><code>lamp_mask = 1 - smoothstep(core_ratio × lamp_radius, lamp_radius, dist)</code></p>
+<table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Type</th>
+<th>Range</th>
+<th>Source</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>dist</td>
+<td>float</td>
+<td>0 trở lên, px</td>
+<td>calculated</td>
+<td>Khoảng cách tới đoạn thẳng từ tâm đèn tới <code>stretch_end</code></td>
+</tr>
+<tr>
+<td>core_ratio</td>
+<td>float</td>
+<td>0,3–0,8, mặc định 0,5</td>
+<td>data file</td>
+<td>Phần giữa hiện đủ màu</td>
+</tr>
+<tr>
+<td>lamp_lead</td>
+<td>float</td>
+<td>0–16, mặc định 8 px</td>
+<td>data file</td>
+<td>Tâm đèn lệch theo hướng mặt, đổi mượt trong khoảng 0,15 s</td>
+</tr>
+<tr>
+<td>stretch_end</td>
+<td>vector</td>
+<td>—</td>
+<td>calculated</td>
+<td>Vị trí cá khi giằng co, cách tâm không quá <code>stretch_max</code>; lúc khác trùng tâm đèn</td>
+</tr>
+<tr>
+<td>stretch_max</td>
+<td>float</td>
+<td>40–120, mặc định 90 px</td>
+<td>data file</td>
+<td>Độ kéo dài tối đa</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Output Range:</strong> 1 ở giữa, 0 ở rìa trở ra. Ở mức Low, làm tròn tới bậc 0; 0,25; 0,5; 0,75 hoặc 1.
+<strong>Example:</strong> bán kính 48, điểm cách tâm 36 px → nửa đường từ 24 tới 48 → 0,5. Cách 20 px → 1. Cách 48 px → 0.</p>
+<h3 id="mau-cuoi-cung">Màu cuối cùng<a class="headerlink" href="#mau-cuoi-cung" title="Permanent link">&para;</a></h3>
+<p>The <code>reveal</code> formula is defined as:</p>
+<p><code>glow = max(min(lamp_mask tại các điểm mẫu), glow - dt / afterglow_time)</code></p>
+<p><code>reveal = max(lamp_mask, glow)</code></p>
+<p><code>color = silhouette + (true_color - silhouette) × reveal</code></p>
+<table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Type</th>
+<th>Range</th>
+<th>Source</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>điểm mẫu</td>
+<td>3 điểm</td>
+<td>đầu, giữa, đuôi</td>
+<td>Creature Behaviour</td>
+<td>Lấy giá trị nhỏ nhất, tức chỗ ít được rọi nhất</td>
+</tr>
+<tr>
+<td>glow</td>
+<td>float</td>
+<td>0–1</td>
+<td>calculated</td>
+<td>Một số cho mỗi sinh vật, bắt đầu bằng 0</td>
+</tr>
+<tr>
+<td>afterglow_time</td>
+<td>float</td>
+<td>0,3–2, mặc định 1,0 s</td>
+<td>data file</td>
+<td>Thời gian phai từ đủ màu về bóng</td>
+</tr>
+<tr>
+<td>dt</td>
+<td>float</td>
+<td>0–0,1 s</td>
+<td>calculated</td>
+<td>Như <code>diver-movement.md</code></td>
+</tr>
+<tr>
+<td>silhouette</td>
+<td>màu</td>
+<td>—</td>
+<td>art bible 4.3</td>
+<td>Mực; ở tầng nông ngả theo màu thật, không sáng hơn <code>#535353</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Output Range:</strong> 0 là bóng, 1 là màu thật.
+<strong>Example:</strong> cá nhỏ vào trọn đèn rồi bơi ra; sau 0,4 s, <code>glow</code> = 1 − 0,4 = 0,6, tức còn 60% màu.</p>
+<h3 id="anh-sang-tren-nuoc">Ánh sáng trên nước<a class="headerlink" href="#anh-sang-tren-nuoc" title="Permanent link">&para;</a></h3>
+<p>The <code>lit_water</code> formula is defined as:</p>
+<p><code>lit_water = 1 - (1 - water) × (1 - lamp_tint × lamp_mask × water_glow)</code></p>
+<table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Type</th>
+<th>Range</th>
+<th>Source</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>water</td>
+<td>màu</td>
+<td>—</td>
+<td>art bible 4.3</td>
+<td>Màu nước tại độ sâu đó</td>
+</tr>
+<tr>
+<td>lamp_tint</td>
+<td>màu</td>
+<td>hổ phách tới trắng ấm</td>
+<td>art bible 4.1, 4.2</td>
+<td><code>#F8B040</code> ở rìa, <code>#FFF6E0</code> ở giữa</td>
+</tr>
+<tr>
+<td>water_glow</td>
+<td>float</td>
+<td>0,15–0,45, mặc định 0,32</td>
+<td>data file</td>
+<td>Độ sáng thêm</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Output Range:</strong> không bao giờ tối hơn <code>water</code>.
+<strong>Đã kiểm tra bằng script:</strong> tương phản của Mực trên nước trong đèn thấp nhất là 10,28 (nông), 4,96 (giữa) và 3,18 (chỗ tối
+nhất của tầng sâu), bằng đúng lúc không có đèn, và tăng tới 6,00 ở giữa quầng tại tầng sâu. Công thức trộn thẳng màu
+hổ phách vào nước đã thử và bị loại, vì rìa đèn ngả xám đục.</p>
+<h3 id="chan-cau-hinh-sai">Chặn cấu hình sai<a class="headerlink" href="#chan-cau-hinh-sai" title="Permanent link">&para;</a></h3>
+<p>Giá trị ngoài khoảng bị đưa về mép gần nhất và ghi cảnh báo. Vì vậy <code>core_ratio</code> luôn nhỏ hơn 1, còn <code>afterglow_time</code> và
+<code>breathe_period</code> luôn lớn hơn 0, nên không có phép chia cho 0.</p>
+<p><code>frame_budget</code> mặc định 16,6 ms (khoảng 16,6–33,3), theo mục tiêu 60 fps khi lặn ở art bible Mục 8.4.</p>
+<h3 id="cac-so-khac-trong-file-cau-hinh">Các số khác trong file cấu hình<a class="headerlink" href="#cac-so-khac-trong-file-cau-hinh" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Range</th>
+<th>Mặc định</th>
+<th>Tác dụng</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>measure_bucket (đặt khi làm, chưa qua thiết kế)</td>
+<td>0,1–2 s</td>
+<td>0,5</td>
+<td>Đo thời gian khung hình theo trung bình của mỗi đoạn dài chừng này, rồi mới so với <code>frame_budget</code></td>
+</tr>
+<tr>
+<td>shallow_bottom (đặt khi làm, chưa qua thiết kế)</td>
+<td>—</td>
+<td>400 px</td>
+<td>Độ sâu chia tầng nông cho phần trộn màu bóng, theo <code>dive-generation.md</code></td>
+</tr>
+<tr>
+<td>band_blend_width (đặt khi làm, chưa qua thiết kế)</td>
+<td>1–200 px</td>
+<td>80</td>
+<td>Đoạn độ sâu mà bóng đổi dần từ màu ngả của tầng nông sang Mực</td>
+</tr>
+</tbody>
+</table>
+<p><code>measure_bucket</code> và <code>band_blend_width</code> ngoài khoảng bị đưa về mép gần nhất và ghi cảnh báo. <code>shallow_bottom</code> không bị chặn.</p>
+<h2 id="edge-cases">Edge Cases<a class="headerlink" href="#edge-cases" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>Nếu sinh vật dài hơn đường kính đèn:</strong> chỉ phần trong đèn có màu, rời đèn là về bóng, không có phần phai. Loài MVP dài
+  nhất là 72 px, ngắn hơn đèn 96 px, nên chưa gặp.</li>
+<li><strong>Nếu người lặn đổi hướng liên tục:</strong> tâm đèn trượt mượt qua lại 16 px, không nhảy.</li>
+<li><strong>Nếu hai sinh vật chồng lên nhau:</strong> mỗi con có <code>glow</code> riêng; con đứng trước che con sau như sprite bình thường.</li>
+<li><strong>Nếu cá giằng co ở xa hơn <code>stretch_max</code>:</strong> quầng chỉ kéo tới <code>stretch_max</code>, phần còn lại của cá là bóng.</li>
+<li><strong>Nếu giằng co kết thúc:</strong> quầng co về hình tròn trong 0,3 giây, không tắt đột ngột.</li>
+<li><strong>Nếu oxy thấp và giằng co cùng lúc:</strong> cả hai hiệu ứng cùng áp dụng.</li>
+<li><strong>Nếu bật giảm chuyển động:</strong> quầng không phập phồng. Màu vẫn phai, vì đó là thông tin chứ không phải trang trí.</li>
+<li><strong>Nếu sinh vật bị bắt:</strong> nó hiện đủ màu cho tới khi vào túi, dù ở trong hay ngoài đèn.</li>
+<li><strong>Nếu sinh vật ra khỏi màn hình rồi quay lại:</strong> <code>glow</code> vẫn phai bình thường trong lúc đó.</li>
+<li><strong>Nếu sinh vật xuất hiện ngay trong đèn:</strong> hiện màu ngay và gửi <code>revealed</code>.</li>
+<li><strong>Nếu <code>lamp_radius_mult</code> ngoài 1,0–1,6:</strong> đưa về mép gần nhất và ghi cảnh báo.</li>
+<li><strong>Nếu mức Low vẫn không đạt <code>frame_budget</code>:</strong> giữ Low và ghi nhật ký. Không tắt luật đèn, vì game mất bản sắc.</li>
+<li><strong>Nếu khựng hình do tải cảnh lúc bắt đầu lặn:</strong> bỏ qua 3 giây đầu khi đo <code>frame_budget</code>.</li>
+</ul>
+<h2 id="dependencies">Dependencies<a class="headerlink" href="#dependencies" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Hệ thống</th>
+<th>Chiều</th>
+<th>Loại</th>
+<th>Giao diện</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Diver Movement &amp; One-Finger Controls</td>
+<td>Hệ thống này phụ thuộc vào</td>
+<td>Cứng</td>
+<td>Vị trí, hướng mặt</td>
+</tr>
+<tr>
+<td>Upgrades</td>
+<td>Phụ thuộc vào hệ thống này</td>
+<td>Cứng</td>
+<td>Đặt <code>lamp_radius_mult</code>; thiếu thì dùng 1,0</td>
+</tr>
+<tr>
+<td>Rare Events</td>
+<td>Phụ thuộc vào hệ thống này</td>
+<td>Cứng</td>
+<td>Yêu cầu làm sáng nước</td>
+</tr>
+<tr>
+<td>Creature Behaviour</td>
+<td>Cung cấp dữ liệu</td>
+<td>Mềm</td>
+<td>Sinh vật cần tô màu; thiếu thì chỉ rọi địa hình</td>
+</tr>
+<tr>
+<td>Oxygen &amp; Bag</td>
+<td>Cung cấp dữ liệu</td>
+<td>Mềm</td>
+<td>Oxy thấp; thiếu thì không phập phồng</td>
+</tr>
+<tr>
+<td>Hunting Tools</td>
+<td>Cung cấp dữ liệu</td>
+<td>Mềm</td>
+<td>Giằng co; thiếu thì quầng luôn tròn</td>
+</tr>
+<tr>
+<td>Dive Generation</td>
+<td>Cung cấp dữ liệu</td>
+<td>Mềm</td>
+<td>Ranh giới tầng; thiếu thì dùng màu tầng nông</td>
+</tr>
+<tr>
+<td>Audio &amp; Haptics</td>
+<td>Nghe tín hiệu</td>
+<td>Mềm</td>
+<td><code>revealed</code></td>
+</tr>
+<tr>
+<td>Settings &amp; Accessibility</td>
+<td>Đổi số của hệ thống này</td>
+<td>Mềm</td>
+<td>Giảm chuyển động</td>
+</tr>
+</tbody>
+</table>
+<h2 id="cross-references">Cross-References<a class="headerlink" href="#cross-references" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Tham chiếu</th>
+<th>Nguồn</th>
+<th>Dùng để</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Luật "pixel giữ hình, ánh đèn giữ màu"</td>
+<td><code>design/art/art-bible.md</code> Mục 1</td>
+<td>Toàn bộ hệ thống</td>
+</tr>
+<tr>
+<td>Quầng không thu nhỏ; không nháy nhanh</td>
+<td><code>design/art/art-bible.md</code> Mục 2.3</td>
+<td>Breathing</td>
+</tr>
+<tr>
+<td>Màu nước, bóng, tương phản 3:1</td>
+<td><code>design/art/art-bible.md</code> Mục 4.3</td>
+<td>Quy tắc 11, 16</td>
+</tr>
+<tr>
+<td>1 đèn thật khi lặn; 60 fps</td>
+<td><code>design/art/art-bible.md</code> Mục 8.3, 8.4</td>
+<td>Mức chất lượng</td>
+</tr>
+<tr>
+<td>Vị trí, hướng mặt, camera</td>
+<td><code>design/gdd/diver-movement.md</code></td>
+<td>Tâm đèn</td>
+</tr>
+<tr>
+<td><code>sprite_set</code>, <code>accent_color</code>, <code>rarity</code></td>
+<td><code>design/gdd/species-dish-database.md</code></td>
+<td>Màu thật, <code>revealed</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="acceptance-criteria">Acceptance Criteria<a class="headerlink" href="#acceptance-criteria" title="Permanent link">&para;</a></h2>
+<p><strong>Đo trên máy thật, làm đầu tiên</strong></p>
+<ul>
+<li><strong>AC-01</strong> (rủi ro chính): <strong>GIVEN</strong> một máy thuộc nhóm máy tham chiếu (ADR-0013 §1), mức Low, 1 mảnh bản đồ, 30 sinh
+  vật, 1 đèn lặn và 4 quầng vẽ sẵn, đo bằng <code>PerfProbe</code> theo ADR-0013 §4 (bỏ 3 giây đầu), <strong>WHEN</strong> chạy 10 phút, <strong>THEN</strong>
+  thời gian giữa hai khung hiển thị trung bình ≤ 16,6 ms và p95 ≤ 20 ms, tức ít nhất 95% khung đúng nhịp 60 Hz. Ghi lại
+  tên máy và graphics API. Nếu không đạt, đổi cách làm đèn trước khi vẽ nhiều hình.
+  <em>Vì sao không ghi "dưới 16,6 ms":</em> khi bật vsync, một khung đúng nhịp dài khoảng 16,67 ms, nên mốc cũ không đo được.</li>
+</ul>
+<p><strong>Test tự động</strong></p>
+<ul>
+<li><strong>AC-02</strong> (<code>lamp_radius</code>): <strong>GIVEN</strong> hệ số 1,0; 1,25; 1,6 và 3, <strong>WHEN</strong> tính, <strong>THEN</strong> bán kính là 48; 60; 76,8 và 76,8 px,
+  trường hợp cuối có cảnh báo.</li>
+<li><strong>AC-03</strong> (Breathing): <strong>GIVEN</strong> bán kính 48 và oxy thấp, <strong>WHEN</strong> theo dõi 10 giây, <strong>THEN</strong> bán kính luôn từ 48 tới 51,84
+  px; bật giảm chuyển động thì luôn là 48.</li>
+<li><strong>AC-04</strong> (<code>lamp_mask</code>): <strong>GIVEN</strong> bán kính 48, <strong>WHEN</strong> <code>dist</code> là 0; 24; 36; 48 và 100, <strong>THEN</strong> kết quả là 1; 1; 0,5; 0 và 0.</li>
+<li><strong>AC-05</strong> (quy tắc 8, 9): <strong>GIVEN</strong> cá nhỏ đủ màu vừa rời đèn, <strong>WHEN</strong> đo <code>glow</code>, <strong>THEN</strong> sau 0,5 giây là 0,5 và sau 1,0
+  giây là 0, sai số 0,04, ở cả 30, 60 và 120 fps.</li>
+<li><strong>AC-06</strong> (quy tắc 9, 10): <strong>GIVEN</strong> cá dài 72 px bơi ngang qua đúng tâm đèn ở 40 px/s, <strong>WHEN</strong> đo <code>glow</code> lớn nhất,
+  với điểm mẫu ở đúng đầu, giữa và đuôi (đầu và đuôi cách tâm cá 36 px), <strong>THEN</strong> được 0,5 với đèn 48 px và 1 với đèn
+  76,8 px, sai số 0,05; cá chỉ chạm rìa đèn rồi quay đi thì <code>glow</code> luôn là 0.</li>
+<li><strong>AC-07</strong> (quy tắc 12): <strong>GIVEN</strong> sinh vật có <code>reveal</code> bằng 0, <strong>WHEN</strong> chạm vào nó, <strong>THEN</strong> ý định bắn vẫn có mục tiêu.</li>
+<li><strong>AC-08</strong> (quy tắc 14): <strong>GIVEN</strong> rọi một loài mới 10 giây mà không bắt, <strong>WHEN</strong> về tàu, <strong>THEN</strong> tiến trình sổ công thức
+  không đổi.</li>
+<li><strong>AC-09</strong> (quy tắc 15): <strong>GIVEN</strong> một con vật ra vào đèn 5 lần, <strong>WHEN</strong> đếm, <strong>THEN</strong> có đúng một tín hiệu <code>revealed</code>.</li>
+<li><strong>AC-10</strong> (quy tắc 18): <strong>GIVEN</strong> khung hình trung bình 20 ms trong 6 giây ở High, <strong>WHEN</strong> chuyến lặn đó tiếp tục, <strong>THEN</strong>
+  mức vẫn là High; chuyến sau là Medium.</li>
+<li><strong>AC-11</strong> (Frozen): <strong>GIVEN</strong> <code>glow</code> là 0,6, <strong>WHEN</strong> tạm dừng 30 giây rồi tiếp tục, <strong>THEN</strong> <code>glow</code> vẫn là 0,6.</li>
+<li><strong>AC-12</strong> (liên hệ thống): <strong>GIVEN</strong> người lặn bơi sang phải, <strong>WHEN</strong> đổi sang trái, <strong>THEN</strong> tâm đèn đi từ +8 tới −8 px so với
+  người lặn, không khung hình nào dịch quá 4 px ở 60 fps.</li>
+</ul>
+<p><strong>Ảnh chụp</strong></p>
+<ul>
+<li><strong>AC-13</strong> (quy tắc 16): <strong>GIVEN</strong> ảnh chụp ở ba tầng, có và không có đèn, <strong>WHEN</strong> đo, <strong>THEN</strong> bóng sinh vật tương phản ít
+  nhất 3:1 với nước quanh nó ở mọi điểm.</li>
+<li><strong>AC-14</strong> (quy tắc 4): <strong>GIVEN</strong> vật nguy hiểm trong đèn ở tầng sâu, <strong>WHEN</strong> chuyển ảnh sang thang xám, <strong>THEN</strong> 5 trên 5 người
+  chỉ ra được nó.</li>
+<li><strong>AC-15</strong> (quy tắc 17): <strong>GIVEN</strong> cùng một cảnh ở High và Low, <strong>WHEN</strong> đặt cạnh nhau, <strong>THEN</strong> cùng những sinh vật đó có màu.</li>
+<li><strong>AC-16</strong> (Pillar 4): <strong>GIVEN</strong> ảnh trước và sau một mốc nâng cấp đèn, <strong>WHEN</strong> xem cạnh nhau, <strong>THEN</strong> 4 trên 5 người chỉ đúng
+  ảnh đã nâng cấp.</li>
+</ul>
+<h2 id="open-questions">Open Questions<a class="headerlink" href="#open-questions" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Câu hỏi</th>
+<th>Ai quyết</th>
+<th>Khi nào</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cách làm: tính màu ngay trong shader của sprite, dùng light mask độ phân giải thấp, hay Light 2D với material riêng?</td>
+<td>ADR, <code>/architecture-decision</code></td>
+<td><strong>Đã quyết (ADR-0001):</strong> tính màu trong shader sprite (Unlit Shader Graph) với biến shader toàn cục; không dùng Light 2D khi lặn</td>
+</tr>
+<tr>
+<td>Rìa hổ phách gần như mất trên nước xanh ở ảnh thử. Giữ như vậy, hay vẽ thêm một vòng hổ phách mảnh?</td>
+<td>Người làm</td>
+<td>Khi có bản chạy được</td>
+</tr>
+<tr>
+<td>Trắng ngọc của <img class="wk-sprite wk-inl" src="../../art/Dive/Creatures/fish_hollowsunfish.png" alt="" width="16" height="16" loading="lazy">Hollow Sunfish có lẫn vào giữa quầng đèn không?</td>
+<td>Người làm</td>
+<td>Khi vẽ <code>hollow_sunfish</code></td>
+</tr>
+<tr>
+<td>Máy Android yếu dùng để đo là máy nào?</td>
+<td>Người làm</td>
+<td><strong>Đã quyết (ADR-0013 §1):</strong> nhóm máy tham chiếu (3 GB RAM, Mali-G52 MC2 / Adreno 610, 720 × 1600); máy nào thuộc nhóm cũng dùng được, ghi tên máy mỗi lần đo</td>
+</tr>
+</tbody>
+</table>
+<h2 id="trong-game">Trong game<a class="headerlink" href="#trong-game" title="Permanent link">&para;</a></h2>
+<div class="wk-gallery"><a class="wk-shot-link" href="../../shots/05-middle-lamp-reveal.png"><img class="wk-shot" src="../../shots/05-middle-lamp-reveal.png" alt="05-middle-lamp-reveal" loading="lazy"></a><a class="wk-shot-link" href="../../shots/16-diving-deep.png"><img class="wk-shot" src="../../shots/16-diving-deep.png" alt="16-diving-deep" loading="lazy"></a></div>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Trở lại mục lục
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Chân trang" >
+        
+          
+          <a href="../diver-movement/" class="md-footer__link md-footer__link--prev" aria-label="Trước: Diver Movement &amp;amp; One-Finger Controls">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Trước
+              </span>
+              <div class="md-ellipsis">
+                Diver Movement &amp; One-Finger Controls
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../oxygen-bag/" class="md-footer__link md-footer__link--next" aria-label="Sau: Oxygen &amp;amp; Bag">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Sau
+              </span>
+              <div class="md-ellipsis">
+                Oxygen &amp; Bag
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.sections", "navigation.top", "navigation.footer", "toc.follow", "search.highlight", "search.suggest", "content.action.edit", "content.code.copy"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u0110\u00e3 sao ch\u00e9p", "clipboard.copy": "Sao ch\u00e9p v\u00e0o b\u1ed9 nh\u1edb t\u1ea1m", "search.result.more.one": "1 t\u1eeb kh\u00e1c trong trang", "search.result.more.other": "# t\u1eeb kh\u00e1c trong trang", "search.result.none": "Kh\u00f4ng t\u00ecm th\u1ea5y t\u00e0i li\u1ec7u li\u00ean quan", "search.result.one": "1 t\u00e0i li\u1ec7u li\u00ean quan", "search.result.other": "# t\u00e0i li\u1ec7u li\u00ean quan", "search.result.placeholder": "Nh\u1eadp \u0111\u1ec3 b\u1eaft \u0111\u1ea7u t\u00ecm ki\u1ebfm", "search.result.term.missing": "Kh\u00f4ng", "select.version": "Ch\u1ecdn phi\u00ean b\u1ea3n"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../../wiki/playground.js"></script>
+      
+    
+  </body>
+</html>

@@ -1,0 +1,3122 @@
+
+<!doctype html>
+<html lang="vi" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Game design wiki of Ocean Restaurant">
+      
+      
+      
+        <link rel="canonical" href="https://whoohoo-game.github.io/ocean-restaurant-wiki/assets/specs/ui-assets/">
+      
+      
+        <link rel="prev" href="../ship-assets/">
+      
+      
+        <link rel="next" href="../../../gdd/gdd-cross-review-2026-12-16/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>Asset Specs — System: UI - Ocean Restaurant</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Be+Vietnam+Pro:300,300i,400,400i,700,700i%7CJetBrains+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Be Vietnam Pro";--md-code-font:"JetBrains Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../../wiki/theme.css">
+    
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  <!-- The wiki is public but should not show up in search engines. -->
+  <meta name="robots" content="noindex, nofollow">
+
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#asset-specs-system-ui" class="md-skip">
+          Bỏ qua
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Đầu trang">
+    <a href="../../.." title="Ocean Restaurant" class="md-header__button md-logo" aria-label="Ocean Restaurant" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Ocean Restaurant
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Asset Specs — System: UI
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Tìm kiếm" placeholder="Tìm kiếm" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Tìm kiếm">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Xoá" aria-label="Xoá" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/Whoohoo-Game/ocean-restaurant" title="Xem mã nguồn" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Whoohoo-Game/ocean-restaurant
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Trang chủ
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../../species/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Loài và món
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../../needs-update/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Cần cập nhật (4)
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../gdd/game-concept/" class="md-tabs__link">
+          
+  
+  
+  Nền tảng
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../gdd/diver-movement/" class="md-tabs__link">
+          
+  
+  
+  Dưới nước
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../gdd/idle-restaurant/" class="md-tabs__link">
+          
+  
+  
+  Trên tàu
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../gdd/hud-menus/" class="md-tabs__link">
+          
+  
+  
+  Giao diện và âm thanh
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../../../art/art-bible/" class="md-tabs__link">
+          
+  
+  
+  Art
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../gdd/gdd-cross-review-2026-12-16/" class="md-tabs__link">
+          
+  
+  
+  Nội bộ
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Thanh điều hướng" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../.." title="Ocean Restaurant" class="md-nav__button md-logo" aria-label="Ocean Restaurant" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Ocean Restaurant
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/Whoohoo-Game/ocean-restaurant" title="Xem mã nguồn" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Whoohoo-Game/ocean-restaurant
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Trang chủ
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Loài và món
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../needs-update/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cần cập nhật (4)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Nền tảng
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Nền tảng
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../gdd/game-concept/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Game Concept: Ocean Restaurant
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../gdd/systems-index/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Systems Index: Ocean Restaurant
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../gdd/game-flow/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Game Flow
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../gdd/species-dish-database/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Species &amp; Dish Database
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../gdd/save-offline-time/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Save &amp; Offline Time
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Dưới nước
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Dưới nước
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../gdd/diver-movement/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Diver Movement &amp; One-Finger Controls
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../gdd/lamp-colour-reveal/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lamp &amp; Colour Reveal
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../gdd/oxygen-bag/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Oxygen &amp; Bag
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../gdd/creature-behaviour/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Creature Behaviour
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../gdd/hunting-tools/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Hunting Tools
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../gdd/dive-generation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Dive Generation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../gdd/rare-events/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Rare Events
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Trên tàu
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Trên tàu
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../gdd/idle-restaurant/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Idle Restaurant
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../gdd/meat-storage/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Meat Storage
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../gdd/recipe-book/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Recipes &amp; Recipe Book
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../gdd/upgrades/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Upgrades
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../gdd/special-guests/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Special Guests
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Giao diện và âm thanh
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Giao diện và âm thanh
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../gdd/hud-menus/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HUD &amp; Menus
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../gdd/audio-haptics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Audio &amp; Haptics
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../accessibility-requirements/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Accessibility Requirements
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../ux/interaction-patterns/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Interaction Pattern Library
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../ux/hud/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HUD Design
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../ux/bag-choice/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UX Spec: Bag Choice (bag-full panel)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../ux/haul/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UX Spec: Haul (after-dive results)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../ux/hold/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UX Spec: Hold (packing screen)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../ux/meat-store/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UX Spec: Meat Store (ship panel)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../ux/pause/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UX Spec: Pause (dive pause menu)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../ux/ship/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UX Spec: Ship (main ship screen)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Art
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_8">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Art
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../art/art-bible/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Art Bible: Ocean Restaurant
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../asset-manifest/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Asset Manifest
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../entity-inventory/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Visual Entity &amp; Screen Inventory
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../characters-assets/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Asset Specs — System: Characters
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../creatures-assets/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Asset Specs — System: Creatures
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../environment-assets/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Asset Specs — System: Environment &amp; VFX
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ship-assets/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Asset Specs — System: Ship
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Asset Specs — System: UI
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Asset Specs — System: UI
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Mục lục">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Mục lục
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#asset-044-icon-set-26" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ASSET-044 — Icon set ×26
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#asset-045-panel-and-button-frames" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ASSET-045 — Panel and button frames
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#asset-046-oxygen-ring" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ASSET-046 — Oxygen ring
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#asset-047-depth-bar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ASSET-047 — Depth bar
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#asset-048-book-page" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ASSET-048 — Book page
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#asset-049-speech-bubble-and-wait-mark" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ASSET-049 — Speech bubble and wait mark
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#asset-050-app-icon" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ASSET-050 — App icon
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#asset-051-off-screen-guest-dot" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ASSET-051 — Off-screen guest dot
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_9" >
+        
+          
+          <label class="md-nav__link" for="__nav_9" id="__nav_9_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Nội bộ
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_9_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_9">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Nội bộ
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../gdd/gdd-cross-review-2026-12-16/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Review chéo các GDD
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../gdd/gdd-cross-review-2026-12-16-r2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Review chéo GDD lần 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../gdd/gdd-cross-review-2026-12-16-r3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Review chéo GDD lần 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../gdd/reviews/meat-storage-review-log/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Review Log — Meat Storage
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Mục lục">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Mục lục
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#asset-044-icon-set-26" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ASSET-044 — Icon set ×26
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#asset-045-panel-and-button-frames" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ASSET-045 — Panel and button frames
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#asset-046-oxygen-ring" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ASSET-046 — Oxygen ring
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#asset-047-depth-bar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ASSET-047 — Depth bar
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#asset-048-book-page" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ASSET-048 — Book page
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#asset-049-speech-bubble-and-wait-mark" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ASSET-049 — Speech bubble and wait mark
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#asset-050-app-icon" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ASSET-050 — App icon
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#asset-051-off-screen-guest-dot" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ASSET-051 — Off-screen guest dot
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+    <a href="https://github.com/Whoohoo-Game/ocean-restaurant/edit/main/design/assets/specs/ui-assets.md" title="Chỉnh sửa" class="md-content__button md-icon" rel="edit">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20.71 7.04c.39-.39.39-1.04 0-1.41l-2.34-2.34c-.37-.39-1.02-.39-1.41 0l-1.84 1.83 3.75 3.75M3 17.25V21h3.75L17.81 9.93l-3.75-3.75z"/></svg>
+    </a>
+  
+  
+
+
+<h1 id="asset-specs-system-ui">Asset Specs — System: UI<a class="headerlink" href="#asset-specs-system-ui" title="Permanent link">&para;</a></h1>
+<aside class="wk-infobox"><div class="wk-ib-head"><img class="wk-sprite" src="../../../art/UI/Frames/ui_btn_primary.png" alt="" width="16" height="18" loading="lazy"><span class="wk-px">Asset Specs — System</span></div><div class="wk-ib-status"><span class="wk-chip wk-chip-other">8 assets specced / 0 approved / 0 in production / 0 done</span></div><dl class="wk-facts"><dt>Source</dt><dd>design/assets/entity-inventory.md (+ design/gdd/hud-menus.md, design/gdd/recipe-book.md, design/gdd/special-guests.md, design/gdd/oxygen-bag.md, design/gdd/upgrades.md, design/ux/hud.md)</dd><dt>Art Bible</dt><dd>design/art/art-bible.md</dd><dt>Generated</dt><dd>2026-12-18</dd><dt>Review</dt><dd>lean — art-director only; technical-artist skipped, technical constraints not validated against a device.</dd><dt>Colours</dt><dd>every hex in this file approved 2026-12-18 (art-bible §4.4, §4.6)</dd></dl><a class="wk-edit" href="https://github.com/Whoohoo-Game/ocean-restaurant/edit/main/design/assets/specs/ui-assets.md">Sửa trang này trên GitHub</a></aside>
+
+<p>Shared rules for every asset in this file:</p>
+<ul>
+<li><strong>Units.</strong> UI art is drawn in art px. One art px is nominally 1 pt (390 pt-wide canvas) and is drawn as <code>n</code> whole screen pixels, using the icon scale rule in design/ux/hud.md ("Icon scale"). Never draw at a fractional scale.</li>
+<li><strong>UI palette only (§4.4):</strong> Night #102838, Kem #F8F0D8, Secondary #A0B8C0, Amber #F8B040, Coral #F06050, Ink #0A1420; on book pages also #5A5048 and #A03828. Band colours #74BCDC / #3484B8 / #386CAE only on the depth bar.</li>
+<li><strong>Shapes (§3.4):</strong> panels and buttons have pixel-stepped rounded corners; oxygen and tools are round; only the warning is a pointed triangle. Stars, arrows and the close cross get blunt or rounded tips, so a point always means "warning".</li>
+<li><strong>Never colour alone (§4.5, §7.3):</strong> every state change also changes shape (full bag pose, hollow vs solid star, notch, triangle, hatch).</li>
+<li><strong>Motion is code (§7.4):</strong> panels slide up in 0.2 s with one small bounce; rewards go silhouette → colour over 0.6 s; Reduce Motion removes bounce, shake and pulse. No frames are drawn for these.</li>
+<li><strong>Touch (§7.5):</strong> every touchable element has a ≥ 48 pt hit area; art may be smaller, the hit area is code.</li>
+<li>One <code>.aseprite</code> per asset (icons: one file with one slice per icon and size). Import: Point filter, no compression, no mipmaps; atlas group ui (§8.1, §8.2). 9-slice borders are set on the Sprite; scaling uses the integer <code>n</code>, never stretching the border.</li>
+</ul>
+<h2 id="asset-044-icon-set-26">ASSET-044 — Icon set ×26<a class="headerlink" href="#asset-044-icon-set-26" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Category</td>
+<td>UI</td>
+</tr>
+<tr>
+<td>Dimensions</td>
+<td>Every icon at 16×16 and 24×24 px (24 px is a separate hand drawing, not an upscale: 1.5× is not an integer). 26 icons + 1 extra pose (bag full) = 27 × 2 sizes = 54 sprites</td>
+</tr>
+<tr>
+<td>Format</td>
+<td>.aseprite source (ui_icons.aseprite, slices per icon and size); PNG export with transparency</td>
+</tr>
+<tr>
+<td>Naming</td>
+<td>ui_icon_[name]<em>16, ui_icon</em>[name]_24 (see table)</td>
+</tr>
+<tr>
+<td>Palette</td>
+<td>Per icon from: Ink #0A1420 (outline), Kem #F8F0D8, Secondary #A0B8C0, Amber #F8B040, Coral #F06050, Night #102838; depth icon also #74BCDC #3484B8 #386CAE — max 6 per icon</td>
+</tr>
+<tr>
+<td>Texture Res</td>
+<td>1:1, no scaling; atlas group ui</td>
+</tr>
+<tr>
+<td><strong>Visual Description:</strong> Solid filled shapes with a closed 1 px Ink outline, one idea per icon, no interior detail under 2 px. On the Night plate the fill carries the contrast (Kem or Amber); on Kem book pages the Ink outline does. Default fill is Kem; Amber only for good news (money, way home, upgrade, primary); Coral only for the warning triangle.</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Decision (2026-12-18):</strong> stars, the close cross and arrows have rounded tips, and Settings is a slider icon instead of a gear, so a point always means "warning" (art-bible §3.4, §7.3).</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Note:</strong> Star hollow: outline changed to light tone + Ink (2026-12-18, readability on Night plates). The 1 px outline is Secondary #A0B8C0 with Ink outside and inside it; the centre stays empty.</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Icon</th>
+<th>File name</th>
+<th>Depicts (16 and 24 px)</th>
+<th>Fill</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Oxygen</td>
+<td>ui_icon_oxygen</td>
+<td>Round bubble with a 1 px highlight arc, small round tank cap on top</td>
+<td>Kem</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Warning</td>
+<td>ui_icon_warning</td>
+<td>Pointed triangle with a short Ink bar and dot inside (the only sharp icon)</td>
+<td>Coral</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Bag</td>
+<td>ui_icon_bag</td>
+<td>Round-bottomed drawstring mesh bag, open neck; extra pose <strong>ui_icon_bag_full</strong>: bulging, neck tied (hud.md Bag "full pose")</td>
+<td>Kem</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Ship</td>
+<td>ui_icon_ship</td>
+<td>Tier-0 hull silhouette with one amber window</td>
+<td>Kem + Amber</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Cage</td>
+<td>ui_icon_cage</td>
+<td>Dome-topped cage, 3 bars, top hoop</td>
+<td>Kem</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Lock</td>
+<td>ui_icon_lock</td>
+<td>Padlock, round shackle, keyhole as a 2 px Ink notch</td>
+<td>Secondary</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Book</td>
+<td>ui_icon_book</td>
+<td>Closed recipe book with a small fish silhouette on the cover</td>
+<td>Kem</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Hold</td>
+<td>ui_icon_hold</td>
+<td>Round-cornered crate with lid seam</td>
+<td>Kem</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Ship upgrade</td>
+<td>ui_icon_upgrade</td>
+<td>Ship hull with a rounded deck block above it and a blunt up-chevron</td>
+<td>Amber</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Water bands</td>
+<td>ui_icon_depth</td>
+<td>Three stacked rounded bars, top to bottom shallow / middle / deep</td>
+<td>#74BCDC #3484B8 #386CAE</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Money</td>
+<td>ui_icon_money</td>
+<td>Round coin with a 1 px inner ring</td>
+<td>Amber</td>
+</tr>
+<tr>
+<td>12</td>
+<td>Settings</td>
+<td>ui_icon_settings</td>
+<td>Three horizontal sliders with round knobs (no toothed gear)</td>
+<td>Kem</td>
+</tr>
+<tr>
+<td>13</td>
+<td>Pause</td>
+<td>ui_icon_pause</td>
+<td>Two rounded vertical bars</td>
+<td>Kem</td>
+</tr>
+<tr>
+<td>14</td>
+<td>Close</td>
+<td>ui_icon_close</td>
+<td>Cross with rounded bar ends</td>
+<td>Kem</td>
+</tr>
+<tr>
+<td>15</td>
+<td>Undo</td>
+<td>ui_icon_undo</td>
+<td>Anticlockwise curved arrow, blunt head</td>
+<td>Kem</td>
+</tr>
+<tr>
+<td>16</td>
+<td>Auto-pack</td>
+<td>ui_icon_autopack</td>
+<td>2×2 rounded blocks, one block sliding into the last gap with a blunt arrow</td>
+<td>Kem</td>
+</tr>
+<tr>
+<td>17</td>
+<td>Release to sea</td>
+<td>ui_icon_release</td>
+<td>Fish silhouette arcing down over a wave line</td>
+<td>Kem</td>
+</tr>
+<tr>
+<td>18</td>
+<td>Star solid</td>
+<td>ui_icon_star_solid</td>
+<td>Five-point star with rounded tips, filled</td>
+<td>Amber</td>
+</tr>
+<tr>
+<td>19</td>
+<td>Star hollow</td>
+<td>ui_icon_star_hollow</td>
+<td>Same outline, empty centre (Ink outline only; inner area transparent)</td>
+<td>none</td>
+</tr>
+<tr>
+<td>20</td>
+<td>Check</td>
+<td>ui_icon_check</td>
+<td>Rounded check mark</td>
+<td>Kem</td>
+</tr>
+<tr>
+<td>21</td>
+<td>New</td>
+<td>ui_icon_new</td>
+<td>Small round dot (6 px in 16, 9 px in 24), centred</td>
+<td>Amber</td>
+</tr>
+<tr>
+<td>22</td>
+<td>Rare species</td>
+<td>ui_icon_rare</td>
+<td>Pearl: round with a 2 px shine and a Secondary shade crescent</td>
+<td>Kem + Secondary</td>
+</tr>
+<tr>
+<td>23</td>
+<td>Winch</td>
+<td>ui_icon_winch</td>
+<td>Round drum with cable down to a round hook</td>
+<td>Amber</td>
+</tr>
+<tr>
+<td>24</td>
+<td>Back</td>
+<td>ui_icon_back</td>
+<td>Left arrow, blunt head</td>
+<td>Kem</td>
+</tr>
+<tr>
+<td>25</td>
+<td>Empty plate</td>
+<td>ui_icon_plate_empty</td>
+<td>Empty oval plate seen side-on (fish not cookable yet)</td>
+<td>Kem + Secondary</td>
+</tr>
+<tr>
+<td>26</td>
+<td>Return blocked</td>
+<td>ui_icon_return_blocked</td>
+<td>Ring with a notch cut (mirrors the oxygen ring), dimmed</td>
+<td>Secondary</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Art Bible Anchors:</strong>
+- §7.3 16 and 24 px, solid shapes, Ink outline, integer scaling; warnings always a pointed triangle
+- §3.4 round = oxygen and tools, triangle = warning only; §3.1 no other points
+- §4.2 amber = good news, coral = caution; §4.5 never colour alone
+- hud-menus.md UI Requirements (the 26-icon list); design/ux/hud.md (triangle and winch at 16 px on the ring plate)
+<strong>Generation Prompt:</strong> Optional — hand-pixelling is expected for 16 and 24 px icons; a model is useful only for thumbnails of ideas. "pixel art UI icon sheet, each icon 16x16 pixels, solid filled shapes, 1 pixel dark ink outline #0A1420, fills cream #F8F0D8, amber #F8B040, grey-blue #A0B8C0, one coral #F06050 warning triangle, rounded tips on stars and arrows, transparent background, flat colours, no dithering, no anti-aliasing"
+<strong>Negative:</strong> gradients, glossy shine, drop shadows, thin line icons, text, sharp arrowheads, toothed gears, anti-aliasing, dithering
+<strong>Cleanup after generation (§8.1):</strong> redraw every icon on the 16 and 24 grids by hand; check each reads at 1× on both #102838 and #F8F0D8.
+<strong>Status:</strong> Needed</p>
+<h2 id="asset-045-panel-and-button-frames">ASSET-045 — Panel and button frames<a class="headerlink" href="#asset-045-panel-and-button-frames" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Category</td>
+<td>UI</td>
+</tr>
+<tr>
+<td>Dimensions</td>
+<td>All 9-slice. Panel 16×16 px, border 5 (corner shape below). Bottom sheet 16×16 px, top corners rounded only, border 5. Primary and secondary buttons 16×18 px (2 px bottom lip), border 6 top/sides, 7 bottom; pressed = 16×16, no lip. Divider 8×1 px tile</td>
+</tr>
+<tr>
+<td>Format</td>
+<td>.aseprite source; PNG export with transparency</td>
+</tr>
+<tr>
+<td>Naming</td>
+<td>ui_panel_night, ui_sheet_night, ui_btn_primary_normal, ui_btn_primary_pressed, ui_btn_primary_disabled, ui_btn_secondary_normal, ui_btn_secondary_pressed, ui_btn_secondary_disabled, ui_divider_01</td>
+</tr>
+<tr>
+<td>Palette</td>
+<td>Night #102838, Kem #F8F0D8, Amber #F8B040, Ink #0A1420, Secondary #A0B8C0 — 5</td>
+</tr>
+<tr>
+<td>Texture Res</td>
+<td>1:1, no scaling; atlas group ui</td>
+</tr>
+<tr>
+<td><strong>Visual Description:</strong> Panel and HUD plates: solid Night fill with a 1 px Kem border and a stepped corner (K = Kem, N = Night, . = transparent): row 0 <code>...KK</code>, row 1 <code>.KKNN</code>, row 2 <code>.KNNN</code>, row 3 <code>KNNNN</code>, row 4 <code>KNNNN</code>. Primary button: Amber fill, 1 px Ink border, same corner, 2 px Ink lip under it; pressed drops 2 px and loses the lip. Secondary: Night fill with Kem border and Kem lip. Disabled (both): Night fill, Secondary border, no lip. Text on primary is Ink (9.94:1), on panels Kem (13.34:1). Buttons are at least 48 pt tall.</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Art Bible Anchors:</strong></td>
+<td></td>
+</tr>
+<tr>
+<td>- §3.4 pixel-stepped rounded corners = the ship's windows, safe place</td>
+<td></td>
+</tr>
+<tr>
+<td>- §4.4 contrast pairs; §7.5 48 pt touch, primary in the thumb zone</td>
+<td></td>
+</tr>
+<tr>
+<td>- §7.4 panels slide 0.2 s (code)</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Generation Prompt:</strong> Optional — hand-pixelling expected. "pixel art UI frame, 16x16 pixel 9-slice panel, dark night blue fill #102838, 1 pixel cream border #F8F0D8, stepped rounded corners, plus an amber #F8B040 button with 1 pixel ink border #0A1420 and a 2 pixel dark bottom lip, flat colours, transparent outside the corners, no anti-aliasing"</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Negative:</strong> gradients, bevels, drop shadow blur, glossy, anti-aliasing, ornament</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Cleanup after generation (§8.1):</strong> corners pixel-identical on all four sides; set 9-slice borders in the Sprite Editor.</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Status:</strong> Needed</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="asset-046-oxygen-ring">ASSET-046 — Oxygen ring<a class="headerlink" href="#asset-046-oxygen-ring" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Category</td>
+<td>UI</td>
+</tr>
+<tr>
+<td>Dimensions</td>
+<td>Ring 64×64 art px (outer radius 32, band 6 px) centred in the 80×80 plate (ASSET-045). Notch: 4 px wide wedge cut 3 px into the band plus a 2 px tick outward (reaches radius 34)</td>
+</tr>
+<tr>
+<td>Format</td>
+<td>.aseprite source; PNG export with transparency</td>
+</tr>
+<tr>
+<td>Naming</td>
+<td>ui_ring_track, ui_ring_fill, ui_ring_notch_ref (reference drawing for the shader)</td>
+</tr>
+<tr>
+<td>Palette</td>
+<td>Kem #F8F0D8 (fill, notch tick), Night #102838 (empty track), Secondary #A0B8C0 (lost-chunk arc) — 3</td>
+</tr>
+<tr>
+<td>Texture Res</td>
+<td>1:1, no scaling; atlas group ui</td>
+</tr>
+<tr>
+<td><strong>Visual Description:</strong> The empty track is a hollow ring (1 px Kem inner and outer edge, Night inside); the fill is the solid 6 px Kem band drawn over it, emptying toward the notch (<code>ring_fill</code>). The notch is a shape, not a colour: a wedge bitten out of the band with a short tick sticking out. Because the fill end and notch can sit at any angle and small sprites must not rotate freely, the fill cut and notch are computed by a shader quantised to the art pixel grid (technical-artist), using these drawings as the reference. The hit shows as a Secondary arc over the lost chunk that fades (code); the ring shakes 0.2 s (code). The triangle and winch marks are ASSET-044 16 px icons in the plate corners.</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Art Bible Anchors:</strong></td>
+<td></td>
+</tr>
+<tr>
+<td>- §3.4 round = oxygen; §4.5 low oxygen on four channels, never colour alone</td>
+<td></td>
+</tr>
+<tr>
+<td>- §2.3 no red border, no grey screen; §1.4 no free rotation of small sprites</td>
+<td></td>
+</tr>
+<tr>
+<td>- design/ux/hud.md Oxygen ring (64 pt ring, 80×80 plate, corner marks)</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Generation Prompt:</strong> Optional — hand-pixelling expected. "pixel art circular gauge ring, 64x64 pixels, 6 pixel thick cream #F8F0D8 band, hollow track variant with 1 pixel edges on dark night blue #102838, small wedge notch with an outward tick, flat colours, transparent background, no anti-aliasing"</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Negative:</strong> gradients, glow, numbers, ticks around the circle, anti-aliasing</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Cleanup after generation (§8.1):</strong> draw a pixel-perfect circle by hand (midpoint circle), inner and outer edges concentric.</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Status:</strong> Needed</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="asset-047-depth-bar">ASSET-047 — Depth bar<a class="headerlink" href="#asset-047-depth-bar" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Category</td>
+<td>UI</td>
+</tr>
+<tr>
+<td>Dimensions</td>
+<td>Plate 24×176 art px (ASSET-045 9-slice); bar 8×160 px inside it (segments 32 / 32 / 96, 1 px Kem border); diver dot 6×6; ship mark 12×6; cage mark 10×8; locked-hatch overlay 8×96</td>
+</tr>
+<tr>
+<td>Format</td>
+<td>.aseprite source; PNG export with transparency</td>
+</tr>
+<tr>
+<td>Naming</td>
+<td>ui_depth_bar_01, ui_depth_dot, ui_depth_ship, ui_depth_cage, ui_depth_hatch</td>
+</tr>
+<tr>
+<td>Palette</td>
+<td>Shallow #74BCDC, Middle #3484B8, Deep #386CAE, Kem #F8F0D8, Ink #0A1420, Night #102838 (hatch lines), Amber #F8B040 (ship window) — bar 4, each mark ≤ 4</td>
+</tr>
+<tr>
+<td>Texture Res</td>
+<td>1:1, no scaling; atlas group ui</td>
+</tr>
+<tr>
+<td><strong>Visual Description:</strong> A vertical bar coloured by water band with no numbers. The diver dot is a round Kem dot with an Ink outline (readable on the pale shallow segment) that code moves in whole art px. The ship mark at the top is a tiny hull with one amber pixel window; the cage mark is a tiny dome cage at the deployed depth. Without the Deep suit, the deep segment is overlaid with 1 px Night diagonal lines every 3 px and the 16 px lock icon from ASSET-044 sits centred on it.</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Decision (2026-12-18):</strong> the hatch is allowed in UI; the §6.2 no-dithering rule applies to the environment only.</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Art Bible Anchors:</strong></td>
+<td></td>
+</tr>
+<tr>
+<td>- §4.1 band colours; §4.5 locked shown by hatch + lock shape, not colour</td>
+<td></td>
+</tr>
+<tr>
+<td>- §7.1 HUD only at the top edge; design/ux/hud.md Depth bar (24×176 plate, 160 bar, 32/32/96)</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Generation Prompt:</strong> Optional — hand-pixelling expected. "pixel art vertical progress bar, 8x160 pixels, three colour segments #74BCDC #3484B8 #386CAE of 32, 32 and 96 pixels, 1 pixel cream border #F8F0D8, small round cream marker with ink outline, flat colours, no anti-aliasing"</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Negative:</strong> numbers, gradient between segments, glow, anti-aliasing</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Cleanup after generation (§8.1):</strong> segment lengths exact; hatch pattern aligned to the pixel grid.</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Status:</strong> Needed</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="asset-048-book-page">ASSET-048 — Book page<a class="headerlink" href="#asset-048-book-page" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Category</td>
+<td>UI</td>
+</tr>
+<tr>
+<td>Dimensions</td>
+<td>Page 24×24 px 9-slice, border 6. Cell frame 16×16 px 9-slice, border 4 (species cells and dish cells stretch; content scaled by integer only). Tabs 24×16 px 9-slice, active/inactive</td>
+</tr>
+<tr>
+<td>Format</td>
+<td>.aseprite source; PNG export with transparency</td>
+</tr>
+<tr>
+<td>Naming</td>
+<td>ui_book_page, ui_book_cell, ui_book_tab_active, ui_book_tab_inactive</td>
+</tr>
+<tr>
+<td>Palette</td>
+<td>Kem #F8F0D8 (page), #5A5048 (edges, rules), Ink #0A1420, Secondary #A0B8C0 (inactive tab), Amber #F8B040 (stars and "new" from ASSET-044) — 5</td>
+</tr>
+<tr>
+<td>Texture Res</td>
+<td>1:1, no scaling; atlas group ui</td>
+</tr>
+<tr>
+<td><strong>Visual Description:</strong> A cream paper page with a 1 px #5A5048 edge and stepped rounded corners (no paper texture, no torn edges). Each cell is a rounded #5A5048 1 px frame; locked species and dishes appear inside as Ink silhouettes of the real sprite (rendered by code), and unlocking fades silhouette → colour over 0.6 s. Stars are the solid/hollow icons; the "new" dot sits in the cell's top-right corner and on the book button. Cells are at least 48 pt and sized so the largest species (72 px) fits at 1× in a 2-column layout; dishes (16×12) show at ×3.</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Decision (2026-12-18):</strong> amber stars and the "new" dot on the cream page are icons with an Ink outline, so they are exempt from the no-amber-text rule (art-bible §4.4).</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Art Bible Anchors:</strong></td>
+<td></td>
+</tr>
+<tr>
+<td>- §7.1 the book is a cream page; locked = black silhouette; §3.4 silhouette frame</td>
+<td></td>
+</tr>
+<tr>
+<td>- §4.4 Ink on page 16.27:1, #5A5048 secondary 6.89:1; no coral or amber text on the page</td>
+<td></td>
+</tr>
+<tr>
+<td>- §5.4 book reuses the game sprite at integer scale; recipe-book.md UI Requirements</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Generation Prompt:</strong> Optional — hand-pixelling expected. "pixel art UI 9-slice book page, 24x24 pixels, flat cream paper #F8F0D8 with a 1 pixel warm grey-brown edge #5A5048, stepped rounded corners, flat colour, no texture, no anti-aliasing"</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Negative:</strong> paper texture, stains, torn edges, gradients, shadows, anti-aliasing</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Cleanup after generation (§8.1):</strong> set 9-slice borders; corners match ASSET-045 stepping.</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Status:</strong> Needed</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="asset-049-speech-bubble-and-wait-mark">ASSET-049 — Speech bubble and wait mark<a class="headerlink" href="#asset-049-speech-bubble-and-wait-mark" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Category</td>
+<td>UI</td>
+</tr>
+<tr>
+<td>Dimensions</td>
+<td>Speech bubble 24×24 px 9-slice, border 6 (sized by code for 2 lines of 16 pt text) + tail 8×6 px placed by code over the guest. Wait mark: 24×22 px round bubble with a 16×12 px picture slot and a built-in 6 px tail</td>
+</tr>
+<tr>
+<td>Format</td>
+<td>.aseprite source; PNG export with transparency</td>
+</tr>
+<tr>
+<td>Naming</td>
+<td>ui_bubble_speech, ui_bubble_tail, ui_bubble_wait</td>
+</tr>
+<tr>
+<td>Palette</td>
+<td>Kem #F8F0D8 (fill), Ink #0A1420 (outline, text) — 2</td>
+</tr>
+<tr>
+<td>Texture Res</td>
+<td>1:1, no scaling; atlas group ui</td>
+</tr>
+<tr>
+<td><strong>Visual Description:</strong> A rounded Kem bubble with a 1 px Ink outline and stepped corners; the tail is a short rounded nub pointing down, never a sharp point. Text is Ink on Kem (16.27:1), max 2 lines; tap to advance. The wait mark is a small round bubble that holds a picture: the dish the guest expects, shown as its Ink silhouette (ASSET-041 at 1×), so it uses no text and no colour-only cue.</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Art Bible Anchors:</strong></td>
+<td></td>
+</tr>
+<tr>
+<td>- §3.4 rounded = safe; §4.4 Ink on Kem; §3.4 silhouette = what is not yet served</td>
+<td></td>
+</tr>
+<tr>
+<td>- special-guests.md UI: 2 lines, 70 characters, wait mark is a picture bubble without text</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Generation Prompt:</strong> Optional — hand-pixelling expected. "pixel art speech bubble 9-slice, 24x24 pixels, cream #F8F0D8 fill, 1 pixel ink outline #0A1420, stepped rounded corners, short rounded tail, flat colours, transparent background, no anti-aliasing"</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Negative:</strong> comic-style sharp tail, gradients, drop shadow, text, anti-aliasing</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Cleanup after generation (§8.1):</strong> set 9-slice borders; tail joins the bubble edge pixel-exactly.</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Status:</strong> Needed</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="asset-050-app-icon">ASSET-050 — App icon<a class="headerlink" href="#asset-050-app-icon" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Category</td>
+<td>UI</td>
+</tr>
+<tr>
+<td>Dimensions</td>
+<td>Android adaptive icon: foreground and background layers on a 54×54 art px grid (108 dp; content inside the central 33×33 px safe zone), exported at integer scales 2×/3×/4×/6×/8× (108, 162, 216, 324, 432 px). Monochrome layer 54×54. Play Store 64×64 art px × 8 = 512×512</td>
+</tr>
+<tr>
+<td>Format</td>
+<td>.aseprite source; PNG exports (foreground with transparency, background opaque)</td>
+</tr>
+<tr>
+<td>Naming</td>
+<td>ui_appicon_fg, ui_appicon_bg, ui_appicon_mono, ui_appicon_store_512</td>
+</tr>
+<tr>
+<td>Palette</td>
+<td>Background: Deep #386CAE, Middle #3484B8 (stepped halo rings). Foreground: Ink #0A1420, Amber #F8B040, Lamp core #FFF6E0, Kem #F8F0D8, plus 2 hexes of <img class="wk-sprite wk-inl" src="../../../art/Dive/Creatures/fish_dapplesprat.png" alt="" width="24" height="16" loading="lazy">Dapple Sprat's revealed colours (#5E7E68, #8CB878) — 8 (icon-only exception)</td>
+</tr>
+<tr>
+<td>Texture Res</td>
+<td>1:1 art grid, integer export only; not in a runtime atlas</td>
+</tr>
+<tr>
+<td><strong>Visual Description:</strong> The game's one-line rule in one picture: a round diver helmet with its amber lamp disc at lower left; its light is a hard-stepped round halo (3 flat rings, not a gradient) on deep water, and a small fish half inside it: the lit half in its true sage colours, the half outside the halo a pure Ink silhouette. Large simple shapes that read at 48 px launcher size. Monochrome layer: helmet and fish outline only.</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Decision (2026-12-18):</strong> the app icon may use 8 colours (art-bible §5.4 exception).</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Art Bible Anchors:</strong></td>
+<td></td>
+</tr>
+<tr>
+<td>- §1.1 "pixel holds shape, lamp holds colour"; §1.3 colour is the reward</td>
+<td></td>
+</tr>
+<tr>
+<td>- §3.2 diver: round helmet, lamp disc; §5.4 detail ≥ 2 px</td>
+<td></td>
+</tr>
+<tr>
+<td>- §8.1 one scale, integer only</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Generation Prompt:</strong> "pixel art app icon, 54x54 pixels, deep blue water #386CAE, a round diving helmet with an amber lamp #F8B040 at the lower left casting a round stepped circle of light, a small fish half inside the light in sage green #5E7E68 #8CB878 and half outside as a solid dark ink silhouette #0A1420, bold simple shapes, flat colours, hard-edged light rings, no text, no dithering, no anti-aliasing"</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Negative:</strong> text, letters, gradients, soft glow, realistic water, many fish, small details, dithering, anti-aliasing</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Cleanup after generation (§8.1):</strong> keep all content inside the 33 px safe zone; check at 48 px on a real launcher with circle and squircle masks.</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Status:</strong> Needed</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="asset-051-off-screen-guest-dot">ASSET-051 — Off-screen guest dot<a class="headerlink" href="#asset-051-off-screen-guest-dot" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Category</td>
+<td>UI</td>
+</tr>
+<tr>
+<td>Dimensions</td>
+<td>Badge 16×16 px with a guest pictogram 10×8 px inside; nub 6×3 px in up and down variants</td>
+</tr>
+<tr>
+<td>Format</td>
+<td>.aseprite source; PNG export with transparency</td>
+</tr>
+<tr>
+<td>Naming</td>
+<td>ui_guestdot_orrin, ui_guestdot_pell, ui_guestdot_nub_up, ui_guestdot_nub_down</td>
+</tr>
+<tr>
+<td>Palette</td>
+<td>Night #102838, Kem #F8F0D8, Amber #F8B040 (Orrin's hat lamp), Lilac #C890E8 (Pell's ribbon), Ink #0A1420 — max 4 per sprite</td>
+</tr>
+<tr>
+<td>Texture Res</td>
+<td>1:1, no scaling; atlas group ui</td>
+</tr>
+<tr>
+<td><strong>Visual Description:</strong> A round Night badge with a 1 px Kem border at the screen edge, showing the guest's one unique headwear as a pictogram: Orrin's wide brim with a tiny amber lamp, Pell's hood with a trailing lilac ribbon. A rounded nub points toward the floor the guest is on; tapping scrolls there. Hit area 48 pt (code). No pulsing.</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Art Bible Anchors:</strong></td>
+<td></td>
+</tr>
+<tr>
+<td>- §3.2 special guests are recognised by their headwear; §3.4 round = safe</td>
+<td></td>
+</tr>
+<tr>
+<td>- §7.5 48 pt touch; special-guests.md UI: edge dot, tap to scroll</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Generation Prompt:</strong> Optional — hand-pixelling expected. "pixel art round UI badge 16x16 pixels, dark night blue #102838 with 1 pixel cream border #F8F0D8, tiny wide-brimmed hat pictogram with an amber lamp dot #F8B040, flat colours, transparent background, no anti-aliasing"</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Negative:</strong> face, portrait, gradients, sharp arrow, anti-aliasing</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Cleanup after generation (§8.1):</strong> hand-draw; pictogram must match the guest sprite's hat silhouette.</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Status:</strong> Needed</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Trở lại mục lục
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Chân trang" >
+        
+          
+          <a href="../ship-assets/" class="md-footer__link md-footer__link--prev" aria-label="Trước: Asset Specs — System: Ship">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Trước
+              </span>
+              <div class="md-ellipsis">
+                Asset Specs — System: Ship
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../../../gdd/gdd-cross-review-2026-12-16/" class="md-footer__link md-footer__link--next" aria-label="Sau: Review chéo các GDD">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Sau
+              </span>
+              <div class="md-ellipsis">
+                Review chéo các GDD
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.sections", "navigation.top", "navigation.footer", "toc.follow", "search.highlight", "search.suggest", "content.action.edit", "content.code.copy"], "search": "../../javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u0110\u00e3 sao ch\u00e9p", "clipboard.copy": "Sao ch\u00e9p v\u00e0o b\u1ed9 nh\u1edb t\u1ea1m", "search.result.more.one": "1 t\u1eeb kh\u00e1c trong trang", "search.result.more.other": "# t\u1eeb kh\u00e1c trong trang", "search.result.none": "Kh\u00f4ng t\u00ecm th\u1ea5y t\u00e0i li\u1ec7u li\u00ean quan", "search.result.one": "1 t\u00e0i li\u1ec7u li\u00ean quan", "search.result.other": "# t\u00e0i li\u1ec7u li\u00ean quan", "search.result.placeholder": "Nh\u1eadp \u0111\u1ec3 b\u1eaft \u0111\u1ea7u t\u00ecm ki\u1ebfm", "search.result.term.missing": "Kh\u00f4ng", "select.version": "Ch\u1ecdn phi\u00ean b\u1ea3n"}, "version": null}</script>
+    
+    
+      <script src="../../javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../../../wiki/playground.js"></script>
+      
+    
+  </body>
+</html>

@@ -1,0 +1,3512 @@
+
+<!doctype html>
+<html lang="vi" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Game design wiki of Ocean Restaurant">
+      
+      
+      
+        <link rel="canonical" href="https://whoohoo-game.github.io/ocean-restaurant-wiki/ux/meat-store/">
+      
+      
+        <link rel="prev" href="../hold/">
+      
+      
+        <link rel="next" href="../pause/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>UX Spec: Meat Store (ship panel) - Ocean Restaurant</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Be+Vietnam+Pro:300,300i,400,400i,700,700i%7CJetBrains+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Be Vietnam Pro";--md-code-font:"JetBrains Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../wiki/theme.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  <!-- The wiki is public but should not show up in search engines. -->
+  <meta name="robots" content="noindex, nofollow">
+
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#ux-spec-meat-store-ship-panel" class="md-skip">
+          Bỏ qua
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Đầu trang">
+    <a href="../.." title="Ocean Restaurant" class="md-header__button md-logo" aria-label="Ocean Restaurant" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Ocean Restaurant
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              UX Spec: Meat Store (ship panel)
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Tìm kiếm" placeholder="Tìm kiếm" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Tìm kiếm">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Xoá" aria-label="Xoá" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/Whoohoo-Game/ocean-restaurant" title="Xem mã nguồn" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Whoohoo-Game/ocean-restaurant
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Trang chủ
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../species/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Loài và món
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../needs-update/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Cần cập nhật (4)
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../gdd/game-concept/" class="md-tabs__link">
+          
+  
+  
+  Nền tảng
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../gdd/diver-movement/" class="md-tabs__link">
+          
+  
+  
+  Dưới nước
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../gdd/idle-restaurant/" class="md-tabs__link">
+          
+  
+  
+  Trên tàu
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../../gdd/hud-menus/" class="md-tabs__link">
+          
+  
+  
+  Giao diện và âm thanh
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../art/art-bible/" class="md-tabs__link">
+          
+  
+  
+  Art
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../gdd/gdd-cross-review-2026-12-16/" class="md-tabs__link">
+          
+  
+  
+  Nội bộ
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Thanh điều hướng" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Ocean Restaurant" class="md-nav__button md-logo" aria-label="Ocean Restaurant" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Ocean Restaurant
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/Whoohoo-Game/ocean-restaurant" title="Xem mã nguồn" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Whoohoo-Game/ocean-restaurant
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Trang chủ
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Loài và món
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../needs-update/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cần cập nhật (4)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Nền tảng
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Nền tảng
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gdd/game-concept/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Game Concept: Ocean Restaurant
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gdd/systems-index/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Systems Index: Ocean Restaurant
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gdd/game-flow/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Game Flow
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gdd/species-dish-database/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Species &amp; Dish Database
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gdd/save-offline-time/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Save &amp; Offline Time
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Dưới nước
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Dưới nước
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gdd/diver-movement/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Diver Movement &amp; One-Finger Controls
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gdd/lamp-colour-reveal/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lamp &amp; Colour Reveal
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gdd/oxygen-bag/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Oxygen &amp; Bag
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gdd/creature-behaviour/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Creature Behaviour
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gdd/hunting-tools/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Hunting Tools
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gdd/dive-generation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Dive Generation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gdd/rare-events/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Rare Events
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Trên tàu
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Trên tàu
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gdd/idle-restaurant/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Idle Restaurant
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gdd/meat-storage/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Meat Storage
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gdd/recipe-book/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Recipes &amp; Recipe Book
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gdd/upgrades/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Upgrades
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gdd/special-guests/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Special Guests
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Giao diện và âm thanh
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Giao diện và âm thanh
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gdd/hud-menus/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HUD &amp; Menus
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gdd/audio-haptics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Audio &amp; Haptics
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../accessibility-requirements/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Accessibility Requirements
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../interaction-patterns/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Interaction Pattern Library
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../hud/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HUD Design
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../bag-choice/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UX Spec: Bag Choice (bag-full panel)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../haul/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UX Spec: Haul (after-dive results)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../hold/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UX Spec: Hold (packing screen)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UX Spec: Meat Store (ship panel)
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UX Spec: Meat Store (ship panel)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Mục lục">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Mục lục
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#purpose-player-need" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Purpose &amp; Player Need
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#player-context-on-arrival" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Player Context on Arrival
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#navigation-position" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Navigation Position
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#entry-exit-points" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Entry &amp; Exit Points
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#layout-specification" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Layout Specification
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Layout Specification">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#ascii-wireframe" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ASCII Wireframe
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#layout-zones" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Layout Zones
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#component-inventory" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Component Inventory
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#information-hierarchy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Information Hierarchy
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#states-variants" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        States &amp; Variants
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#interaction-map" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Interaction Map
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#data-requirements" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Data Requirements
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#events-fired" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Events Fired
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#transitions-animations" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Transitions &amp; Animations
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#input-method-completeness-checklist" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Input Method Completeness Checklist
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#accessibility" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Accessibility
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#localization-considerations" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Localization Considerations
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#acceptance-criteria" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Acceptance Criteria
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#open-questions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Open Questions
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../pause/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UX Spec: Pause (dive pause menu)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ship/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UX Spec: Ship (main ship screen)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8" >
+        
+          
+          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Art
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Art
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../art/art-bible/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Art Bible: Ocean Restaurant
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../assets/asset-manifest/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Asset Manifest
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../assets/entity-inventory/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Visual Entity &amp; Screen Inventory
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../assets/specs/characters-assets/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Asset Specs — System: Characters
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../assets/specs/creatures-assets/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Asset Specs — System: Creatures
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../assets/specs/environment-assets/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Asset Specs — System: Environment &amp; VFX
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../assets/specs/ship-assets/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Asset Specs — System: Ship
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../assets/specs/ui-assets/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Asset Specs — System: UI
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_9" >
+        
+          
+          <label class="md-nav__link" for="__nav_9" id="__nav_9_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Nội bộ
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_9_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_9">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Nội bộ
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gdd/gdd-cross-review-2026-12-16/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Review chéo các GDD
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gdd/gdd-cross-review-2026-12-16-r2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Review chéo GDD lần 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gdd/gdd-cross-review-2026-12-16-r3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Review chéo GDD lần 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gdd/reviews/meat-storage-review-log/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Review Log — Meat Storage
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Mục lục">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Mục lục
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#purpose-player-need" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Purpose &amp; Player Need
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#player-context-on-arrival" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Player Context on Arrival
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#navigation-position" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Navigation Position
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#entry-exit-points" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Entry &amp; Exit Points
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#layout-specification" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Layout Specification
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Layout Specification">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#ascii-wireframe" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ASCII Wireframe
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#layout-zones" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Layout Zones
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#component-inventory" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Component Inventory
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#information-hierarchy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Information Hierarchy
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#states-variants" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        States &amp; Variants
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#interaction-map" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Interaction Map
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#data-requirements" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Data Requirements
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#events-fired" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Events Fired
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#transitions-animations" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Transitions &amp; Animations
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#input-method-completeness-checklist" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Input Method Completeness Checklist
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#accessibility" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Accessibility
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#localization-considerations" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Localization Considerations
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#acceptance-criteria" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Acceptance Criteria
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#open-questions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Open Questions
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+    <a href="https://github.com/Whoohoo-Game/ocean-restaurant/edit/main/design/ux/meat-store.md" title="Chỉnh sửa" class="md-content__button md-icon" rel="edit">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20.71 7.04c.39-.39.39-1.04 0-1.41l-2.34-2.34c-.37-.39-1.02-.39-1.41 0l-1.84 1.83 3.75 3.75M3 17.25V21h3.75L17.81 9.93l-3.75-3.75z"/></svg>
+    </a>
+  
+  
+
+
+<h1 id="ux-spec-meat-store-ship-panel">UX Spec: Meat Store (ship panel)<a class="headerlink" href="#ux-spec-meat-store-ship-panel" title="Permanent link">&para;</a></h1>
+<aside class="wk-infobox"><div class="wk-ib-head"><img class="wk-sprite" src="../../art/UI/Meat/ui_meat_veileel.png" alt="" width="32" height="32" loading="lazy"><span class="wk-px">UX Spec</span></div><img class="wk-shot" src="../../shots/32-hold-from-hull-tap.png" alt="32-hold-from-hull-tap" loading="lazy"><div class="wk-ib-status"><span class="wk-chip wk-chip-ok">Approved</span></div><dl class="wk-facts"><dt>Author</dt><dd>user + ux-designer</dd><dt>Last Updated</dt><dd>2026-12-20</dd><dt>Journey Phase(s)</dt><dd>Unknown (no player journey map)</dd><dt>Platform Target</dt><dd>Android (MVP), iOS (after MVP); portrait, one-finger touch only, no gamepad</dd><dt>Template</dt><dd>UX Spec</dd></dl><a class="wk-edit" href="https://github.com/Whoohoo-Game/ocean-restaurant/edit/main/design/ux/meat-store.md">Sửa trang này trên GitHub</a></aside>
+
+<hr />
+<h2 id="purpose-player-need">Purpose &amp; Player Need<a class="headerlink" href="#purpose-player-need" title="Permanent link">&para;</a></h2>
+<p>The player arrives wanting to <strong>see what meat the kitchen can cook with, free a cell when the store is stuck, or butcher
+everything cookable in one tap.</strong> The store is the one place that shows what the kitchen holds: eight species of meat, how
+many pieces of each, and how fresh. It is also where the result of <strong>Butcher all</strong> shows (user decision 2026-12-19: the
+button lives here, not on the hold screen).</p>
+<p>Without this screen the store would be invisible, and a stuck kitchen would have no visible cause or exit. The edge case the
+GDD names is a store full of meat no unlocked dish can use (all Snapper, no Shrimp): the restaurant rests and shows the
+missing species, and <strong>Bỏ ô</strong> (discard a cell) is the only way out (<code>meat-storage.md</code> rule 13).</p>
+<p>The screen answers one question: <strong>"what does the kitchen have, and is there anything I need to do?"</strong> Most of the time the
+answer is "nothing", and the screen must say so calmly. It never reads like a countdown: minutes show only after a tap
+(Anti-Pillars), and nothing on it blames the player.</p>
+<hr />
+<h2 id="player-context-on-arrival">Player Context on Arrival<a class="headerlink" href="#player-context-on-arrival" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>Always by choice, from the Hold.</strong> The player has just butchered fish, or dropped one on a Butcher half that said
+  <code>Meat store full</code>, or wants to know what the kitchen can cook with.</li>
+<li><strong>Calm, in a gap between dives.</strong> Nothing is timed and the restaurant keeps selling while the screen is open
+  (<code>idle-restaurant.md</code> rule 9). The player is checking in, not responding to an alarm.</li>
+<li><strong>Never sent here by the game.</strong> No auto-open, no badge, no push notification (<code>meat-storage.md</code> UI Requirements).</li>
+<li><strong>First visit:</strong> the store is empty, so the screen shows the Empty State pattern, not a blank grid.</li>
+</ul>
+<hr />
+<h2 id="navigation-position">Navigation Position<a class="headerlink" href="#navigation-position" title="Permanent link">&para;</a></h2>
+<p>This screen lives at: Ship → Hold → <strong>Meat store</strong>. It is a panel-layer screen that <strong>replaces the Hold's content</strong>
+(Panel Flow, "Replace, never stack"), like Pause → Settings; Back returns to the Hold exactly as it was. It is not
+reachable from the ship bar, the ship scene or a dive. Game Flow keeps the state it had (Packing stays Packing, Ship
+stays Ship). A Confirmation Dialog (Bỏ ô) can sit on top of it; nothing else does.</p>
+<hr />
+<h2 id="entry-exit-points">Entry &amp; Exit Points<a class="headerlink" href="#entry-exit-points" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Entry Source</th>
+<th>Trigger</th>
+<th>Player carries this context</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hold screen</td>
+<td>The <strong>Meat store</strong> button in the Hold header (spec below)</td>
+<td>Live store contents; the tray and release pile stay untouched under it</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>Exit Destination</th>
+<th>Trigger</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hold</td>
+<td><strong>Back arrow</strong> Icon Button, or Android Back</td>
+<td>Nothing lost; the tray and pile are as the player left them</td>
+</tr>
+<tr>
+<td>Hold (stay)</td>
+<td><strong>Keep</strong> in the Bỏ ô confirmation dialog</td>
+<td>Nothing changes</td>
+</tr>
+<tr>
+<td>App killed</td>
+<td>The OS ends the app</td>
+<td>The store is saved in one step; the Hold's tray and pile reopen as before (<code>hold.md</code> rule 25), this screen does not</td>
+</tr>
+</tbody>
+</table>
+<p><strong>The Hold header button (zone A of <code>hold.md</code>):</strong> an Icon Button, with-count variant (the family of Undo), between <code>N free</code> and the Close X. It shows the 16 px meat icon and <code>filled/size</code>, for example <code>5/12</code>; it is always shown, <code>0/12</code> when the store is empty. It is 48 pt high and about 72 pt wide (94 pt with Large Text). Tap opens this screen as a Replace of the Hold's content. It is hidden when no <code>IMeatStore</code> exists (as the Butcher half is in <code>hold.md</code>). Its size and the <code>filled/size</code> format were proposed by Claude.</p>
+<p><strong>Irreversible changes on this screen:</strong> discarding a cell (after the confirm) and <strong>Làm thịt tất cả</strong> (on tap, no
+confirm; like a hand butcher it cannot be undone).</p>
+<hr />
+<h2 id="layout-specification">Layout Specification<a class="headerlink" href="#layout-specification" title="Permanent link">&para;</a></h2>
+<h3 id="ascii-wireframe">ASCII Wireframe<a class="headerlink" href="#ascii-wireframe" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code>┌──────────────────────────────────────┐
+│ [←]  Meat store              6 free  │  A  header (48)
+├──────────────────────────────────────┤
+│   ┌────────┐ ┌────────┐ ╔════════╗   │
+│   │ [img]  │ │ [img]  │ ║ [img] ▲║   │
+│   │   ×10  │ │   ×4   │ ║   ×7   ║   │  B  grid, 3 columns,
+│   │ ▮▮▮▮   │ │ ▮▮▮▯   │ ║ ▮▯▯▯   ║   │     cells 116 × 96, 8 apart
+│   └────────┘ └────────┘ ╚════════╝   │
+│   ┏━━━━━━━━┓ ┌────────┐ ┌────────┐   │
+│   ┃ [img]  ┃ │        │ │        │   │
+│   ┃   ×4   ┃ │ empty  │ │ empty  │   │
+│   ┃ ▮▮▮▯   ┃ │        │ │        │   │
+│   ┗━━━━━━━━┛ └────────┘ └────────┘   │
+│   ⋮  rows 3-4: more cells            │     (scrolls past 12 cells)
+├──────────────────────────────────────┤
+│ Silverling · 14 min left [Discard]   │  C  detail strip (56)
+├──────────────────────────────────────┤
+│ ┌────────────────────────────────┐   │  D  action bar (56 + 12)
+│ │     Butcher 5 · keep 2         │   │
+│ └────────────────────────────────┘   │
+└──────────────────────────────────────┘
+</code></pre></div>
+<p>Legend: <code>┌─┐</code> Fresh cell, <code>╔═╗</code> Spoiling cell (San Hô frame, <code>▲</code> mark), <code>┏━┓</code> selected cell, <code>▮▯</code> the 4-segment life
+meter. The example is a 12-cell store with the <img class="wk-sprite wk-inl" src="../../art/Dive/Creatures/fish_silverling.png" alt="" width="32" height="16" loading="lazy">Silverling cell selected.</p>
+<h3 id="layout-zones">Layout Zones<a class="headerlink" href="#layout-zones" title="Permanent link">&para;</a></h3>
+<p><strong>Arrangement: grid on top, detail strip in the middle, one primary button at the thumb.</strong> Night plate <code>#102838</code> over the
+whole screen; content inside the safe area with 12 pt side margins (content width 366 pt).</p>
+<table>
+<thead>
+<tr>
+<th>Zone</th>
+<th>Height (pt)</th>
+<th>Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>A</strong> Header</td>
+<td>48</td>
+<td>Back arrow (Icon Button), <code>Meat store</code> (24 pt title), <code>N free</code> (16 pt, empty cells now)</td>
+</tr>
+<tr>
+<td><strong>B</strong> Grid</td>
+<td>by cell count</td>
+<td>3 columns, cells 116 × 96, 8 pt apart, 364 pt wide, centred. 6 cells = 2 rows (200 pt), 8 = 3 rows (304), 10 and 12 = 4 rows (408), 16 = 6 rows (616, scrolls)</td>
+</tr>
+<tr>
+<td><strong>C</strong> Detail strip</td>
+<td>56, always reserved</td>
+<td>The tapped cell's detail, or the spoil line; blank otherwise, so the grid never jumps</td>
+</tr>
+<tr>
+<td><strong>D</strong> Action bar</td>
+<td>56 + 12 bottom padding</td>
+<td><strong>Butcher all</strong> (Button (Primary)), full width</td>
+</tr>
+</tbody>
+</table>
+<p>Gaps of 8 pt between zones. <strong>Height check, tightest case (16:9, 390 × 693):</strong> 48 + 8 + 408 + 8 + 56 + 8 + 68 = <strong>604 pt</strong>,
+leaving 48 pt after the 41 pt status-bar and gesture-bar insets. With 16 cells the grid viewport is 456 pt: 4 full rows
+plus 48 pt of the fifth, a half-row that works as the scroll hint (Scroll Container pattern). With Large Text ×1.3 the
+button and the detail strip each grow to 72 pt: 636 pt in total, still inside the 652 pt. Extra height on taller phones
+goes above the header as air, as on the Hold screen.</p>
+<blockquote>
+<p>Zone heights, the 116 × 96 cell and the always-reserved detail strip were proposed by Claude. The arrangement (grid,
+detail strip, bottom button), the 4-segment meter and the warning triangle were chosen by the user on 2026-12-19.</p>
+</blockquote>
+<h3 id="component-inventory">Component Inventory<a class="headerlink" href="#component-inventory" title="Permanent link">&para;</a></h3>
+<p>Pattern names refer to <code>design/ux/interaction-patterns.md</code>.</p>
+<table>
+<thead>
+<tr>
+<th>Zone</th>
+<th>Component</th>
+<th>Content</th>
+<th>Interactive</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td><strong>Back</strong> (Icon Button)</td>
+<td>Arrow; returns to the Hold</td>
+<td><strong>Yes</strong></td>
+</tr>
+<tr>
+<td>A</td>
+<td>Title + free count</td>
+<td><code>Meat store</code>, <code>N free</code></td>
+<td>No</td>
+</tr>
+<tr>
+<td>B</td>
+<td><strong>Meat Cell</strong> (new pattern, Species Tile family)</td>
+<td>Meat icon 48 × 48, <code>×N</code> (16 pt), Life Meter at the bottom</td>
+<td><strong>Yes</strong> (tap to select)</td>
+</tr>
+<tr>
+<td>B</td>
+<td><strong>Life Meter</strong> (variant of Segmented Meter)</td>
+<td>4 segments, each 25% of the shelf life, 8 pt high, no text. Steps at once, never tweened</td>
+<td>No</td>
+</tr>
+<tr>
+<td>B</td>
+<td><strong>Spoiling mark</strong> (State Mark, 16 px triangle)</td>
+<td>In the cell corner; the cell's 2 px frame and the meter segments turn San Hô <code>#F06050</code></td>
+<td>No</td>
+</tr>
+<tr>
+<td>B</td>
+<td>Empty cell</td>
+<td>1 px frame, <code>empty</code> (13 pt, secondary colour)</td>
+<td>No</td>
+</tr>
+<tr>
+<td>C</td>
+<td>Cell detail</td>
+<td>Species name, minutes left, <strong>Discard</strong> (Button (Secondary), 48 pt)</td>
+<td><strong>Yes</strong></td>
+</tr>
+<tr>
+<td>C</td>
+<td>Spoil line</td>
+<td>One line of text, no sound</td>
+<td>No</td>
+</tr>
+<tr>
+<td>D</td>
+<td><strong>Butcher all</strong> (Button (Primary))</td>
+<td><code>Butcher N · keep M</code>; grey with <code>Meat store full</code> when the store is full</td>
+<td><strong>Yes</strong></td>
+</tr>
+<tr>
+<td>over all</td>
+<td>Discard confirm (Confirmation Dialog)</td>
+<td>See States &amp; Variants</td>
+<td><strong>Yes</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Authoring:</strong> every zone and component above is built in prefabs (decided 2026-12-19), so it can be checked in the
+editor without playing. Code only binds data, toggles objects and wires listeners onto buttons that already exist.</p>
+<p>A selected cell has a 2 px Kem frame. A cell that is both selected and Spoiling keeps its 2 px San Hô frame and gains a
+1 px Kem ring outside it.</p>
+<p><strong>New patterns to add to the library:</strong> Meat Cell, the 4-segment Life Meter variant of Segmented Meter, and the detail
+strip (zone C). Carried to Open Questions.</p>
+<h3 id="information-hierarchy">Information Hierarchy<a class="headerlink" href="#information-hierarchy" title="Permanent link">&para;</a></h3>
+<ol>
+<li><strong>What does the kitchen have, and how many?</strong> Each cell's icon and <code>×N</code>.</li>
+<li><strong>Is anything about to go off?</strong> The San Hô frame, meter and triangle.</li>
+<li><strong>How much room is left?</strong> <code>N free</code> in the header.</li>
+<li><strong>What will Butcher all do?</strong> Its label always states how many fish it butchers and how many it keeps.</li>
+<li><strong>On request only, by tapping a cell:</strong> minutes left and Discard. Minutes are not shown by default so the store never
+   reads like a countdown (Anti-Pillars).</li>
+<li><strong>Passing:</strong> one spoil line, no sound, no push notification.</li>
+</ol>
+<p>Strings are written in English, as in <code>hold.md</code>; the Vietnamese strings of <code>meat-storage.md</code> ("Kho thịt đầy", "Làm thịt
+tất cả", "trống", "Bỏ ô") are mapped in Localization Considerations.</p>
+<hr />
+<h2 id="states-variants">States &amp; Variants<a class="headerlink" href="#states-variants" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>State / Variant</th>
+<th>Trigger</th>
+<th>What changes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Default</strong></td>
+<td>Opens with at least one filled cell and room left</td>
+<td>Grid, <code>N free</code>, empty detail strip; <strong>Butcher all</strong> reads <code>Butcher N · keep M</code></td>
+</tr>
+<tr>
+<td><strong>Empty store</strong></td>
+<td>No meat yet (first visit, or every cell used up)</td>
+<td>Every cell is an empty cell (<code>empty</code>); no extra text (Empty State: the empty cells say it)</td>
+</tr>
+<tr>
+<td><strong>Cell: Fresh</strong></td>
+<td>Just butchered; more than 25% of the shelf life left</td>
+<td>Icon, <code>×N</code>, Life Meter with solid Kem segments and 1 px outlines for the missing ones</td>
+</tr>
+<tr>
+<td><strong>Cell: Spoiling</strong></td>
+<td><code>slot_life_left ≤ meat_shelf_life × meat_warn_ratio</code> (<code>meat-storage.md</code> rule 12)</td>
+<td>2 px San Hô frame, San Hô meter segments, warning triangle in the corner: three signals, two of them not colour</td>
+</tr>
+<tr>
+<td><strong>Cell: Empty</strong></td>
+<td>New cell, or a cell just emptied (sold out, spoiled, discarded)</td>
+<td>1 px frame, <code>empty</code></td>
+</tr>
+<tr>
+<td><strong>Cell selected</strong></td>
+<td>Tap on a filled cell</td>
+<td>2 px Kem frame; the detail strip shows <code>Name · N min left</code> and <strong>Discard</strong>. Tapping another cell moves the selection; tapping an empty cell, the same cell again or blank space clears it. Under one minute reads <code>&lt;1 min left</code></td>
+</tr>
+<tr>
+<td><strong>Store full</strong></td>
+<td>No empty cell</td>
+<td><code>0 free</code>; <strong>Butcher all</strong> Gated, label <code>Meat store full</code> (rule 3)</td>
+</tr>
+<tr>
+<td><strong>Nothing to butcher</strong></td>
+<td>The hold has no fish that rule 4 would butcher, and the store is not full</td>
+<td><strong>Butcher all</strong> Gated, label <code>Nothing to butcher</code></td>
+</tr>
+<tr>
+<td><strong>Kitchen butchers or sells while open</strong></td>
+<td>The kitchen butchers a fish or sells a portion while the screen is open</td>
+<td>A cell appears or its <code>×N</code> changes; <code>N free</code> and the Butcher all label recompute at once. A selected cell stays selected unless it empties</td>
+</tr>
+<tr>
+<td><strong>Cell empties between others</strong></td>
+<td>A cell in the middle sells out, spoils or is discarded</td>
+<td>The cells after it shift back one place, so filled cells stay packed from the top left (the store is a packed list in butchering order). The selected cell and the Discard target follow the cell, not the position</td>
+</tr>
+<tr>
+<td><strong>Cell spoils while open</strong></td>
+<td>A cell expires while the screen is open</td>
+<td>The cell turns empty; the spoil line shows in zone C, silently. A selected cell is deselected if it is the one that spoiled</td>
+</tr>
+<tr>
+<td><strong>Spoil line</strong></td>
+<td>A cell expired and no cell is selected</td>
+<td><code>1 Snapper cell spoiled (7 pieces)</code>, or <code>3 cells spoiled</code> when several expire together. It stays until the player selects a cell or leaves. No sound, no blame</td>
+</tr>
+<tr>
+<td><strong>Spoil while another cell is selected</strong></td>
+<td>A cell expires while the detail strip shows a different cell</td>
+<td>The detail strip does not change (Discard must not move under a finger); the spoil line waits until the selection clears</td>
+</tr>
+<tr>
+<td><strong>Discard confirm</strong></td>
+<td>Tap <strong>Discard</strong></td>
+<td>Confirmation Dialog: title <code>Discard Copper Snapper?</code>, body <code>7 portions will be lost.</code>; when the cell holds a piece reserved for a special guest, a second line <code>Held for [guest name].</code> Buttons: <code>Discard</code> (Secondary, left, unsafe) and <code>Keep</code> (Primary, right, safe). Back and the scrim mean <code>Keep</code></td>
+</tr>
+<tr>
+<td><strong>Discard confirm: cell gone</strong></td>
+<td>The cell sells out or spoils while the dialog is open</td>
+<td>The dialog closes with no change</td>
+</tr>
+<tr>
+<td><strong>Meat store unavailable</strong></td>
+<td>No <code>IMeatStore</code> exists</td>
+<td>The Hold header button is hidden, so this screen cannot open (same rule as the Butcher half in <code>hold.md</code>)</td>
+</tr>
+<tr>
+<td><strong>Missing sprite</strong></td>
+<td>A species with an unknown id or no meat sprite</td>
+<td>The icon becomes the fallback silhouette (TR-species-007); the rest of the cell is normal</td>
+</tr>
+<tr>
+<td><strong>Large Text</strong></td>
+<td>Setting on</td>
+<td>Text ×1.3 and wraps; the button and the detail strip grow to 72 pt (see Layout Zones). The grid and icons are art and do not change</td>
+</tr>
+<tr>
+<td><strong>Left-handed layout</strong></td>
+<td>Setting on</td>
+<td>No change: the layout is symmetric and the main button is full width</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Decisions proposed by Claude and accepted by the user (2026-12-19):</strong></p>
+<ol>
+<li><strong>Fresh meter segments are Kem, not green.</strong> <code>meat-storage.md</code> says "thanh xanh" for Fresh; the Segmented Meter pattern
+   uses solid Kem, and the art bible reserves San Hô for "be careful". Kem keeps Spoiling the only coloured state.</li>
+<li><strong><code>Nothing to butcher</code> when N = 0.</strong> The GDD only says the button always states both counts; <code>Butcher 0 · keep 3</code> reads
+   oddly.</li>
+<li><strong>The spoil line lives on this screen only</strong>, and only shows for cells that spoil while it is open. The GDD does not
+   say where the line shows, and putting it on the ship would amend an approved spec. The cost: meat that spoils while the
+   player is away or diving is not announced. Carried to Open Questions with the alternative (the store remembers unseen
+   spoils and shows them at the next open).</li>
+<li><strong>The Discard confirm is a new irreversible loss.</strong> <code>hud-menus.md</code> rule 5 and the Confirmation Dialog pattern allow a
+   confirm only for releasing a rare creature and for ending packing; both need this third case. Carried to Open
+   Questions.</li>
+</ol>
+<hr />
+<h2 id="interaction-map">Interaction Map<a class="headerlink" href="#interaction-map" title="Permanent link">&para;</a></h2>
+<p>Mapping interactions for: <strong>touch, one finger</strong> (Android; iOS after MVP). No gamepad, keyboard or mouse. Every action is
+a tap: no drag and drop, no long press, no swipe to discard.</p>
+<table>
+<thead>
+<tr>
+<th>Component</th>
+<th>Action</th>
+<th>Immediate feedback</th>
+<th>Outcome</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Back (Icon Button) / Android Back</td>
+<td>Tap / press</td>
+<td>Icon down 1 px</td>
+<td>Returns to the Hold. <code>sfx_tap</code>. With a confirm dialog open, Back means <code>Keep</code></td>
+</tr>
+<tr>
+<td>Meat Cell (filled)</td>
+<td>Tap</td>
+<td>2 px Kem frame; the detail strip shows the species, minutes left and <strong>Discard</strong></td>
+<td>Selects the cell. <code>sfx_tap</code></td>
+</tr>
+<tr>
+<td>Meat Cell (selected)</td>
+<td>Tap again</td>
+<td>Frame clears; the detail strip empties</td>
+<td>Deselects. <code>sfx_tap</code></td>
+</tr>
+<tr>
+<td>Empty cell, space between cells</td>
+<td>Tap</td>
+<td>Selection frame clears, if any</td>
+<td>Deselects, no sound</td>
+</tr>
+<tr>
+<td>Grid</td>
+<td>Vertical drag (only with more than 12 cells)</td>
+<td>Scrolls</td>
+<td>A drag past <code>drag_slop</code> scrolls and never lifts a cell</td>
+</tr>
+<tr>
+<td><strong>Discard</strong> (Button (Secondary))</td>
+<td>Tap</td>
+<td>Button down 1 px; the confirm dialog opens (0.1 s)</td>
+<td>Opens the Discard confirm. <code>sfx_tap</code></td>
+</tr>
+<tr>
+<td><strong>Butcher all</strong> (Button (Primary))</td>
+<td>Tap</td>
+<td>The fish leave the hold; new Fresh cells fill from the first free place; <code>N free</code> falls; the label recomputes</td>
+<td>Butchers N fish at once, no confirm, not undoable (<code>meat-storage.md</code> rule 5). One <code>sfx_chop</code> for the whole tap</td>
+</tr>
+<tr>
+<td><strong>Butcher all</strong> (Gated: <code>Meat store full</code>)</td>
+<td>Tap</td>
+<td><code>0 free</code> shakes once (0.2 s, 4 pt; no shake with Reduce Motion)</td>
+<td>Nothing changes. <code>sfx_deny</code></td>
+</tr>
+<tr>
+<td><strong>Butcher all</strong> (Gated: <code>Nothing to butcher</code>)</td>
+<td>Tap</td>
+<td>No shake</td>
+<td>Nothing changes. <code>sfx_deny</code></td>
+</tr>
+<tr>
+<td>Confirm: <code>Discard</code></td>
+<td>Tap</td>
+<td>Dialog closes (0.1 s); the cell empties at once and the cells after it shift back; the detail strip empties; <code>N free</code> rises by 1</td>
+<td>The whole cell is lost. <code>sfx_tap</code></td>
+</tr>
+<tr>
+<td>Confirm: <code>Keep</code> / scrim / Back</td>
+<td>Tap / press</td>
+<td>Dialog closes</td>
+<td>Nothing changes. <code>sfx_tap</code></td>
+</tr>
+<tr>
+<td>Any button while the screen opens</td>
+<td>Tap within <code>panel_time</code> + <code>tap_guard</code></td>
+<td>—</td>
+<td>Ignored, no sound (Input Guard)</td>
+</tr>
+<tr>
+<td>Screen open, every second</td>
+<td>none (time passes)</td>
+<td>A cell whose lit segments, state or minutes changed is redrawn; nothing else moves</td>
+<td>A Fresh cell becomes Spoiling within 1 s of the threshold (frame, triangle, one lit segment)</td>
+</tr>
+</tbody>
+</table>
+<p>No haptics: <code>audio-haptics.md</code> rule 19 says buttons never vibrate. The grey look of <strong>Butcher all</strong> in the States table is
+the <strong>Gated</strong> state of Button (Primary): night plate, dashed 1 px Kem outline, a label that says why, never a dimmed button.</p>
+<blockquote>
+<p>One <code>sfx_chop</code> for the whole Butcher all tap was proposed by Claude: the GDD lists <code>sfx_chop</code> for each butchered fish,
+and ten knocks in a row for five fish would be loud. To confirm with the sound designer.</p>
+</blockquote>
+<hr />
+<h2 id="data-requirements">Data Requirements<a class="headerlink" href="#data-requirements" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Data</th>
+<th>Source</th>
+<th>Read / Write</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Filled cells: species, pieces left, life left</td>
+<td><code>IMeatStore.Cells</code></td>
+<td>Read</td>
+<td>A packed list in butchering order; redraw on <code>Changed</code></td>
+</tr>
+<tr>
+<td>Cell state (Fresh / Spoiling / Empty)</td>
+<td><code>IMeatStore.StateOf(i)</code></td>
+<td>Read</td>
+<td>The store computes the Spoiling threshold; the UI never does</td>
+</tr>
+<tr>
+<td>Store size, free cells</td>
+<td><code>SlotCount</code>, <code>FreeCells</code></td>
+<td>Read</td>
+<td><code>N free</code> in the header</td>
+</tr>
+<tr>
+<td>Life Meter segments, cell state, minutes left</td>
+<td><code>MeatCell.LifeLeft</code> and <code>meat_shelf_life</code> (tuning)</td>
+<td>Read</td>
+<td>Lit segments = ⌈4 × LifeLeft / <code>meat_shelf_life</code>⌉; minutes = ⌈LifeLeft / 60⌉. <strong><code>AdvanceShelfLife</code> raises <code>Changed</code> only when a cell is dropped, so these values change with no event.</strong> The view therefore refreshes <strong>once per second while the screen is open</strong>, and on <code>Changed</code>; it redraws only a cell whose shown value changed (lit segments, state, or minutes of the selected cell) and allocates nothing</td>
+</tr>
+<tr>
+<td>Butcher all preview (N to butcher, M to keep)</td>
+<td><code>IMeatStore.PreviewButcherAll()</code></td>
+<td>Read</td>
+<td>Same function as <code>ButcherAll()</code>, so the label and the result never differ; recompute on <code>Changed</code> and when the hold changes</td>
+</tr>
+<tr>
+<td>Butcher all</td>
+<td><code>IMeatStore.ButcherAll()</code></td>
+<td><strong>Write</strong></td>
+<td>Returns the count butchered</td>
+</tr>
+<tr>
+<td>Discard a cell</td>
+<td><code>IMeatStore.TryDiscard(index)</code></td>
+<td><strong>Write</strong></td>
+<td>The view resolves the selected cell to its index at confirm time; <code>false</code> if the cell is already gone</td>
+</tr>
+<tr>
+<td>Piece reserved for a special guest</td>
+<td>Special Guests, <code>IGuestKitchen.ReservedMeat(species)</code></td>
+<td>Read</td>
+<td>Only for the second line of the Discard confirm. <strong>Today it returns a count, not the guest's name</strong> (see Open Questions)</td>
+</tr>
+<tr>
+<td>Species name, meat icon</td>
+<td>Species &amp; Dish Database + StringTable</td>
+<td>Read</td>
+<td>Missing sprite → fallback silhouette (TR-species-007)</td>
+</tr>
+<tr>
+<td>Spoil events</td>
+<td><code>IMeatStore.Spoiled</code> (species, pieces)</td>
+<td>Read (subscribe)</td>
+<td>Feeds the spoil line</td>
+</tr>
+<tr>
+<td>Large Text, Reduce Motion</td>
+<td>Settings</td>
+<td>Read</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>The UI owns only the <strong>selected cell (held by reference to the cell, not by position)</strong> and the text of the spoil line.
+Every change goes through a store command, so the save stays consistent.</p>
+<hr />
+<h2 id="events-fired">Events Fired<a class="headerlink" href="#events-fired" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Player action</th>
+<th>Event fired</th>
+<th>Payload</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Screen opens</td>
+<td><code>MeatStoreOpened</code></td>
+<td>filled cells, free cells, Spoiling cells</td>
+</tr>
+<tr>
+<td>Cell selected</td>
+<td><code>MeatCellSelected</code></td>
+<td>species, Fresh or Spoiling</td>
+</tr>
+<tr>
+<td>Butcher all tapped (works)</td>
+<td><code>MeatButcherAllUsed</code></td>
+<td>fish butchered, fish kept</td>
+</tr>
+<tr>
+<td>Butcher all tapped (Gated)</td>
+<td><code>MeatButcherAllRefused</code></td>
+<td>reason: store full or nothing to butcher</td>
+</tr>
+<tr>
+<td>Discard tapped</td>
+<td><code>MeatDiscardAsked</code></td>
+<td>species, whether a piece is reserved</td>
+</tr>
+<tr>
+<td>Discard confirmed</td>
+<td><code>MeatCellDiscarded</code></td>
+<td>species, pieces lost, whether a piece was reserved</td>
+</tr>
+<tr>
+<td><code>Keep</code> chosen in the dialog</td>
+<td><code>MeatDiscardCancelled</code></td>
+<td>species</td>
+</tr>
+<tr>
+<td>Grid scroll, tap on blank space</td>
+<td>none</td>
+<td>Transient</td>
+</tr>
+</tbody>
+</table>
+<p>None of these UX events change saved state. <code>ButcherAll()</code> and <code>TryDiscard()</code> do, so flag them for architecture. Audio &amp;
+Haptics listens for Butcher all (<code>sfx_chop</code>), a refused Butcher all (<code>sfx_deny</code>) and taps (<code>sfx_tap</code>). The spoil event
+(<code>CellSpoiled</code>) is raised by the store; this screen only listens to it.</p>
+<hr />
+<h2 id="transitions-animations">Transitions &amp; Animations<a class="headerlink" href="#transitions-animations" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>Enter:</strong> the screen replaces the Hold's content: the Hold slides out to the left and the Meat store slides in from the
+  right over <code>panel_time</code> (0.2 s), then Input Guard (0.25 s). The slide direction was proposed by Claude: the Panel Flow
+  pattern does not yet say how "Replace" moves.</li>
+<li><strong>Exit:</strong> the reverse, 0.2 s, back to the Hold exactly as it was.</li>
+<li><strong>Discard confirm:</strong> fades in and out over 0.1 s (Confirmation Dialog pattern).</li>
+<li><strong>Select a cell:</strong> the Kem frame and the detail strip content appear at once, no tween. The Life Meter changes
+  segments at once (Segmented Meter pattern).</li>
+<li><strong>Cells shift back</strong> after a cell in the middle empties: they slide into the gap over 0.1 s, the same beat as the
+  Hold's snap. A tap during the slide selects the cell under the finger at touch-down.</li>
+<li><strong>Butcher all:</strong> the new Fresh cells appear at once in one frame, with one <code>sfx_chop</code> and no effect of their own.</li>
+<li><strong>A cell spoils:</strong> the cell turns empty at once and the spoil line appears at once: no fade, no slide, no sound.
+  Spoilage is meant to be a non-event.</li>
+<li><strong><code>0 free</code> shake</strong> (Butcher all refused because the store is full): once, 0.2 s, 4 pt.</li>
+<li><strong>Reduce Motion:</strong> no slides and no shakes; every change appears at once. Sounds still play. On Android it defaults to
+  on when the system animation scale is 0 (<code>design/accessibility-requirements.md</code>).</li>
+</ul>
+<hr />
+<h2 id="input-method-completeness-checklist">Input Method Completeness Checklist<a class="headerlink" href="#input-method-completeness-checklist" title="Permanent link">&para;</a></h2>
+<p><strong>Touch</strong> (the only supported method):</p>
+<ul class="task-list">
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled checked/><span class="task-list-indicator"></span></label> The main action, Butcher all, sits at the bottom of the screen, in the thumb's reach</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled checked/><span class="task-list-indicator"></span></label> Buttons at least 48 × 48 pt, 8 pt apart; grid cells 116 × 96 pt</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled checked/><span class="task-list-indicator"></span></label> Tap versus scroll disambiguated by <code>drag_slop</code>: a drag past it scrolls and never lifts a cell</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled checked/><span class="task-list-indicator"></span></label> Back behaviour defined: returns to the Hold; with a confirm dialog open, Back means <code>Keep</code></li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled checked/><span class="task-list-indicator"></span></label> Accidental loss guarded: Discard always asks once; Butcher all loses nothing (fish become meat), so
+  <code>meat-storage.md</code> rule 5 asks no confirm</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled checked/><span class="task-list-indicator"></span></label> Accidental input guarded: Input Guard after opening</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled checked/><span class="task-list-indicator"></span></label> No action needs a precise drag</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled checked/><span class="task-list-indicator"></span></label> Left-handed variant: not needed, the layout is symmetric and the main button is full width</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>The top row of cells is out of one-thumb reach</strong> when holding the phone with one hand (the first row is about
+  600 pt above the bottom edge). The Interaction Map does not solve it (Open Questions)</li>
+</ul>
+<p>Keyboard, mouse and gamepad blocks are dropped: the game supports none of them.</p>
+<hr />
+<h2 id="accessibility">Accessibility<a class="headerlink" href="#accessibility" title="Permanent link">&para;</a></h2>
+<p>Committed tier: <strong>Standard</strong> (<code>design/accessibility-requirements.md</code>).</p>
+<ul>
+<li><strong>Contrast:</strong> Kem on <code>#102838</code> 13.34:1; secondary text 7.31:1; Mực on Amber (Butcher all) 9.94:1; the Gated state is Kem
+  on the night plate. San Hô <code>#F06050</code> on the night plate is 4.70:1, so it is used <strong>only for the frame, the meter
+  segments and the triangle</strong> (graphics, 3:1 minimum) and never for text.</li>
+<li><strong>Text size:</strong> title 24 pt, labels and <code>×N</code> 16 pt, secondary text and <code>empty</code> 13 pt; Large Text ×1.3 wraps, never cut and
+  never shrunk.</li>
+<li><strong>Not colour alone:</strong> a Spoiling cell has the triangle (a shape), a 2 px frame instead of 1 px, and a single lit meter
+  segment (a count). A selected cell differs from a plain one by frame thickness and by the detail strip content. The
+  Gated button differs by its dashed outline and a label that states the reason. Minutes left are written out on tap.</li>
+<li><strong>Cognitive:</strong> no countdown anywhere; the meter steps; the spoil line carries no blame and no sound.</li>
+<li><strong>Motor:</strong> every action is one tap; no drag, no time limit.</li>
+<li><strong>Reduced motion:</strong> see Transitions.</li>
+<li><strong>Screen readers:</strong> out of scope for Standard; labels come from the string table.</li>
+<li><strong>For the project-wide document:</strong> the Color-as-Only-Indicator Audit in <code>design/accessibility-requirements.md</code> needs a
+  row for Spoiling meat (San Hô → triangle, thicker frame, one lit segment). Carried to Open Questions; this skill does
+  not edit that file.</li>
+</ul>
+<hr />
+<h2 id="localization-considerations">Localization Considerations<a class="headerlink" href="#localization-considerations" title="Permanent link">&para;</a></h2>
+<p>Strings in this spec are written in English. The Vietnamese strings that already exist in <code>meat-storage.md</code>:</p>
+<table>
+<thead>
+<tr>
+<th>Spec (EN)</th>
+<th>Vietnamese from the GDD</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Meat store</code></td>
+<td>Kho thịt</td>
+</tr>
+<tr>
+<td><code>Butcher N · keep M</code></td>
+<td>Làm thịt N con · để lại M con</td>
+</tr>
+<tr>
+<td><code>Meat store full</code></td>
+<td>Kho thịt đầy</td>
+</tr>
+<tr>
+<td><code>empty</code></td>
+<td>trống</td>
+</tr>
+<tr>
+<td><code>Discard</code></td>
+<td>Bỏ ô</td>
+</tr>
+<tr>
+<td><code>1 Snapper cell spoiled (7 pieces)</code></td>
+<td>1 ô thịt Snapper đã hư (7 miếng)</td>
+</tr>
+</tbody>
+</table>
+<p>Strings with <strong>no Vietnamese text yet</strong>, to be written before story 012: <code>Nothing to butcher</code>, <code>N min left</code>,
+<code>&lt;1 min left</code>, <code>Keep</code>, <code>Held for [guest name]</code>, <code>N cells spoiled</code>, <code>N portions will be lost.</code>, <code>Discard [species]?</code>.</p>
+<p>Widths are estimates from a 0.6 em character width; measure with the real font.</p>
+<table>
+<thead>
+<tr>
+<th>Text</th>
+<th>Longest now</th>
+<th>Room</th>
+<th>Rule at +40%</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Meat store</code> / Kho thịt</td>
+<td>10</td>
+<td>Header, about 235 pt after the Back button and <code>N free</code></td>
+<td>One line; with Large Text it wraps to 2 lines and the grid viewport shrinks (the grid scrolls, cells never shrink)</td>
+</tr>
+<tr>
+<td><code>N free</code></td>
+<td><code>12 free</code> (7)</td>
+<td>Header</td>
+<td>One line</td>
+</tr>
+<tr>
+<td><code>×N</code> on a cell</td>
+<td><code>×24</code> (3)</td>
+<td>116 pt cell, beside the 48 pt icon</td>
+<td>Plain integer</td>
+</tr>
+<tr>
+<td><code>empty</code> / trống</td>
+<td>5</td>
+<td>116 pt cell</td>
+<td>One line</td>
+</tr>
+<tr>
+<td>Detail strip <code>Copper Snapper · 14 min left</code></td>
+<td>28</td>
+<td>254 pt (after the Discard button)</td>
+<td>Wraps to 2 lines in the 56 pt strip; with Large Text the strip is 72 pt</td>
+</tr>
+<tr>
+<td><code>Discard</code> / Bỏ ô</td>
+<td>7</td>
+<td>104 pt button</td>
+<td>The button widens up to 140 pt and the strip text wraps</td>
+</tr>
+<tr>
+<td><code>Butcher N · keep M</code></td>
+<td><code>Butcher 12 · keep 12</code> (20); Vietnamese <code>Làm thịt 12 con · để lại 12 con</code> (31)</td>
+<td>Button, 334 pt inside</td>
+<td>The Vietnamese is already long: one line at normal size, 2 lines with Large Text or +40% (button 72 pt)</td>
+</tr>
+<tr>
+<td><code>Meat store full</code> / <code>Nothing to butcher</code></td>
+<td>18</td>
+<td>Button</td>
+<td>One line at normal size</td>
+</tr>
+<tr>
+<td>Spoil line</td>
+<td><code>1 Snapper cell spoiled (7 pieces)</code> (33)</td>
+<td>Strip, 366 pt</td>
+<td>Wraps to 2 lines</td>
+</tr>
+<tr>
+<td>Dialog title <code>Discard Copper Snapper?</code></td>
+<td>23</td>
+<td>300 pt dialog</td>
+<td>Wraps; the dialog grows</td>
+</tr>
+<tr>
+<td>Dialog body <code>Held for [guest name].</code></td>
+<td>guest name length unknown</td>
+<td>300 pt dialog</td>
+<td>Wraps to 2–3 lines. <strong>HIGH PRIORITY</strong> for dialog height, because guest names vary</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="acceptance-criteria">Acceptance Criteria<a class="headerlink" href="#acceptance-criteria" title="Permanent link">&para;</a></h2>
+<ul class="task-list">
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>MS-AC-01 Open and Back:</strong> from the Hold, tap the Meat store button; the screen slides in from the right in 0.2 s,
+  and taps in the first 0.45 s do nothing; Back returns to the Hold with the tray and the pile as they were.</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>MS-AC-02 Grid:</strong> a 12-cell store holding 5 cells of meat: 4 rows × 3 columns; the 5 filled cells run from the top
+  left in butchering order, each with icon, <code>×N</code> and Life Meter; the other 7 read <code>empty</code>; no cell shows minutes.</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>MS-AC-03 Spoiling:</strong> with the default shelf life of 20 minutes and a warning ratio of 0.25, a cell with 6 minutes left is Fresh and a cell with 5 minutes left has a 2 px San Hô frame, one lit
+  meter segment and a triangle in the corner; in a greyscale screenshot a tester can still tell it from a Fresh cell by
+  the triangle and the frame thickness.</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>MS-AC-04 Select:</strong> tapping the Silverling cell shows the species, the minutes and Discard in the detail strip;
+  tapping it again or blank space clears it. With it selected, a cell before it sells out and the cells shift back: the
+  selected cell is still the Silverling.</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>MS-AC-05 Discard:</strong> Discard opens <code>Discard Copper Snapper?</code>; <code>Keep</code>, the scrim and Back change nothing; <code>Discard</code>
+  empties the cell, the cells after it shift back and <code>N free</code> rises by 1. A cell holding a piece reserved for a special
+  guest adds <code>Held for [guest name].</code> to the dialog. A cell that sells out while the dialog is open closes the dialog with
+  no change.</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>MS-AC-06 Butcher all label and result:</strong> the hold has 3 fish that rule 4 butchers (a species with no cell yet that an unlocked dish needs) and 2
+  that it does not, and the store has room: the label reads <code>Butcher 3 · keep 2</code>; tapping it makes 3 Fresh cells appear in one frame with one
+  <code>sfx_chop</code>, leaves exactly 2 fish in the hold and changes the label to <code>Nothing to butcher</code>. No confirm, no undo.</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>MS-AC-07 Gated:</strong> with the store full the button is Gated with the label <code>Meat store full</code>; tapping it plays
+  <code>sfx_deny</code>, shakes <code>0 free</code> once (no shake with Reduce Motion) and changes nothing. The same check for <code>Nothing to
+  butcher</code>, without the shake.</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>MS-AC-08 Spoil line:</strong> a Snapper cell with 7 pieces expires while the screen is open: the cell turns empty at once,
+  one line <code>1 Snapper cell spoiled (7 pieces)</code> shows in the detail strip, with no sound and no push notification. If
+  another cell is selected at that moment the detail strip does not change until the selection clears.</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>MS-AC-09 Kitchen while open:</strong> with the screen open the kitchen sells a portion: that cell's <code>×N</code> falls, and <code>N
+  free</code> and the Butcher all label recompute at once; a cell that sells out makes the later cells shift back in 0.1 s.</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>MS-AC-10 Empty store:</strong> a store with no meat shows only <code>empty</code> cells and no extra text.</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>MS-AC-11 Layout:</strong> on 16:9 (390 × 693 pt) with a 12-cell store and Large Text on, all four zones are visible
+  without scrolling the screen, buttons are at least 48 pt and no text is cut. With 16 cells the grid scrolls and half of
+  the fifth row shows. Evidence: a screenshot per store size in <code>production/qa/evidence/</code>.</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>MS-AC-12 Greyscale:</strong> a greyscale screenshot lets a tester tell a Fresh cell from a Spoiling one, a selected cell
+  from a plain one, and the Gated button from the normal one.</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>MS-AC-13 Reduce Motion:</strong> with it on there are no slides and no shakes; every change appears at once and sounds
+  still play.</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>MS-AC-15 Refresh:</strong> a cell has 6 minutes left of a 20-minute shelf life; leave the screen open and untouched: within
+  1 s after the 5-minute mark it shows the San Hô frame, the triangle and one lit segment, and its minutes (when selected)
+  read one less.</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>MS-AC-16 Cost:</strong> the cells are already drawn in the first frame of the slide-in (no empty grid shows), and the
+  once-per-second refresh allocates no memory and redraws only cells whose shown value changed.</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>MS-AC-17 Hold header button:</strong> in the Hold with 5 cells filled of 12, the header shows the meat icon and <code>5/12</code>;
+  tapping it opens this screen; with no meat store the button is not shown.</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>MS-AC-14 Playtest (advisory, GDD AC-11):</strong> 5 players, 30 minutes: at most 1 says spoiled meat was annoying.</li>
+</ul>
+<hr />
+<h2 id="open-questions">Open Questions<a class="headerlink" href="#open-questions" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Question</th>
+<th>Who decides</th>
+<th>When</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>No player journey map. Author <code>design/player-journey.md</code> from <code>.claude/docs/templates/player-journey.md</code></td>
+<td>User</td>
+<td>Before Production</td>
+</tr>
+<tr>
+<td>~~Amend <code>design/ux/hold.md</code>: the header gains the Meat store Icon Button with its count; Navigation Position links to this screen~~ Done 2026-12-19</td>
+<td>User</td>
+<td>Done</td>
+</tr>
+<tr>
+<td>The performance criterion MS-AC-16 has no millisecond limit because <code>project.yaml</code> sets no frame budget. Add one when the project's frame budget is set</td>
+<td>User</td>
+<td>Before Polish</td>
+</tr>
+<tr>
+<td>Amend <code>design/ux/interaction-patterns.md</code>: Panel Flow gets "Hold → Meat store" as a Replace and its slide direction; Confirmation Dialog gains the Discard case; add the patterns Meat Cell, Life Meter (4-segment variant of Segmented Meter) and the detail strip</td>
+<td>User</td>
+<td>When this spec is approved</td>
+</tr>
+<tr>
+<td>Amend <code>design/gdd/hud-menus.md</code> rule 5: discarding a cell is a third irreversible loss that asks once</td>
+<td>User</td>
+<td>When this spec is approved</td>
+</tr>
+<tr>
+<td>The spoil line shows only while this screen is open, so meat that spoils while the player is away or diving is not announced. Alternatives: the store remembers unseen spoils (a saved field) and shows them at the next open, or a small line on the ship</td>
+<td>User</td>
+<td>Before story 012</td>
+</tr>
+<tr>
+<td><code>IGuestKitchen.ReservedMeat(species)</code> returns a count, not the name of the guest holding the piece, and the Discard dialog needs the name</td>
+<td>lead-programmer</td>
+<td>Before story 012</td>
+</tr>
+<tr>
+<td><code>meat-storage.md</code> says "thanh xanh" for a Fresh cell; this spec uses solid Kem segments (Segmented Meter). Update the GDD to match</td>
+<td>game-designer</td>
+<td>When this spec is approved</td>
+</tr>
+<tr>
+<td>One <code>sfx_chop</code> for the whole Butcher all tap instead of one per fish</td>
+<td>sound-designer</td>
+<td>Story 010</td>
+</tr>
+<tr>
+<td>The top row of cells is out of one-thumb reach (about 600 pt above the bottom edge). Anchor the grid to the bottom, or accept it?</td>
+<td>User</td>
+<td>First device test</td>
+</tr>
+<tr>
+<td>Add a row for Spoiling meat (San Hô → triangle, thicker frame, one lit segment) to the Color-as-Only-Indicator Audit in <code>design/accessibility-requirements.md</code></td>
+<td>User</td>
+<td>When this spec is approved</td>
+</tr>
+<tr>
+<td>Large Text plus a translated title that wraps makes the header 2 lines and the total about 8 pt over 652 pt in the tightest case; the grid then scrolls a little. Accept, or trim elsewhere?</td>
+<td>User</td>
+<td>First device test</td>
+</tr>
+<tr>
+<td>Vietnamese text for the strings the GDD does not give (see Localization Considerations)</td>
+<td>writer</td>
+<td>Before story 012</td>
+</tr>
+</tbody>
+</table>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Trở lại mục lục
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Chân trang" >
+        
+          
+          <a href="../hold/" class="md-footer__link md-footer__link--prev" aria-label="Trước: UX Spec: Hold (packing screen)">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Trước
+              </span>
+              <div class="md-ellipsis">
+                UX Spec: Hold (packing screen)
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../pause/" class="md-footer__link md-footer__link--next" aria-label="Sau: UX Spec: Pause (dive pause menu)">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Sau
+              </span>
+              <div class="md-ellipsis">
+                UX Spec: Pause (dive pause menu)
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.sections", "navigation.top", "navigation.footer", "toc.follow", "search.highlight", "search.suggest", "content.action.edit", "content.code.copy"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u0110\u00e3 sao ch\u00e9p", "clipboard.copy": "Sao ch\u00e9p v\u00e0o b\u1ed9 nh\u1edb t\u1ea1m", "search.result.more.one": "1 t\u1eeb kh\u00e1c trong trang", "search.result.more.other": "# t\u1eeb kh\u00e1c trong trang", "search.result.none": "Kh\u00f4ng t\u00ecm th\u1ea5y t\u00e0i li\u1ec7u li\u00ean quan", "search.result.one": "1 t\u00e0i li\u1ec7u li\u00ean quan", "search.result.other": "# t\u00e0i li\u1ec7u li\u00ean quan", "search.result.placeholder": "Nh\u1eadp \u0111\u1ec3 b\u1eaft \u0111\u1ea7u t\u00ecm ki\u1ebfm", "search.result.term.missing": "Kh\u00f4ng", "select.version": "Ch\u1ecdn phi\u00ean b\u1ea3n"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../../wiki/playground.js"></script>
+      
+    
+  </body>
+</html>

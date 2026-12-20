@@ -1,0 +1,3145 @@
+
+<!doctype html>
+<html lang="vi" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Game design wiki of Ocean Restaurant">
+      
+      
+      
+        <link rel="canonical" href="https://whoohoo-game.github.io/ocean-restaurant-wiki/ux/pause/">
+      
+      
+        <link rel="prev" href="../meat-store/">
+      
+      
+        <link rel="next" href="../ship/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>UX Spec: Pause (dive pause menu) - Ocean Restaurant</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Be+Vietnam+Pro:300,300i,400,400i,700,700i%7CJetBrains+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Be Vietnam Pro";--md-code-font:"JetBrains Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../wiki/theme.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  <!-- The wiki is public but should not show up in search engines. -->
+  <meta name="robots" content="noindex, nofollow">
+
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#ux-spec-pause-dive-pause-menu" class="md-skip">
+          Bỏ qua
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Đầu trang">
+    <a href="../.." title="Ocean Restaurant" class="md-header__button md-logo" aria-label="Ocean Restaurant" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Ocean Restaurant
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              UX Spec: Pause (dive pause menu)
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Tìm kiếm" placeholder="Tìm kiếm" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Tìm kiếm">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Xoá" aria-label="Xoá" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/Whoohoo-Game/ocean-restaurant" title="Xem mã nguồn" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Whoohoo-Game/ocean-restaurant
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Trang chủ
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../species/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Loài và món
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../needs-update/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Cần cập nhật (4)
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../gdd/game-concept/" class="md-tabs__link">
+          
+  
+  
+  Nền tảng
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../gdd/diver-movement/" class="md-tabs__link">
+          
+  
+  
+  Dưới nước
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../gdd/idle-restaurant/" class="md-tabs__link">
+          
+  
+  
+  Trên tàu
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../../gdd/hud-menus/" class="md-tabs__link">
+          
+  
+  
+  Giao diện và âm thanh
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../art/art-bible/" class="md-tabs__link">
+          
+  
+  
+  Art
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../gdd/gdd-cross-review-2026-12-16/" class="md-tabs__link">
+          
+  
+  
+  Nội bộ
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Thanh điều hướng" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Ocean Restaurant" class="md-nav__button md-logo" aria-label="Ocean Restaurant" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Ocean Restaurant
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/Whoohoo-Game/ocean-restaurant" title="Xem mã nguồn" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Whoohoo-Game/ocean-restaurant
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Trang chủ
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Loài và món
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../needs-update/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cần cập nhật (4)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Nền tảng
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Nền tảng
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gdd/game-concept/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Game Concept: Ocean Restaurant
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gdd/systems-index/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Systems Index: Ocean Restaurant
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gdd/game-flow/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Game Flow
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gdd/species-dish-database/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Species &amp; Dish Database
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gdd/save-offline-time/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Save &amp; Offline Time
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Dưới nước
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Dưới nước
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gdd/diver-movement/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Diver Movement &amp; One-Finger Controls
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gdd/lamp-colour-reveal/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lamp &amp; Colour Reveal
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gdd/oxygen-bag/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Oxygen &amp; Bag
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gdd/creature-behaviour/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Creature Behaviour
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gdd/hunting-tools/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Hunting Tools
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gdd/dive-generation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Dive Generation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gdd/rare-events/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Rare Events
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Trên tàu
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Trên tàu
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gdd/idle-restaurant/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Idle Restaurant
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gdd/meat-storage/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Meat Storage
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gdd/recipe-book/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Recipes &amp; Recipe Book
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gdd/upgrades/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Upgrades
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gdd/special-guests/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Special Guests
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Giao diện và âm thanh
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Giao diện và âm thanh
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gdd/hud-menus/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HUD &amp; Menus
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gdd/audio-haptics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Audio &amp; Haptics
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../accessibility-requirements/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Accessibility Requirements
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../interaction-patterns/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Interaction Pattern Library
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../hud/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HUD Design
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../bag-choice/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UX Spec: Bag Choice (bag-full panel)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../haul/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UX Spec: Haul (after-dive results)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../hold/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UX Spec: Hold (packing screen)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../meat-store/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UX Spec: Meat Store (ship panel)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UX Spec: Pause (dive pause menu)
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UX Spec: Pause (dive pause menu)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Mục lục">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Mục lục
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#purpose-player-need" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Purpose &amp; Player Need
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#player-context-on-arrival" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Player Context on Arrival
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#navigation-position" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Navigation Position
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#entry-exit-points" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Entry &amp; Exit Points
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#layout-specification" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Layout Specification
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Layout Specification">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#ascii-wireframe" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ASCII Wireframe
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#layout-zones" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Layout Zones
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#component-inventory" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Component Inventory
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#information-hierarchy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Information Hierarchy
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#states-variants" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        States &amp; Variants
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#interaction-map" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Interaction Map
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#data-requirements" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Data Requirements
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#events-fired" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Events Fired
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#transitions-animations" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Transitions &amp; Animations
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#input-method-completeness-checklist" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Input Method Completeness Checklist
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#accessibility" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Accessibility
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#localization-considerations" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Localization Considerations
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#acceptance-criteria" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Acceptance Criteria
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#open-questions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Open Questions
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ship/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UX Spec: Ship (main ship screen)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8" >
+        
+          
+          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Art
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Art
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../art/art-bible/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Art Bible: Ocean Restaurant
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../assets/asset-manifest/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Asset Manifest
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../assets/entity-inventory/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Visual Entity &amp; Screen Inventory
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../assets/specs/characters-assets/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Asset Specs — System: Characters
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../assets/specs/creatures-assets/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Asset Specs — System: Creatures
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../assets/specs/environment-assets/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Asset Specs — System: Environment &amp; VFX
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../assets/specs/ship-assets/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Asset Specs — System: Ship
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../assets/specs/ui-assets/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Asset Specs — System: UI
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_9" >
+        
+          
+          <label class="md-nav__link" for="__nav_9" id="__nav_9_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Nội bộ
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_9_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_9">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Nội bộ
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gdd/gdd-cross-review-2026-12-16/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Review chéo các GDD
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gdd/gdd-cross-review-2026-12-16-r2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Review chéo GDD lần 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gdd/gdd-cross-review-2026-12-16-r3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Review chéo GDD lần 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gdd/reviews/meat-storage-review-log/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Review Log — Meat Storage
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Mục lục">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Mục lục
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#purpose-player-need" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Purpose &amp; Player Need
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#player-context-on-arrival" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Player Context on Arrival
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#navigation-position" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Navigation Position
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#entry-exit-points" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Entry &amp; Exit Points
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#layout-specification" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Layout Specification
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Layout Specification">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#ascii-wireframe" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ASCII Wireframe
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#layout-zones" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Layout Zones
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#component-inventory" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Component Inventory
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#information-hierarchy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Information Hierarchy
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#states-variants" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        States &amp; Variants
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#interaction-map" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Interaction Map
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#data-requirements" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Data Requirements
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#events-fired" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Events Fired
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#transitions-animations" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Transitions &amp; Animations
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#input-method-completeness-checklist" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Input Method Completeness Checklist
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#accessibility" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Accessibility
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#localization-considerations" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Localization Considerations
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#acceptance-criteria" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Acceptance Criteria
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#open-questions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Open Questions
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+    <a href="https://github.com/Whoohoo-Game/ocean-restaurant/edit/main/design/ux/pause.md" title="Chỉnh sửa" class="md-content__button md-icon" rel="edit">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20.71 7.04c.39-.39.39-1.04 0-1.41l-2.34-2.34c-.37-.39-1.02-.39-1.41 0l-1.84 1.83 3.75 3.75M3 17.25V21h3.75L17.81 9.93l-3.75-3.75z"/></svg>
+    </a>
+  
+  
+
+
+<h1 id="ux-spec-pause-dive-pause-menu">UX Spec: Pause (dive pause menu)<a class="headerlink" href="#ux-spec-pause-dive-pause-menu" title="Permanent link">&para;</a></h1>
+<aside class="wk-infobox"><div class="wk-ib-head"><img class="wk-sprite" src="../../art/UI/Frames/ui_panel_night.png" alt="" width="32" height="32" loading="lazy"><span class="wk-px">UX Spec</span></div><img class="wk-shot" src="../../shots/08-pause-menu.png" alt="08-pause-menu" loading="lazy"><div class="wk-ib-status"><span class="wk-chip wk-chip-ok">Approved</span></div><dl class="wk-facts"><dt>Author</dt><dd>user + ux-designer</dd><dt>Last Updated</dt><dd>2026-12-17</dd><dt>Journey Phase(s)</dt><dd>Unknown (no player journey map); any time during a dive, and the usual way a dive ends once the ship has a winch</dd><dt>Platform Target</dt><dd>Android (MVP), iOS (after MVP); portrait, one-finger touch only, no gamepad</dd><dt>Template</dt><dd>UX Spec</dd></dl><a class="wk-edit" href="https://github.com/Whoohoo-Game/ocean-restaurant/edit/main/design/ux/pause.md">Sửa trang này trên GitHub</a></aside>
+
+<hr />
+<h2 id="purpose-player-need">Purpose &amp; Player Need<a class="headerlink" href="#purpose-player-need" title="Permanent link">&para;</a></h2>
+<p>The player arrives wanting to <strong>stop the dive safely and choose: carry on, change a setting, or go home now.</strong> The pause menu
+exists because a phone game is interrupted all the time (a call, a stop on the bus) and because, once the ship has a winch,
+going home on purpose is a real decision (<code>game-flow.md</code> rules 9–11). It must never cost anything by itself: oxygen, fish
+and the lamp stand still while it is open (<code>oxygen-bag.md</code> rule 3).</p>
+<p>The menu answers one question: <strong>"stay down, or go up?"</strong> It shows nothing new about the dive; the frozen HUD under it
+already shows oxygen and the bag.</p>
+<hr />
+<h2 id="player-context-on-arrival">Player Context on Arrival<a class="headerlink" href="#player-context-on-arrival" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>Chose to pause:</strong> tapped the HUD Pause button or pressed Back, usually to stop for real life, or (from ship milestone 2)
+  to Return to ship with the bag they have. From milestone 2 this is how most dives end (<code>hud-menus.md</code> Open Questions).</li>
+<li><strong>Sent here:</strong> the app went to the background and came back (<code>game-flow.md</code> rule 9). The player may not remember what was
+  happening; the frozen scene and HUD under the menu remind them.</li>
+<li><strong>Over the Bag choice:</strong> paused while the bag-full panel was open; Continue must bring that panel back exactly
+  (<code>design/ux/bag-choice.md</code>).</li>
+<li><strong>State of mind:</strong> neutral. No time pressure: nothing runs while paused.</li>
+</ul>
+<hr />
+<h2 id="navigation-position">Navigation Position<a class="headerlink" href="#navigation-position" title="Permanent link">&para;</a></h2>
+<p><strong>Dive → Pause</strong> (and <strong>Dive → Bag choice → Pause</strong>). It sits in the panel layer over the frozen dive
+(<code>design/ux/interaction-patterns.md</code> Panel Flow). <strong>Settings</strong> replaces the menu's content; its back arrow and Back return
+here. A Confirmation Dialog never opens here: Return to ship has none (<code>game-flow.md</code> rule 11).</p>
+<hr />
+<h2 id="entry-exit-points">Entry &amp; Exit Points<a class="headerlink" href="#entry-exit-points" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Entry Source</th>
+<th>Trigger</th>
+<th>Player carries this context</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dive</td>
+<td>HUD Pause button, or Android Back</td>
+<td>The dive as it was: oxygen, bag, depth</td>
+</tr>
+<tr>
+<td>Dive</td>
+<td>App back from the background (<code>game-flow.md</code> rule 9); also from Departing, at the start of the dive (<code>game-flow.md</code> States)</td>
+<td>As above</td>
+</tr>
+<tr>
+<td>Bag choice</td>
+<td>HUD Pause button, Back, or app back from the background (<code>hud-menus.md</code> rule 13)</td>
+<td>The panel with its marks and scroll</td>
+</tr>
+<tr>
+<td>Settings</td>
+<td>Back arrow or Back</td>
+<td>The menu as it was</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>Exit Destination</th>
+<th>Trigger</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dive (previous state)</td>
+<td><strong>Continue</strong> or Back</td>
+<td>Resumes Diving, or Diving with the Bag choice still open</td>
+</tr>
+<tr>
+<td>Settings</td>
+<td><strong>Settings</strong></td>
+<td>Replaces the menu's content; the dive stays frozen</td>
+</tr>
+<tr>
+<td>Returning → Haul</td>
+<td><strong>Return to ship</strong> (enabled)</td>
+<td><strong>Irreversible:</strong> the bag is kept, every fish not yet in it escapes, including the one pending in the Bag choice (<code>game-flow.md</code> rule 11)</td>
+</tr>
+<tr>
+<td>App killed</td>
+<td>The OS ends the app</td>
+<td>As a mid-dive kill (<code>game-flow.md</code> edge cases)</td>
+</tr>
+</tbody>
+</table>
+<p>Taps on the dark scrim do nothing (user decision 2026-12-17): only Continue and Back resume the dive.</p>
+<hr />
+<h2 id="layout-specification">Layout Specification<a class="headerlink" href="#layout-specification" title="Permanent link">&para;</a></h2>
+<h3 id="ascii-wireframe">ASCII Wireframe<a class="headerlink" href="#ascii-wireframe" title="Permanent link">&para;</a></h3>
+<p>16:9 phone, 390 × 693 pt; ship with a winch. The frozen dive and its HUD stay visible, dimmed, above the menu
+(<code>design/ux/hud.md</code>, PauseMenu state).</p>
+<div class="highlight"><pre><span></span><code>┌──────────────────────────────────────┐
+│ [bag 7/10]      ( ring )      [ II ] │  frozen HUD, under a 60% scrim
+│ ┃                                    │
+│ ┃      frozen dive scene             │
+│ ┃                                    │
+│                                      │
+├──────────────────────────────────────┤ ← menu top (bottom-anchored)
+│  Paused                              │  A  title (32)
+│ ┌──────────────────────────────────┐ │
+│ │ [winch] Return to ship           │ │  B  Return to ship (56)
+│ └──────────────────────────────────┘ │     gated: dashed, "Swim up to unlock"
+│ ┌──────────────────────────────────┐ │
+│ │ [gear]  Settings                 │ │  C  Settings (56)
+│ └──────────────────────────────────┘ │
+│ ┌──────────────────────────────────┐ │
+│ │            Continue              │ │  D  Continue (64), at the thumb
+│ └──────────────────────────────────┘ │
+└──────────────────────────────────────┘
+</code></pre></div>
+<h3 id="layout-zones">Layout Zones<a class="headerlink" href="#layout-zones" title="Permanent link">&para;</a></h3>
+<p><strong>Arrangement: one column at the bottom, Continue lowest and largest, Return to ship highest</strong> (user decision 2026-12-17).
+The thumb rests on Continue; going home takes a deliberate reach, which stands in for the confirm dialog the GDD rules out.
+The menu is a <strong>Bottom Panel, locked variant</strong> (no X, no swipe, scrim taps ignored; Back means Continue per the Back /
+Escape table): a bottom-anchored night plate (<code>#102838</code>, 1 px Kem top border, 12 pt padding), full width, over a 60% Mực
+<code>#0A1420</code> scrim that covers the whole screen, including the Bag choice when it is open underneath.</p>
+<table>
+<thead>
+<tr>
+<th>Zone</th>
+<th>Height (pt)</th>
+<th>Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>A</strong> Title</td>
+<td>32</td>
+<td><code>Paused</code>, 24 pt</td>
+</tr>
+<tr>
+<td><strong>B</strong> Return to ship</td>
+<td>56</td>
+<td>Only when the ship has a winch (milestone 2)</td>
+</tr>
+<tr>
+<td><strong>C</strong> Settings</td>
+<td>56</td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>D</strong> Continue</td>
+<td>64</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<p>Menu height with a winch: 12 + 32 + 8 + 56 + 8 + 56 + 8 + 64 + 12 = <strong>256 pt</strong> (top at y 437 on 16:9). Without a winch:
+<strong>192 pt</strong>, the two buttons close up with no gap left behind (<code>hud-menus.md</code> edge cases). The bottom inset of a gesture bar
+adds to the bottom padding. All buttons are 366 pt wide.</p>
+<blockquote>
+<p>Zone heights, the 64 pt Continue and the 60% scrim were proposed by Claude.</p>
+</blockquote>
+<h3 id="component-inventory">Component Inventory<a class="headerlink" href="#component-inventory" title="Permanent link">&para;</a></h3>
+<p>Pattern names refer to <code>design/ux/interaction-patterns.md</code>.</p>
+<table>
+<thead>
+<tr>
+<th>Zone</th>
+<th>Component</th>
+<th>Content</th>
+<th>Interactive</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td>Title</td>
+<td><code>Paused</code></td>
+<td>No</td>
+</tr>
+<tr>
+<td>B</td>
+<td><strong>Return to ship</strong> (Button (Secondary), Destructive use, gated)</td>
+<td>Winch icon + <code>Return to ship</code>. Gated when oxygen &lt; <code>return_cost</code>: dashed outline, the return-notch icon instead of the winch, and a second line <code>Swim up to unlock</code> (13 pt)</td>
+<td><strong>Yes,</strong> when enabled</td>
+</tr>
+<tr>
+<td>C</td>
+<td><strong>Settings</strong> (Button (Secondary))</td>
+<td>Gear icon + <code>Settings</code></td>
+<td><strong>Yes</strong></td>
+</tr>
+<tr>
+<td>D</td>
+<td><strong>Continue</strong> (Button (Primary))</td>
+<td><code>Continue</code></td>
+<td><strong>Yes</strong></td>
+</tr>
+<tr>
+<td>under</td>
+<td>Scrim</td>
+<td>60% Mực over the frozen dive, HUD and Bag choice</td>
+<td>No (taps ignored)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Return-notch icon:</strong> a small ring with a cut (16 px art), the same shape as the notch on the oxygen ring, so "below the
+line home" reads the same in both places (<code>game-flow.md</code> rule 10). Added to the <code>hud-menus.md</code> icon list (26 icons).</p>
+<h3 id="information-hierarchy">Information Hierarchy<a class="headerlink" href="#information-hierarchy" title="Permanent link">&para;</a></h3>
+<ol>
+<li><strong>Carry on</strong> — Continue, the biggest button, under the thumb.</li>
+<li><strong>Can I go home now?</strong> — Return to ship, enabled or gated with its reason.</li>
+<li><strong>Settings</strong> — for sound, haptics, Reduce Motion, Large Text and Gentle Struggle mid-dive.</li>
+<li><strong>Where am I?</strong> — the dimmed HUD above: oxygen ring with its notch, bag count, depth bar.</li>
+</ol>
+<hr />
+<h2 id="states-variants">States &amp; Variants<a class="headerlink" href="#states-variants" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>State / Variant</th>
+<th>Trigger</th>
+<th>What changes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>With winch, can return</strong></td>
+<td>Winch owned and oxygen ≥ <code>return_cost</code></td>
+<td>Three buttons; Return to ship enabled with the winch icon</td>
+</tr>
+<tr>
+<td><strong>With winch, below the line</strong></td>
+<td>Oxygen &lt; <code>return_cost</code> (includes oxygen at 0 while the Bag choice is open, <code>game-flow.md</code> edge cases)</td>
+<td>Return to ship gated: dashed outline, return-notch icon, <code>Swim up to unlock</code></td>
+</tr>
+<tr>
+<td><strong>No winch</strong></td>
+<td>Ship below milestone 2</td>
+<td>Only Settings and Continue; menu 192 pt (<code>game-flow.md</code> AC-03)</td>
+</tr>
+<tr>
+<td><strong>Over Bag choice</strong></td>
+<td>Paused while the bag-full panel was open</td>
+<td>The scrim covers the panel too; Continue returns to it unchanged; Return to ship lets the pending catch escape</td>
+</tr>
+<tr>
+<td><strong>Back from the background</strong></td>
+<td><code>game-flow.md</code> rule 9</td>
+<td>Same as the states above; nothing extra is shown</td>
+</tr>
+<tr>
+<td><strong>Cage descending</strong></td>
+<td>Paused while the cage takes the diver down</td>
+<td>Same menu; Return to ship goes home at once and the dive is not counted (<code>game-flow.md</code> edge cases)</td>
+</tr>
+<tr>
+<td><strong>Settings</strong></td>
+<td>Settings tapped</td>
+<td>Content replaced by Settings (separate spec); the dive stays frozen</td>
+</tr>
+<tr>
+<td><strong>Input guard</strong></td>
+<td>Menu sliding in, then <code>tap_guard</code> (0.25 s)</td>
+<td>Buttons ignore touches, so the tap that paused cannot land on a button</td>
+</tr>
+<tr>
+<td><strong>Large Text</strong></td>
+<td>Setting on</td>
+<td>Labels ×1.3; the gated second line wraps; buttons grow, the menu grows upward</td>
+</tr>
+<tr>
+<td><strong>Missing data (error)</strong></td>
+<td>Winch or oxygen state unavailable</td>
+<td>Treated as <strong>no winch</strong>: Return to ship is not shown, so the player can never return by mistake</td>
+</tr>
+</tbody>
+</table>
+<p>The gated state cannot change while the menu is open: oxygen and depth are frozen. No loading or empty state: every value
+is already in memory, and the menu always has at least two buttons.</p>
+<hr />
+<h2 id="interaction-map">Interaction Map<a class="headerlink" href="#interaction-map" title="Permanent link">&para;</a></h2>
+<p>Mapping interactions for: <strong>touch, one finger</strong> (Android; iOS after MVP). No gamepad, keyboard or mouse.</p>
+<table>
+<thead>
+<tr>
+<th>Component</th>
+<th>Action</th>
+<th>Immediate feedback</th>
+<th>Outcome</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Continue</td>
+<td>Tap</td>
+<td>Press state; <code>sfx_tap</code></td>
+<td>Menu closes; the dive resumes in its previous state. The finger that tapped Continue does not steer: steering waits for a new touch (<code>diver-movement.md</code> States: every state change cancels the held finger)</td>
+</tr>
+<tr>
+<td>Android Back</td>
+<td>Press</td>
+<td>—</td>
+<td>Same as Continue (<code>game-flow.md</code> edge cases)</td>
+</tr>
+<tr>
+<td>Settings</td>
+<td>Tap</td>
+<td>Press state; <code>sfx_tap</code></td>
+<td>Settings replaces the content</td>
+</tr>
+<tr>
+<td>Return to ship (enabled)</td>
+<td>Tap</td>
+<td>Press state; <code>sfx_tap</code></td>
+<td>Menu closes; the winch hauls the diver up over <code>hauled_time</code> with <strong>everything in the bag</strong> (<code>game-flow.md</code> rule 11). No confirm</td>
+</tr>
+<tr>
+<td>Return to ship (gated)</td>
+<td>Tap</td>
+<td><code>sfx_deny</code></td>
+<td>Nothing</td>
+</tr>
+<tr>
+<td>Scrim, HUD Pause button, Bag choice under the scrim</td>
+<td>Tap</td>
+<td>Nothing</td>
+<td>Ignored (user decision 2026-12-17)</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>The rule that the HUD Pause button is ignored while paused was proposed by Claude and approved by the user on
+2026-12-17.</p>
+</blockquote>
+<hr />
+<h2 id="data-requirements">Data Requirements<a class="headerlink" href="#data-requirements" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Data</th>
+<th>Source system</th>
+<th>Read / Write</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Winch owned</td>
+<td>Upgrades (via Game Flow)</td>
+<td>Read</td>
+<td>Fixed during a dive</td>
+</tr>
+<tr>
+<td>Can return (oxygen ≥ <code>return_cost</code>)</td>
+<td>Oxygen &amp; Bag (via Game Flow)</td>
+<td>Read</td>
+<td>Read once on open; frozen while paused</td>
+</tr>
+<tr>
+<td>Previous state (Diving / Bag choice open)</td>
+<td>Game Flow</td>
+<td>Read</td>
+<td>Decides where Continue goes</td>
+</tr>
+<tr>
+<td>Continue, Return to ship</td>
+<td>Game Flow</td>
+<td><strong>Write</strong> (request)</td>
+<td>Game Flow changes state; the UI never changes it directly</td>
+</tr>
+</tbody>
+</table>
+<p>The UI owns nothing here.</p>
+<hr />
+<h2 id="events-fired">Events Fired<a class="headerlink" href="#events-fired" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Player action</th>
+<th>Event fired</th>
+<th>Payload</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Menu opens</td>
+<td>none here; Game Flow fires its own state change to Paused</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Continue / Back</td>
+<td><code>PauseContinueRequested</code></td>
+<td>previous state</td>
+</tr>
+<tr>
+<td>Return to ship</td>
+<td><code>ReturnToShipRequested</code></td>
+<td>— (Game Flow computes what is kept)</td>
+</tr>
+<tr>
+<td>Settings</td>
+<td>none</td>
+<td>Navigation only</td>
+</tr>
+<tr>
+<td>Gated tap</td>
+<td>none</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<p><code>ReturnToShipRequested</code> ends the dive and changes saved state: flag for architecture. Audio &amp; Haptics listens to the state
+change for the <strong>Held</strong> mix (<code>audio-haptics.md</code> States).</p>
+<hr />
+<h2 id="transitions-animations">Transitions &amp; Animations<a class="headerlink" href="#transitions-animations" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>Enter:</strong> the scrim fades in and the menu slides up over <code>panel_time</code> (0.2 s); then Input Guard (0.25 s). Audio goes to Held.</li>
+<li><strong>Continue:</strong> the menu slides down and the scrim fades over 0.2 s; the dive resumes when they finish. Audio returns.</li>
+<li><strong>Return to ship:</strong> the menu slides down over 0.2 s, then the winch haul plays (Diver Movement); the HUD goes to Hidden.</li>
+<li><strong>Settings:</strong> content swaps at once, no slide.</li>
+<li><strong>Reduce Motion:</strong> menu and scrim appear and disappear at once.</li>
+</ul>
+<hr />
+<h2 id="input-method-completeness-checklist">Input Method Completeness Checklist<a class="headerlink" href="#input-method-completeness-checklist" title="Permanent link">&para;</a></h2>
+<p><strong>Touch</strong> (the only supported method):</p>
+<ul class="task-list">
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled checked/><span class="task-list-indicator"></span></label> Every button in the bottom 256 pt, reachable with one thumb; Continue lowest</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled checked/><span class="task-list-indicator"></span></label> Buttons 366 × 56–64 pt, 8 pt apart</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled checked/><span class="task-list-indicator"></span></label> Accidental return guarded: Return to ship is the farthest from the thumb, and Input Guard blocks the pausing tap</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled checked/><span class="task-list-indicator"></span></label> Back behaviour defined: Continue</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled checked/><span class="task-list-indicator"></span></label> Resuming does not turn the Continue tap into a steering input</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Opening Pause one-handed: the HUD Pause button is in the top corner. Add a bottom-half way to pause? (Open Questions)</li>
+</ul>
+<p>Keyboard, mouse and gamepad blocks are dropped: the game supports none of them.</p>
+<hr />
+<h2 id="accessibility">Accessibility<a class="headerlink" href="#accessibility" title="Permanent link">&para;</a></h2>
+<p>Committed tier: <strong>Standard</strong> (<code>design/accessibility-requirements.md</code>).</p>
+<ul>
+<li><strong>Contrast:</strong> Kem on <code>#102838</code> 13.34:1; Mực on Amber (Continue) 9.94:1; the gated line in Kem at full contrast.</li>
+<li><strong>Text size:</strong> title 24 pt, labels 16 pt, the gated line 13 pt; Large Text ×1.3 wraps and the menu grows.</li>
+<li><strong>Not colour alone:</strong> gated = dashed outline + different icon + reason text.</li>
+<li><strong>No time pressure:</strong> nothing runs while paused; there is no auto-resume.</li>
+<li><strong>Reduced motion:</strong> see Transitions.</li>
+<li><strong>Screen readers:</strong> out of scope for Standard; labels come from the string table.</li>
+</ul>
+<hr />
+<h2 id="localization-considerations">Localization Considerations<a class="headerlink" href="#localization-considerations" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Text</th>
+<th>Longest now</th>
+<th>Room</th>
+<th>Rule at +40%</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Paused</code></td>
+<td>6</td>
+<td>Full width</td>
+<td>One line</td>
+</tr>
+<tr>
+<td><code>Return to ship</code></td>
+<td>14</td>
+<td>366 pt minus icon</td>
+<td>One line</td>
+</tr>
+<tr>
+<td><code>Swim up to unlock</code></td>
+<td>17</td>
+<td>366 pt minus icon</td>
+<td>One line; wraps if needed and the button grows</td>
+</tr>
+<tr>
+<td><code>Settings</code> / <code>Continue</code></td>
+<td>8</td>
+<td>366 pt</td>
+<td>One line</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="acceptance-criteria">Acceptance Criteria<a class="headerlink" href="#acceptance-criteria" title="Permanent link">&para;</a></h2>
+<ul class="task-list">
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>PA-AC-01 Opens and freezes:</strong> tapping the HUD Pause button shows the menu within 0.2 s; oxygen, fish and lamp do not
+  change while it is open for 10 s; taps in the first 0.45 s do nothing.</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>PA-AC-02 No winch:</strong> on a ship below milestone 2 the menu shows only Settings and Continue, 192 pt tall, with no gap.</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>PA-AC-03 Return enabled:</strong> with a winch and oxygen ≥ <code>return_cost</code>, Return to ship shows the winch icon; tapping it
+  hauls the diver up with all 7 fish of a 6 <img class="wk-sprite wk-inl" src="../../art/Dive/Creatures/fish_coppersnapper.png" alt="" width="21" height="16" loading="lazy">Copper Snapper + 1 <img class="wk-sprite wk-inl" src="../../art/Dive/Creatures/fish_hollowsunfish.png" alt="" width="16" height="16" loading="lazy">Hollow Sunfish bag, and no dialog appears.</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>PA-AC-04 Return gated:</strong> with a winch and oxygen below <code>return_cost</code>, Return to ship has a dashed outline, the
+  return-notch icon and <code>Swim up to unlock</code>; tapping it plays the deny sound and nothing else.</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>PA-AC-05 Over Bag choice:</strong> with the Bag choice open and two creatures marked, Back opens the menu over it; Continue
+  shows the panel with the same marks; Return to ship instead ends the dive with the bag unchanged and the pending catch gone.</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>PA-AC-06 Background:</strong> sending the app to the background mid-dive for 10 minutes and returning shows this menu, oxygen
+  unchanged (<code>game-flow.md</code> AC-08).</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>PA-AC-07 Back:</strong> Back on the menu acts as Continue; Back in Settings returns to the menu.</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>PA-AC-08 Scrim:</strong> taps on the scrim, the HUD Pause button and the Bag choice under it do nothing.</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>PA-AC-09 No steering on resume:</strong> after Continue, the diver does not move until the player touches the screen again.</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>PA-AC-10 Layout:</strong> on 16:9 and 20:9 with Large Text on, all buttons are at least 48 pt high, no text is cut, and the menu
+  stays in the bottom half. Evidence: a screenshot per ratio, with and without a winch, in <code>production/qa/evidence/</code>.</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>PA-AC-11 Not colour alone:</strong> in a greyscale screenshot a tester can tell gated from enabled Return to ship.</li>
+</ul>
+<hr />
+<h2 id="open-questions">Open Questions<a class="headerlink" href="#open-questions" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Question</th>
+<th>Who decides</th>
+<th>When</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The HUD Pause button is in the top corner, hard to reach one-handed, and from milestone 2 most dives end through it. Add a bottom-half way to pause (for example holding the finger still for 1 s)? (<code>hud-menus.md</code> Open Questions)</td>
+<td>User, after the AC-14 playtest</td>
+<td>Playtest</td>
+</tr>
+<tr>
+<td>No player journey map. Author <code>design/player-journey.md</code> from <code>.claude/docs/templates/player-journey.md</code></td>
+<td>User</td>
+<td>Before Production</td>
+</tr>
+<tr>
+<td>Settings screen spec (opened from here and from the ship)</td>
+<td><code>/ux-design settings</code></td>
+<td>Next ship screens</td>
+</tr>
+</tbody>
+</table>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Trở lại mục lục
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Chân trang" >
+        
+          
+          <a href="../meat-store/" class="md-footer__link md-footer__link--prev" aria-label="Trước: UX Spec: Meat Store (ship panel)">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Trước
+              </span>
+              <div class="md-ellipsis">
+                UX Spec: Meat Store (ship panel)
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../ship/" class="md-footer__link md-footer__link--next" aria-label="Sau: UX Spec: Ship (main ship screen)">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Sau
+              </span>
+              <div class="md-ellipsis">
+                UX Spec: Ship (main ship screen)
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.sections", "navigation.top", "navigation.footer", "toc.follow", "search.highlight", "search.suggest", "content.action.edit", "content.code.copy"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u0110\u00e3 sao ch\u00e9p", "clipboard.copy": "Sao ch\u00e9p v\u00e0o b\u1ed9 nh\u1edb t\u1ea1m", "search.result.more.one": "1 t\u1eeb kh\u00e1c trong trang", "search.result.more.other": "# t\u1eeb kh\u00e1c trong trang", "search.result.none": "Kh\u00f4ng t\u00ecm th\u1ea5y t\u00e0i li\u1ec7u li\u00ean quan", "search.result.one": "1 t\u00e0i li\u1ec7u li\u00ean quan", "search.result.other": "# t\u00e0i li\u1ec7u li\u00ean quan", "search.result.placeholder": "Nh\u1eadp \u0111\u1ec3 b\u1eaft \u0111\u1ea7u t\u00ecm ki\u1ebfm", "search.result.term.missing": "Kh\u00f4ng", "select.version": "Ch\u1ecdn phi\u00ean b\u1ea3n"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../../wiki/playground.js"></script>
+      
+    
+  </body>
+</html>

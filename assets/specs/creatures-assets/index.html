@@ -1,0 +1,3558 @@
+
+<!doctype html>
+<html lang="vi" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Game design wiki of Ocean Restaurant">
+      
+      
+      
+        <link rel="canonical" href="https://whoohoo-game.github.io/ocean-restaurant-wiki/assets/specs/creatures-assets/">
+      
+      
+        <link rel="prev" href="../characters-assets/">
+      
+      
+        <link rel="next" href="../environment-assets/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>Asset Specs — System: Creatures - Ocean Restaurant</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Be+Vietnam+Pro:300,300i,400,400i,700,700i%7CJetBrains+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Be Vietnam Pro";--md-code-font:"JetBrains Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../../wiki/theme.css">
+    
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  <!-- The wiki is public but should not show up in search engines. -->
+  <meta name="robots" content="noindex, nofollow">
+
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#asset-specs-system-creatures" class="md-skip">
+          Bỏ qua
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Đầu trang">
+    <a href="../../.." title="Ocean Restaurant" class="md-header__button md-logo" aria-label="Ocean Restaurant" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Ocean Restaurant
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Asset Specs — System: Creatures
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Tìm kiếm" placeholder="Tìm kiếm" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Tìm kiếm">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Xoá" aria-label="Xoá" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/Whoohoo-Game/ocean-restaurant" title="Xem mã nguồn" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Whoohoo-Game/ocean-restaurant
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Trang chủ
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../../species/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Loài và món
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../../needs-update/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Cần cập nhật (4)
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../gdd/game-concept/" class="md-tabs__link">
+          
+  
+  
+  Nền tảng
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../gdd/diver-movement/" class="md-tabs__link">
+          
+  
+  
+  Dưới nước
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../gdd/idle-restaurant/" class="md-tabs__link">
+          
+  
+  
+  Trên tàu
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../gdd/hud-menus/" class="md-tabs__link">
+          
+  
+  
+  Giao diện và âm thanh
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../../../art/art-bible/" class="md-tabs__link">
+          
+  
+  
+  Art
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../gdd/gdd-cross-review-2026-12-16/" class="md-tabs__link">
+          
+  
+  
+  Nội bộ
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Thanh điều hướng" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../.." title="Ocean Restaurant" class="md-nav__button md-logo" aria-label="Ocean Restaurant" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Ocean Restaurant
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/Whoohoo-Game/ocean-restaurant" title="Xem mã nguồn" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Whoohoo-Game/ocean-restaurant
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Trang chủ
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Loài và món
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../needs-update/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cần cập nhật (4)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Nền tảng
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Nền tảng
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../gdd/game-concept/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Game Concept: Ocean Restaurant
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../gdd/systems-index/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Systems Index: Ocean Restaurant
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../gdd/game-flow/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Game Flow
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../gdd/species-dish-database/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Species &amp; Dish Database
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../gdd/save-offline-time/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Save &amp; Offline Time
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Dưới nước
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Dưới nước
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../gdd/diver-movement/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Diver Movement &amp; One-Finger Controls
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../gdd/lamp-colour-reveal/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lamp &amp; Colour Reveal
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../gdd/oxygen-bag/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Oxygen &amp; Bag
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../gdd/creature-behaviour/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Creature Behaviour
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../gdd/hunting-tools/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Hunting Tools
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../gdd/dive-generation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Dive Generation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../gdd/rare-events/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Rare Events
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Trên tàu
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Trên tàu
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../gdd/idle-restaurant/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Idle Restaurant
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../gdd/meat-storage/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Meat Storage
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../gdd/recipe-book/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Recipes &amp; Recipe Book
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../gdd/upgrades/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Upgrades
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../gdd/special-guests/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Special Guests
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Giao diện và âm thanh
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Giao diện và âm thanh
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../gdd/hud-menus/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HUD &amp; Menus
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../gdd/audio-haptics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Audio &amp; Haptics
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../accessibility-requirements/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Accessibility Requirements
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../ux/interaction-patterns/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Interaction Pattern Library
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../ux/hud/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HUD Design
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../ux/bag-choice/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UX Spec: Bag Choice (bag-full panel)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../ux/haul/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UX Spec: Haul (after-dive results)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../ux/hold/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UX Spec: Hold (packing screen)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../ux/meat-store/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UX Spec: Meat Store (ship panel)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../ux/pause/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UX Spec: Pause (dive pause menu)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../ux/ship/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UX Spec: Ship (main ship screen)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Art
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_8">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Art
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../art/art-bible/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Art Bible: Ocean Restaurant
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../asset-manifest/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Asset Manifest
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../entity-inventory/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Visual Entity &amp; Screen Inventory
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../characters-assets/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Asset Specs — System: Characters
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Asset Specs — System: Creatures
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Asset Specs — System: Creatures
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Mục lục">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Mục lục
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#asset-007-dapple-sprat" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ASSET-007 — Dapple Sprat
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#asset-008-silverling" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ASSET-008 — Silverling
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#asset-009-copper-snapper" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ASSET-009 — Copper Snapper
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#asset-010-ribbon-shrimp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ASSET-010 — Ribbon Shrimp
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#asset-011-humpback-grouper" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ASSET-011 — Humpback Grouper
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#asset-012-glass-squid" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ASSET-012 — Glass Squid
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#asset-013-hollow-sunfish-rare" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ASSET-013 — Hollow Sunfish (rare)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#asset-014-veil-eel-rare" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ASSET-014 — Veil Eel (rare)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#asset-015-hold-icons-8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ASSET-015 — Hold icons ×8
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#asset-016-spine-urchin-hazard" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ASSET-016 — Spine Urchin (hazard)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#asset-017-needle-puffer-hazard" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ASSET-017 — Needle Puffer (hazard)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#asset-018-thorn-jelly-hazard" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ASSET-018 — Thorn Jelly (hazard)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#accent-colours-for-assetsdataspecies" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Accent colours for Assets/Data/Species
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../environment-assets/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Asset Specs — System: Environment &amp; VFX
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ship-assets/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Asset Specs — System: Ship
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ui-assets/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Asset Specs — System: UI
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_9" >
+        
+          
+          <label class="md-nav__link" for="__nav_9" id="__nav_9_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Nội bộ
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_9_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_9">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Nội bộ
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../gdd/gdd-cross-review-2026-12-16/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Review chéo các GDD
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../gdd/gdd-cross-review-2026-12-16-r2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Review chéo GDD lần 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../gdd/gdd-cross-review-2026-12-16-r3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Review chéo GDD lần 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../gdd/reviews/meat-storage-review-log/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Review Log — Meat Storage
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Mục lục">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Mục lục
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#asset-007-dapple-sprat" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ASSET-007 — Dapple Sprat
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#asset-008-silverling" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ASSET-008 — Silverling
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#asset-009-copper-snapper" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ASSET-009 — Copper Snapper
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#asset-010-ribbon-shrimp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ASSET-010 — Ribbon Shrimp
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#asset-011-humpback-grouper" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ASSET-011 — Humpback Grouper
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#asset-012-glass-squid" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ASSET-012 — Glass Squid
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#asset-013-hollow-sunfish-rare" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ASSET-013 — Hollow Sunfish (rare)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#asset-014-veil-eel-rare" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ASSET-014 — Veil Eel (rare)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#asset-015-hold-icons-8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ASSET-015 — Hold icons ×8
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#asset-016-spine-urchin-hazard" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ASSET-016 — Spine Urchin (hazard)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#asset-017-needle-puffer-hazard" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ASSET-017 — Needle Puffer (hazard)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#asset-018-thorn-jelly-hazard" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ASSET-018 — Thorn Jelly (hazard)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#accent-colours-for-assetsdataspecies" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Accent colours for Assets/Data/Species
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+    <a href="https://github.com/Whoohoo-Game/ocean-restaurant/edit/main/design/assets/specs/creatures-assets.md" title="Chỉnh sửa" class="md-content__button md-icon" rel="edit">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20.71 7.04c.39-.39.39-1.04 0-1.41l-2.34-2.34c-.37-.39-1.02-.39-1.41 0l-1.84 1.83 3.75 3.75M3 17.25V21h3.75L17.81 9.93l-3.75-3.75z"/></svg>
+    </a>
+  
+  
+
+
+<h1 id="asset-specs-system-creatures">Asset Specs — System: Creatures<a class="headerlink" href="#asset-specs-system-creatures" title="Permanent link">&para;</a></h1>
+<aside class="wk-infobox"><div class="wk-ib-head"><img class="wk-sprite" src="../../../art/Dive/Creatures/fish_glasssquid.png" alt="" width="64" height="32" loading="lazy"><span class="wk-px">Asset Specs — System</span></div><div class="wk-ib-status"><span class="wk-chip wk-chip-other">12 assets specced / 0 approved / 0 in production / 0 done</span></div><dl class="wk-facts"><dt>Source</dt><dd>design/assets/entity-inventory.md (+ design/registry/entities.yaml, design/gdd/species-dish-database.md, design/gdd/creature-behaviour.md, design/gdd/idle-restaurant.md, design/ux/hold.md)</dd><dt>Art Bible</dt><dd>design/art/art-bible.md</dd><dt>Generated</dt><dd>2026-12-18</dd><dt>Review</dt><dd>lean — art-director only; technical-artist skipped, technical constraints not validated against a device.</dd><dt>Colours</dt><dd>every hex in this file approved 2026-12-18 (art-bible §4.6)</dd></dl><a class="wk-edit" href="https://github.com/Whoohoo-Game/ocean-restaurant/edit/main/design/assets/specs/creatures-assets.md">Sửa trang này trên GitHub</a></aside>
+
+<p>Shared rules for every asset in this file:</p>
+<ul>
+<li><strong>Draw the full-colour sprite.</strong> In the dive, the lamp shader shows creatures as Ink silhouettes outside the lamp and reveals their colours inside it (§1.1, §4.3). The silhouette comes from the outline, so every sprite has a closed 1 px Ink #0A1420 outline and a shape that reads without its colours.</li>
+<li>All creatures face right; left is a code flip. No free rotation; only large fish get pre-drawn tilts (§1.4).</li>
+<li>Drift, bob, glide and the colour reveal are code, moved in whole pixels. Frames carry fins, tails and body shape only (§1.4, §5.4).</li>
+<li>Eyes are one dot (2×2 px on large fish, 1 Ink pixel inside the outline on small fish). No faces (§5.3).</li>
+<li>Every non-hazard has rounded or cut-off fins and tails: no pointed corners (§3.1). Hazards have at least 3 spikes on the outer outline; Coral #F06050 is only an accent on them and only shows in the lamp (§3.2, §4.2).</li>
+<li>One shared creature material; the accent colour lives in the sprite (§8.2).</li>
+<li>Max 6 colours per sprite including Ink; no detail under 2 px except the 1 px outline (§5.4).</li>
+<li>One <code>.aseprite</code> per species, one tag per animation. Import: Point filter, no compression, no mipmaps, PPU 16 (§8.1, §8.2).</li>
+</ul>
+<h2 id="asset-007-dapple-sprat">ASSET-007 — Dapple Sprat<a class="headerlink" href="#asset-007-dapple-sprat" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Category</td>
+<td>Sprite</td>
+</tr>
+<tr>
+<td>Dimensions</td>
+<td>24×16 px canvas, fish 24 px long; sheet of 2 frames: swim_01, swim_02</td>
+</tr>
+<tr>
+<td>Format</td>
+<td>.aseprite source; PNG export with transparency</td>
+</tr>
+<tr>
+<td>Naming</td>
+<td>fish_dapplesprat_swim_01, fish_dapplesprat_swim_02 (source: fish_dapplesprat.aseprite)</td>
+</tr>
+<tr>
+<td>Palette</td>
+<td>Ink #0A1420, Back #5E7E68, Back shade #4A6656, Belly #E0E4CC, Dapple (accent) #8CB878 — 5</td>
+</tr>
+<tr>
+<td>Texture Res</td>
+<td>1:1, no scaling; atlas group dive</td>
+</tr>
+<tr>
+<td><strong>Visual Description:</strong> Shallow-band small fish, the first fish a player catches: a plain teardrop body (blunt rounded head, tapering to the tail) with a tail split by one notch, both lobes rounded. The trait is the dappled back: three or four 2×2 sage spots along the upper half. swim_01 tail up, swim_02 tail down (2 px tip travel); the cruise glide and the "wary" flee are code.</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Silhouette test:</strong> At 24 px tall: teardrop with a single-notch tail. The spots vanish in Ink, which is fine; the teardrop must not be confused with the taller <img class="wk-sprite wk-inl" src="../../../art/Dive/Creatures/fish_coppersnapper.png" alt="" width="21" height="16" loading="lazy">Copper Snapper.</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Art Bible Anchors:</strong></td>
+<td></td>
+</tr>
+<tr>
+<td>- §3.2 small fish: teardrop, one-notch tail; §5.2 24–32 px, swim 2</td>
+<td></td>
+</tr>
+<tr>
+<td>- §3.1 rounded fins and tail</td>
+<td></td>
+</tr>
+<tr>
+<td>- §5.4, §6.2 flat fill, no dithering; §8.1, §8.2</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Generation Prompt:</strong> "pixel art sprite sheet, 2 frames of a small teardrop-shaped fish, each frame 24x16 pixels, side view facing right, transparent background, rounded head, single-notch forked tail with rounded lobes, sage green dapple spots on an olive back, pale belly, single dot eye, frames: tail up, tail down, palette #0A1420 #5E7E68 #4A6656 #E0E4CC #8CB878, flat 2-tone shading, 1 px dark ink outline #0A1420, no dithering, no anti-aliasing"</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Negative:</strong> pointed fins, spikes, scales texture, gradients, dithering, anti-aliasing, realistic fish, face, background, water, bubbles, more than 6 colours</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Cleanup after generation (§8.1):</strong> snap to the 24×16 grid, remap to the 5 hexes, make spots exactly 2×2, close the Ink outline, pass the 24 px silhouette test.</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Status:</strong> Needed</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="asset-008-silverling">ASSET-008 — Silverling<a class="headerlink" href="#asset-008-silverling" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Category</td>
+<td>Sprite</td>
+</tr>
+<tr>
+<td>Dimensions</td>
+<td>16×8 px canvas, fish 16 px long; sheet of 2 frames: swim_01, swim_02</td>
+</tr>
+<tr>
+<td>Format</td>
+<td>.aseprite source; PNG export with transparency</td>
+</tr>
+<tr>
+<td>Naming</td>
+<td>fish_silverling_swim_01, fish_silverling_swim_02 (source: fish_silverling.aseprite)</td>
+</tr>
+<tr>
+<td>Palette</td>
+<td>Ink #0A1420, Silver (accent) #A8B8C8, Back #6E8094, Belly glint #D8E0E8 — 4</td>
+</tr>
+<tr>
+<td>Texture Res</td>
+<td>1:1, no scaling; atlas group dive</td>
+</tr>
+<tr>
+<td><strong>Visual Description:</strong> Shallow shoal fish, schools of 12: a slim teardrop 16×6 px with a one-notch rounded tail, slate back, silver flank and a single 2 px pale glint line. It is only recognised as part of the school (§3.2), so every fish is identical and code places them with gaps, turning together. swim_01/02 tail flick by 1–2 px; school motion is code. Keep the slate back darker than #D8F8F0 pearl so it never reads as the rare <img class="wk-sprite wk-inl" src="../../../art/Dive/Creatures/fish_hollowsunfish.png" alt="" width="16" height="16" loading="lazy">Hollow Sunfish.</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Silhouette test:</strong> At 24 px tall, scale the whole school (10–12 fish in an oval with gaps), not one fish: the group must read as "many same drops turning together".</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Art Bible Anchors:</strong></td>
+<td></td>
+</tr>
+<tr>
+<td>- §3.2 shoal: many same drops in an oval, gaps between shapes</td>
+<td></td>
+</tr>
+<tr>
+<td>- §5.2 16 px, swim 2</td>
+<td></td>
+</tr>
+<tr>
+<td>- §4.1 avoid rare accents on commons (silver kept away from pearl)</td>
+<td></td>
+</tr>
+<tr>
+<td>- §5.4, §8.1, §8.2</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Generation Prompt:</strong> "pixel art sprite sheet, 2 frames of a tiny slim silver fish for a school, each frame 16x8 pixels, side view facing right, transparent background, slim teardrop body, small rounded notched tail, slate back, silver flank, one pale glint line, dot eye, palette #0A1420 #A8B8C8 #6E8094 #D8E0E8, flat 2-tone shading, 1 px dark ink outline #0A1420, no dithering, no anti-aliasing"</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Negative:</strong> pointed tail tips, scales, shimmer gradients, dithering, anti-aliasing, school background, water, more than 6 colours</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Cleanup after generation (§8.1):</strong> hand-fix at this size; every pixel matters. Keep body height 6 px, outline closed, remap to 4 hexes.</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Status:</strong> Needed</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="asset-009-copper-snapper">ASSET-009 — Copper Snapper<a class="headerlink" href="#asset-009-copper-snapper" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Category</td>
+<td>Sprite</td>
+</tr>
+<tr>
+<td>Dimensions</td>
+<td>32×24 px canvas, fish 30 px long, 20 px tall; sheet of 2 frames: swim_01, swim_02</td>
+</tr>
+<tr>
+<td>Format</td>
+<td>.aseprite source; PNG export with transparency</td>
+</tr>
+<tr>
+<td>Naming</td>
+<td>fish_coppersnapper_swim_01, fish_coppersnapper_swim_02 (source: fish_coppersnapper.aseprite)</td>
+</tr>
+<tr>
+<td>Palette</td>
+<td>Ink #0A1420, Copper (accent) #B06830, Copper shade #8A4C24, Highlight #D89058, Belly #E8C8A0 — 5</td>
+</tr>
+<tr>
+<td>Texture Res</td>
+<td>1:1, no scaling; atlas group dive</td>
+</tr>
+<tr>
+<td><strong>Visual Description:</strong> Middle-band small fish, shy: a tall, deep-bodied teardrop (height about two-thirds of length) with a sloping forehead and a clearly forked tail whose two lobes are rounded at the tips. The trait is "tall body, forked tail". Copper is kept darker and browner than Amber #F8B040 and Coral #F06050 so it reads as neither "good news" nor "danger". swim_01/02 tail swing (2 px tip travel), dorsal fin unchanged.</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Silhouette test:</strong> At 24 px tall: a deeper, rounder body than the sprat with a deeper V tail. Must not be mistaken for the sprat at a glance.</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Art Bible Anchors:</strong></td>
+<td></td>
+</tr>
+<tr>
+<td>- §3.2 small fish; §5.2 24–32 px, swim 2; §3.1 rounded lobes</td>
+<td></td>
+</tr>
+<tr>
+<td>- §4.2 Amber and Coral keep their meaning (copper kept dark and brown)</td>
+<td></td>
+</tr>
+<tr>
+<td>- §5.4, §8.1, §8.2</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Generation Prompt:</strong> "pixel art sprite sheet, 2 frames of a small deep-bodied copper fish, each frame 32x24 pixels, side view facing right, transparent background, tall rounded body, sloping forehead, forked tail with rounded lobe tips, rounded dorsal fin, dark copper brown body, pale belly, dot eye, frames: tail left, tail right, palette #0A1420 #B06830 #8A4C24 #D89058 #E8C8A0, flat 2-tone shading, 1 px dark ink outline #0A1420, no dithering, no anti-aliasing"</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Negative:</strong> spiny dorsal fin, pointed tail tips, red, orange-gold, metallic shine gradient, scales, dithering, anti-aliasing, background, more than 6 colours</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Cleanup after generation (§8.1):</strong> snap to grid, remap to the 5 hexes, round any pointed fin ray, close the outline, silhouette test against ASSET-007.</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Status:</strong> Needed</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="asset-010-ribbon-shrimp">ASSET-010 — Ribbon Shrimp<a class="headerlink" href="#asset-010-ribbon-shrimp" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Category</td>
+<td>Sprite</td>
+</tr>
+<tr>
+<td>Dimensions</td>
+<td>16×12 px canvas, body 12 px plus antennae to 16 px; sheet of 2 frames: swim_01, swim_02</td>
+</tr>
+<tr>
+<td>Format</td>
+<td>.aseprite source; PNG export with transparency</td>
+</tr>
+<tr>
+<td>Naming</td>
+<td>fish_ribbonshrimp_swim_01, fish_ribbonshrimp_swim_02 (source: fish_ribbonshrimp.aseprite)</td>
+</tr>
+<tr>
+<td>Palette</td>
+<td>Ink #0A1420, Shell (accent) #E8A8B8, Shell shade #C07888, Highlight #F8E0E0 — 4</td>
+</tr>
+<tr>
+<td>Texture Res</td>
+<td>1:1, no scaling; atlas group dive</td>
+</tr>
+<tr>
+<td><strong>Visual Description:</strong> Middle-band shoal of 10, calm: a curled comma-shaped shrimp body with a rounded fan tail, and the trait — two long antennae sweeping back over the body in a smooth curve. The antennae are 1 px Ink lines (treated as outline under §5.4) and must curve, never end in a point that reads as a spike. swim_01 legs/tail fan tucked, swim_02 flicked out (1–2 px). Shell pink is kept pale and cool so it does not read as Coral.</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Silhouette test:</strong> At 24 px tall, scale the school: comma bodies with long back-curving antennae. The antennae are what separate it from the <img class="wk-sprite wk-inl" src="../../../art/Dive/Creatures/fish_silverling.png" alt="" width="32" height="16" loading="lazy">Silverling school.</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Art Bible Anchors:</strong></td>
+<td></td>
+</tr>
+<tr>
+<td>- §3.2 shoal; §5.2 16 px, swim 2</td>
+<td></td>
+</tr>
+<tr>
+<td>- §5.4 detail under 2 px dropped, 1 px outline exception (antennae as outline lines)</td>
+<td></td>
+</tr>
+<tr>
+<td>- §4.2 Coral meaning kept (pale cool pink)</td>
+<td></td>
+</tr>
+<tr>
+<td>- §8.1, §8.2</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Generation Prompt:</strong> "pixel art sprite sheet, 2 frames of a tiny curled shrimp, each frame 16x12 pixels, side view facing right, transparent background, comma-shaped pale pink body, rounded fan tail, two long thin curved antennae sweeping back over the body, dot eye, frames: tail tucked, tail flicked, palette #0A1420 #E8A8B8 #C07888 #F8E0E0, flat 2-tone shading, 1 px dark ink outline #0A1420, no dithering, no anti-aliasing"</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Negative:</strong> red, coral orange, cooked shrimp, pointed rostrum spike, many legs detail, dithering, anti-aliasing, background, more than 6 colours</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Cleanup after generation (§8.1):</strong> redraw antennae as clean 1 px Ink curves, remove leg detail under 2 px, remap to 4 hexes.</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Status:</strong> Needed</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="asset-011-humpback-grouper">ASSET-011 — Humpback Grouper<a class="headerlink" href="#asset-011-humpback-grouper" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Category</td>
+<td>Sprite</td>
+</tr>
+<tr>
+<td>Dimensions</td>
+<td>64×40 px canvas, fish 64 px long (longer than the 32 px diver); sheet of 6 frames: swim_01–03, tiltup_01, tiltdown_01, warn_01</td>
+</tr>
+<tr>
+<td>Format</td>
+<td>.aseprite source; PNG export with transparency</td>
+</tr>
+<tr>
+<td>Naming</td>
+<td>fish_humpbackgrouper_swim_01 … _swim_03, fish_humpbackgrouper_tiltup_01, fish_humpbackgrouper_tiltdown_01, fish_humpbackgrouper_warn_01 (source: fish_humpbackgrouper.aseprite)</td>
+</tr>
+<tr>
+<td>Palette</td>
+<td>Ink #0A1420, Umber (accent) #8A6A4A, Umber shade #6A5038, Mottle #A88A62, Belly #D8C8A8 — 5</td>
+</tr>
+<tr>
+<td>Texture Res</td>
+<td>1:1, no scaling; atlas group dive</td>
+</tr>
+<tr>
+<td><strong>Visual Description:</strong> Deep-band large fish, territorial: a long heavy oval with a big rounded head, wide mouth line and the trait — a tall hump rising behind the head into a rounded dorsal fin. Rounded paddle tail and pectoral fin; large 2–3 px mottle patches. swim_01–03 is a slow tail sweep (up, centre, down). tiltup/tiltdown are pre-drawn ~20° nose-up and nose-down poses for steering. warn_01 is the creature-behaviour.md rule 11 warning: body faces the diver and puffs up (+2 px height, mouth open) and the dorsal fin rises into at least 3 hard-cornered spikes — the only frame with points, because only then is it dangerous; the stop, face-turn timing and charge are code.</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Decision (2026-12-18):</strong> one extra frame warn_01 (puffed, dorsal fin raised into spikes) is allowed; art-bible §5.2 lets large hostile fish have 1 warn frame with raised spikes.</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Silhouette test:</strong> At 24 px tall: a long oval with a clearly raised hump, longer than the diver silhouette. warn_01 must read as "bigger, spiked" against swim_02 when filled Ink side by side.</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Art Bible Anchors:</strong></td>
+<td></td>
+</tr>
+<tr>
+<td>- §3.2 large fish: long oval, longer than the diver, high hump</td>
+<td></td>
+</tr>
+<tr>
+<td>- §5.2 56–72 px, swim 3 + 2 tilts + 1 warn frame (large hostile fish exception)</td>
+<td></td>
+</tr>
+<tr>
+<td>- §1.4 pre-drawn tilts only for large fish</td>
+<td></td>
+</tr>
+<tr>
+<td>- §3.1 rounded shapes, points only when dangerous; creature-behaviour.md rule 11 warn pose raises spiked fins</td>
+<td></td>
+</tr>
+<tr>
+<td>- §5.4, §8.1, §8.2</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Generation Prompt:</strong> "pixel art sprite sheet, 6 frames of a large heavy grouper fish, each frame 64x40 pixels, side view facing right, transparent background, long oval body, big rounded head, tall rounded hump behind the head, rounded paddle tail, large mottled umber brown patches, pale belly, dot eye, frames: 3 slow tail sweep, 1 nose tilted up, 1 nose tilted down, 1 puffed-up warning pose with open mouth and the dorsal fin raised into 3 or more sharp spikes, palette #0A1420 #8A6A4A #6A5038 #A88A62 #D8C8A8, flat 2-tone shading, 1 px dark ink outline #0A1420, no dithering, no anti-aliasing"</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Negative:</strong> spines or sharp fin rays on the swim and tilt frames, teeth, scary face, scales texture, gradients, dithering, anti-aliasing, background, rotation blur, more than 6 colours</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Cleanup after generation (§8.1):</strong> snap to grid, remap to 5 hexes, make mottles at least 2×2, redraw tilt frames by hand on the grid (never rotate in-engine), align pivots, silhouette test.</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Status:</strong> Needed</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="asset-012-glass-squid">ASSET-012 — Glass Squid<a class="headerlink" href="#asset-012-glass-squid" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Category</td>
+<td>Sprite</td>
+</tr>
+<tr>
+<td>Dimensions</td>
+<td>32×16 px canvas, squid 28 px long; sheet of 2 frames: swim_01 (gathered), swim_02 (jet)</td>
+</tr>
+<tr>
+<td>Format</td>
+<td>.aseprite source; PNG export with transparency</td>
+</tr>
+<tr>
+<td>Naming</td>
+<td>fish_glasssquid_swim_01, fish_glasssquid_swim_02 (source: fish_glasssquid.aseprite)</td>
+</tr>
+<tr>
+<td>Palette</td>
+<td>Ink #0A1420, Glass (accent) #B0E0E8, Glass shade #80B8C8, Glint Kem #F8F0D8 — 4</td>
+</tr>
+<tr>
+<td>Texture Res</td>
+<td>1:1, no scaling; atlas group dive</td>
+</tr>
+<tr>
+<td><strong>Visual Description:</strong> Deep-band small creature, wary, moves in bursts: a rounded mantle ("round head") with two small rounded side fins, and a cluster of short, blunt tentacles trailing behind. It swims mantle-first, facing right. The "glass" look is done with flat colour only: a pale icy body with a 2 px darker inner pen line and one Kem glint; no transparency in the sprite. swim_01 tentacles gathered into a short bundle; swim_02 tentacles splayed back after a jet (the burst itself is code).</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Silhouette test:</strong> At 24 px tall: round mantle plus a short fringe of tentacles. No fish tail, so it is never read as a small fish.</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Art Bible Anchors:</strong></td>
+<td></td>
+</tr>
+<tr>
+<td>- §3.2 small creature, rounded; §5.2 swim 2</td>
+<td></td>
+</tr>
+<tr>
+<td>- §6.2 flat fills, no transparency gradients</td>
+<td></td>
+</tr>
+<tr>
+<td>- §5.4, §8.1, §8.2</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Generation Prompt:</strong> "pixel art sprite sheet, 2 frames of a small pale glass squid, each frame 32x16 pixels, side view swimming to the right, transparent background, round mantle, two small rounded side fins, short blunt tentacles trailing behind, pale icy body with a thin darker inner line and one white glint, dot eye, frames: tentacles gathered, tentacles splayed back, palette #0A1420 #B0E0E8 #80B8C8 #F8F0D8, flat 2-tone shading, 1 px dark ink outline #0A1420, no dithering, no anti-aliasing"</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Negative:</strong> semi-transparency, glow, pointed tentacle tips, suckers detail, long tentacles, gradients, dithering, anti-aliasing, background, more than 6 colours</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Cleanup after generation (§8.1):</strong> remove any alpha below 100% inside the body, blunt every tentacle tip, remap to 4 hexes.</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Status:</strong> Needed</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="asset-013-hollow-sunfish-rare">ASSET-013 — Hollow Sunfish (rare)<a class="headerlink" href="#asset-013-hollow-sunfish-rare" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Category</td>
+<td>Sprite</td>
+</tr>
+<tr>
+<td>Dimensions</td>
+<td>56×56 px canvas, fish 52 px long; sheet of 3 frames: swim_01–03</td>
+</tr>
+<tr>
+<td>Format</td>
+<td>.aseprite source; PNG export with transparency</td>
+</tr>
+<tr>
+<td>Naming</td>
+<td>fish_hollowsunfish_swim_01 … fish_hollowsunfish_swim_03 (source: fish_hollowsunfish.aseprite)</td>
+</tr>
+<tr>
+<td>Palette</td>
+<td>Ink #0A1420, Pearl (accent) #D8F8F0, Pearl shade #A0C8C0, Fin #88A8B0 — 4</td>
+</tr>
+<tr>
+<td>Texture Res</td>
+<td>1:1, no scaling; atlas group dive</td>
+</tr>
+<tr>
+<td><strong>Visual Description:</strong> Middle-band rare large fish, calm and drifting: a familiar round, flat sunfish disc with tall rounded dorsal and anal fins and a short scalloped clavus instead of a tail. The one "wrong" trait: a clean round hole (about 12 px across) through the middle of the body, transparent so the water shows through, ringed by its own 1 px Ink outline. swim_01–03 is a slow alternating sweep of the dorsal and anal fins (top fin forward / centre / back while the bottom fin does the opposite); the body never moves between frames. It moves slower than common fish (code).</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Silhouette test:</strong> At 24 px tall: a round disc with tall fins and a hole you can see through. The hole must stay open (at least 4 px at 24 px scale) and must not close up into a dot.</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Art Bible Anchors:</strong></td>
+<td></td>
+</tr>
+<tr>
+<td>- §3.2 rare: familiar round shape + one "wrong" trait (a hole)</td>
+<td></td>
+</tr>
+<tr>
+<td>- §4.1 rare accent outside the main palette: pearl #D8F8F0 (species-dish-database.md)</td>
+<td></td>
+</tr>
+<tr>
+<td>- §2.3 rare species follow the colour rule; §5.3 rare species move slower</td>
+<td></td>
+</tr>
+<tr>
+<td>- §5.2 rare 32–72 px, swim 3; §5.4, §8.1, §8.2</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Generation Prompt:</strong> "pixel art sprite sheet, 3 frames of a large round sunfish with a round hole straight through the middle of its body, each frame 56x56 pixels, side view facing right, transparent background including the hole, flat round disc body, tall rounded dorsal and anal fins, short scalloped rounded tail edge, pale pearl white body, grey-teal fins, dot eye, frames: fins sweep forward, centre, back, palette #0A1420 #D8F8F0 #A0C8C0 #88A8B0, flat 2-tone shading, 1 px dark ink outline #0A1420 also around the hole, no dithering, no anti-aliasing"</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Negative:</strong> pointed fins, scary, wound, blood, gore, gradients, glow, sparkles, dithering, anti-aliasing, background, more than 6 colours</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Cleanup after generation (§8.1):</strong> make the hole fully transparent (alpha 0) and perfectly round on the grid with an Ink ring, remap to 4 hexes, check the pearl body stays separated from the warm-white lamp core by the Ink outline (open question in species-dish-database.md).</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Status:</strong> Needed</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="asset-014-veil-eel-rare">ASSET-014 — Veil Eel (rare)<a class="headerlink" href="#asset-014-veil-eel-rare" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Category</td>
+<td>Sprite</td>
+</tr>
+<tr>
+<td>Dimensions</td>
+<td>72×24 px canvas, body 40 px + tail ribbon 32 px; sheet of 3 frames: swim_01–03</td>
+</tr>
+<tr>
+<td>Format</td>
+<td>.aseprite source; PNG export with transparency</td>
+</tr>
+<tr>
+<td>Naming</td>
+<td>fish_veileel_swim_01 … fish_veileel_swim_03 (source: fish_veileel.aseprite)</td>
+</tr>
+<tr>
+<td>Palette</td>
+<td>Ink #0A1420, Body #4A3E68, Lilac (accent) #C890E8, Lilac shade #9868B8, Ribbon highlight #E8D8F0 — 5</td>
+</tr>
+<tr>
+<td>Texture Res</td>
+<td>1:1, no scaling; atlas group dive</td>
+</tr>
+<tr>
+<td><strong>Visual Description:</strong> Deep-band rare large creature, shy and fast in bursts: a familiar eel body (rounded blunt head, smooth 6–8 px thick body) whose "wrong" trait is a tail ribbon far too long, nearly as long as the body, 3–4 px wide, lilac with a pale edge. swim_01–03 are three S-wave positions travelling from head to ribbon tip (crest moves back each frame); the ribbon tip trails the wave. All ends rounded; the ribbon never tapers to a point. It is the hardest catch, but the shape stays gentle.</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Silhouette test:</strong> At 24 px tall (scale by the canvas): a smooth eel line whose tail keeps going much longer than expected. The ribbon must stay at least 2 px wide after scaling to read.</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Art Bible Anchors:</strong></td>
+<td></td>
+</tr>
+<tr>
+<td>- §3.2 rare: familiar shape + one "wrong" trait (over-long tail ribbon)</td>
+<td></td>
+</tr>
+<tr>
+<td>- §4.1 rare accent lilac #C890E8 (species-dish-database.md); follows to Pell and the ship</td>
+<td></td>
+</tr>
+<tr>
+<td>- §5.2 rare 32–72 px, swim 3; §5.3 strange, not frightening</td>
+<td></td>
+</tr>
+<tr>
+<td>- §5.4, §8.1, §8.2</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Generation Prompt:</strong> "pixel art sprite sheet, 3 frames of a graceful eel with an extremely long flowing ribbon tail, each frame 72x24 pixels, side view facing right, transparent background, rounded blunt head, smooth deep violet body, very long lilac ribbon tail with pale edge almost as long as the body, rounded tail tip, dot eye, frames: S-wave travelling from head to tail, palette #0A1420 #4A3E68 #C890E8 #9868B8 #E8D8F0, flat 2-tone shading, 1 px dark ink outline #0A1420, no dithering, no anti-aliasing"</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Negative:</strong> teeth, open jaws, moray, snake, pointed tail, frills, glow, sparkles, gradients, dithering, anti-aliasing, background, more than 6 colours</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Cleanup after generation (§8.1):</strong> snap to grid, remap to 5 hexes, thicken the ribbon to at least 3 px, round the tip, keep the three wave frames on the same head pivot.</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Status:</strong> Needed</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="asset-015-hold-icons-8">ASSET-015 — Hold icons ×8<a class="headerlink" href="#asset-015-hold-icons-8" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Category</td>
+<td>Sprite (UI)</td>
+</tr>
+<tr>
+<td>Dimensions</td>
+<td>16 px per hold cell, drawn long side horizontal, head right; one image per species (sizes in the sub-table)</td>
+</tr>
+<tr>
+<td>Format</td>
+<td>.aseprite source (one file, one slice per species); PNG export with transparency</td>
+</tr>
+<tr>
+<td>Naming</td>
+<td>ui_hold_[species] (see sub-table), source ui_hold.aseprite</td>
+</tr>
+<tr>
+<td>Palette</td>
+<td>Same hexes as that species' swim sprite (ASSET-007…014), max 6 incl. Ink #0A1420</td>
+</tr>
+<tr>
+<td>Texture Res</td>
+<td>1:1 in the source; shown at the largest whole-number scale that fits the 44/50/56 pt cell, centred (design/ux/hold.md); atlas group ui</td>
+</tr>
+<tr>
+<td><strong>Visual Description:</strong> A packing picture per species, drawn to fill its hold shape (not the swim sprite resized, idle-restaurant.md UI Requirements): the fish is laid straight, fins tucked, filling the rectangle with a 1 px transparent margin on every side so cell lines stay visible. The same image is used for both orientations: code rotates it exactly 90°, which keeps the pixel grid. The tail is on the left, because an in-use fish fades from the tail with tick lines per meat left; the fade, ticks, can't-cook mark and rare mark are UI overlays, not part of the icon. Icons are full colour (HUD is not under the lamp rule, §4.4).</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Silhouette test:</strong> Filled Ink at its own size, each icon must still name its species — the sprat's teardrop, snapper's tall forked body, grouper's hump, squid's mantle, sunfish's hole, eel's ribbon — and the two 1×1 icons must differ (drop vs curled comma).</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Art Bible Anchors:</strong></td>
+<td></td>
+</tr>
+<tr>
+<td>- §7.3 icons: solid shapes, Ink outline, integer scaling</td>
+<td></td>
+</tr>
+<tr>
+<td>- §3.4 dish frame silhouette language; §4.4 HUD is full colour</td>
+<td></td>
+</tr>
+<tr>
+<td>- §5.4 6 colours, no detail under 2 px; §8.1, §8.2 ui atlas</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Generation Prompt:</strong> (per species, fill the bracketed values from the sub-table) "pixel art inventory icon of a [species description], exactly [W]x[H] pixels, side view, laid straight and filling the rectangle, head to the right, fins tucked, transparent background, 1 px empty margin, palette [hexes], flat 2-tone shading, 1 px dark ink outline #0A1420, no dithering, no anti-aliasing"</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Negative:</strong> perspective, cooked fish, plate, frame, border, shadow, gradients, dithering, anti-aliasing, text, more than 6 colours</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Cleanup after generation (§8.1):</strong> redraw on the exact canvas, keep the 1 px margin, remap to the species palette, check the 90° rotated version still reads.</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Status:</strong> Needed</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>Species</th>
+<th>File</th>
+<th>Hold shape</th>
+<th>Canvas (W×H)</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img class="wk-sprite wk-inl" src="../../../art/Dive/Creatures/fish_dapplesprat.png" alt="" width="24" height="16" loading="lazy">Dapple Sprat</td>
+<td>ui_hold_dapplesprat</td>
+<td>1×2</td>
+<td>32×16</td>
+<td>Teardrop, spots kept 2×2</td>
+</tr>
+<tr>
+<td>Silverling</td>
+<td>ui_hold_silverling</td>
+<td>1×1</td>
+<td>16×16</td>
+<td>One fish drawn level (no diagonal), 14 px long</td>
+</tr>
+<tr>
+<td>Copper Snapper</td>
+<td>ui_hold_coppersnapper</td>
+<td>2×2</td>
+<td>32×32</td>
+<td>Tall body fills the square; forked tail at left</td>
+</tr>
+<tr>
+<td><img class="wk-sprite wk-inl" src="../../../art/Dive/Creatures/fish_ribbonshrimp.png" alt="" width="16" height="12" loading="lazy">Ribbon Shrimp</td>
+<td>ui_hold_ribbonshrimp</td>
+<td>1×1</td>
+<td>16×16</td>
+<td>Curled comma; antennae curve over the top inside the margin</td>
+</tr>
+<tr>
+<td><img class="wk-sprite wk-inl" src="../../../art/Dive/Creatures/fish_humpbackgrouper.png" alt="" width="26" height="16" loading="lazy">Humpback Grouper</td>
+<td>ui_hold_humpbackgrouper</td>
+<td>2×4</td>
+<td>64×32</td>
+<td>Hump reaches the top margin</td>
+</tr>
+<tr>
+<td><img class="wk-sprite wk-inl" src="../../../art/Dive/Creatures/fish_glasssquid.png" alt="" width="32" height="16" loading="lazy">Glass Squid</td>
+<td>ui_hold_glasssquid</td>
+<td>1×3</td>
+<td>48×16</td>
+<td>Mantle right, tentacles left</td>
+</tr>
+<tr>
+<td>Hollow Sunfish</td>
+<td>ui_hold_hollowsunfish</td>
+<td>3×3</td>
+<td>48×48</td>
+<td>Hole at least 8 px, transparent</td>
+</tr>
+<tr>
+<td><img class="wk-sprite wk-inl" src="../../../art/Dive/Creatures/fish_veileel.png" alt="" width="40" height="13" loading="lazy">Veil Eel</td>
+<td>ui_hold_veileel</td>
+<td>1×5</td>
+<td>80×16</td>
+<td>Ribbon fills the left two cells; ribbon ≥ 3 px tall</td>
+</tr>
+</tbody>
+</table>
+<h2 id="asset-016-spine-urchin-hazard">ASSET-016 — Spine Urchin (hazard)<a class="headerlink" href="#asset-016-spine-urchin-hazard" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Category</td>
+<td>Sprite</td>
+</tr>
+<tr>
+<td>Dimensions</td>
+<td>32×24 px canvas, urchin 28 px wide incl. spines, sits on terrain (pivot bottom-centre); sheet of 2 frames: idle_01, idle_02</td>
+</tr>
+<tr>
+<td>Format</td>
+<td>.aseprite source; PNG export with transparency</td>
+</tr>
+<tr>
+<td>Naming</td>
+<td>hazard_spineurchin_idle_01, hazard_spineurchin_idle_02 (source: hazard_spineurchin.aseprite)</td>
+</tr>
+<tr>
+<td>Palette</td>
+<td>Ink #0A1420, Body #4A3858, Spine #786890, Spine tip Coral #F06050, Rim light #A0B8C0 — 5</td>
+</tr>
+<tr>
+<td>Texture Res</td>
+<td>1:1, no scaling; atlas group dive</td>
+</tr>
+<tr>
+<td><strong>Visual Description:</strong> Middle and deep bands, anchored to rock: a half-dome body bristling with 9–11 straight spikes radiating outward, each a hard-cornered triangle 2 px wide at the base. Coral only on the outer 1–2 px of the top three spike tips (accent, visible only in the lamp). Because it sits on dark solid terrain, the underside gets a 1 px Rim light line along the contact edge so the Ink shape does not sink into the rock. idle_01/02: alternate spikes shift 1 px (a slow bristle).</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Silhouette test:</strong> At 24 px tall: a dome with a crown of at least 3 (in practice 9+) sharp spikes, unmistakably "avoid".</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Art Bible Anchors:</strong></td>
+<td></td>
+</tr>
+<tr>
+<td>- §3.1 sharp corners only on dangerous things; §3.2 hazard: triangle/radiating spikes, at least 3 points</td>
+<td></td>
+</tr>
+<tr>
+<td>- §4.2 Coral only as "careful", only inside the lamp</td>
+<td></td>
+</tr>
+<tr>
+<td>- §3.2 shells row and §3.3 (1 px light rim against dark terrain)</td>
+<td></td>
+</tr>
+<tr>
+<td>- §5.2 24–48 px, 2 frames; §5.4, §8.1, §8.2</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Generation Prompt:</strong> "pixel art sprite sheet, 2 frames of a spiny sea urchin sitting on a rock edge, each frame 32x24 pixels, side view, transparent background, half-dome dark purple body with 10 straight sharp spikes radiating outward, coral red only on a few spike tips, thin pale rim line along the bottom edge, frames: spikes bristle slightly, palette #0A1420 #4A3858 #786890 #F06050 #A0B8C0, flat 2-tone shading, 1 px dark ink outline #0A1420, no dithering, no anti-aliasing"</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Negative:</strong> cute face, eyes, rounded spike tips, rock background, gradients, glow, dithering, anti-aliasing, more than 6 colours</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Cleanup after generation (§8.1):</strong> keep spikes at least 2 px at the base, remap to 5 hexes, limit Coral to tips, add the rim line by hand.</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Status:</strong> Needed</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="asset-017-needle-puffer-hazard">ASSET-017 — Needle Puffer (hazard)<a class="headerlink" href="#asset-017-needle-puffer-hazard" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Category</td>
+<td>Sprite</td>
+</tr>
+<tr>
+<td>Dimensions</td>
+<td>32×32 px canvas; resting fish 24×16 px, puffed ball 30×30 px; sheet of 2 frames: swim_01, puff_01</td>
+</tr>
+<tr>
+<td>Format</td>
+<td>.aseprite source; PNG export with transparency</td>
+</tr>
+<tr>
+<td>Naming</td>
+<td>hazard_needlepuffer_swim_01, hazard_needlepuffer_puff_01 (source: hazard_needlepuffer.aseprite)</td>
+</tr>
+<tr>
+<td>Palette</td>
+<td>Ink #0A1420, Body #C8B080, Body shade #A08858, Belly #F0E8C8, Needle tip Coral #F06050 — 5</td>
+</tr>
+<tr>
+<td>Texture Res</td>
+<td>1:1, no scaling; atlas group dive</td>
+</tr>
+<tr>
+<td><strong>Visual Description:</strong> Middle and deep bands, cruises and chases. swim_01 (cruising, fleeing, resting): a stubby oval fish with a small rounded tail, and — so it is always readable as a hazard — 4 short needles laid back along its back and belly, sharp-cornered, breaking the outline. puff_01 (warning and chasing): a near-perfect ball with 10–12 needles standing straight out all round, Coral on the outer tips only. The swap swim→puff is the warning itself (creature-behaviour.md rule 11 and UI Requirements: the warning shows on the animal, no "!" mark); movement, bob and the deflate back to swim_01 are code.</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Silhouette test:</strong> At 24 px tall: swim_01 shows at least 3 spikes on the outline; puff_01 is a round ball ringed with spikes. Both must be read as danger, and puff_01 must look clearly bigger than swim_01.</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Art Bible Anchors:</strong></td>
+<td></td>
+</tr>
+<tr>
+<td>- §3.2 hazard, at least 3 points on the outer outline (both frames)</td>
+<td></td>
+</tr>
+<tr>
+<td>- §4.2 Coral as accent only; §4.5 shape backup for Amber/Coral confusion</td>
+<td></td>
+</tr>
+<tr>
+<td>- §5.2 24–48 px, 2 frames; §5.4, §8.1, §8.2</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Generation Prompt:</strong> "pixel art sprite sheet, 2 frames of a pufferfish hazard, each frame 32x32 pixels, side view facing right, transparent background, frame 1: stubby sandy oval fish with small rounded tail and 4 short sharp needles laid back on its outline, frame 2: same fish puffed into a round ball with 12 sharp needles standing straight out, coral red only on needle tips, dot eye, palette #0A1420 #C8B080 #A08858 #F0E8C8 #F06050, flat 2-tone shading, 1 px dark ink outline #0A1420, no dithering, no anti-aliasing"</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Negative:</strong> cute cartoon face, smile, rounded needles, gradients, dithering, anti-aliasing, background, more than 6 colours</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Cleanup after generation (§8.1):</strong> keep both frames on one centre pivot, needles at least 2 px at the base, remap to 5 hexes, check the sandy body stays clearly apart from Amber #F8B040 inside the lamp.</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Status:</strong> Needed</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="asset-018-thorn-jelly-hazard">ASSET-018 — Thorn Jelly (hazard)<a class="headerlink" href="#asset-018-thorn-jelly-hazard" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Category</td>
+<td>Sprite</td>
+</tr>
+<tr>
+<td>Dimensions</td>
+<td>24×40 px canvas, bell 20 px wide, thorned tentacles to 36 px total; sheet of 2 frames: drift_01 (bell open), drift_02 (bell contracted)</td>
+</tr>
+<tr>
+<td>Format</td>
+<td>.aseprite source; PNG export with transparency</td>
+</tr>
+<tr>
+<td>Naming</td>
+<td>hazard_thornjelly_drift_01, hazard_thornjelly_drift_02 (source: hazard_thornjelly.aseprite)</td>
+</tr>
+<tr>
+<td>Palette</td>
+<td>Ink #0A1420, Bell #8890C8, Bell shade #6068A0, Highlight #C8D0F0, Thorn tip Coral #F06050 — 5</td>
+</tr>
+<tr>
+<td>Texture Res</td>
+<td>1:1, no scaling; atlas group dive</td>
+</tr>
+<tr>
+<td><strong>Visual Description:</strong> Deep band, drifts up and down to block a path: a rounded bell whose lower rim is cut into 5 sharp thorns, with 3 stiff straight tentacles hanging below, each ending in a hard-cornered barb (2 px base). Coral on thorn and barb tips only. drift_01 bell wide, thorns splayed; drift_02 bell narrower and taller, thorns pulled in, tentacles 2 px longer. The vertical drift is code. The bell is opaque flat colour, no transparency.</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Silhouette test:</strong> At 24 px tall: a dome with a jagged spiked hem and straight barbed strands below. It must not read as the Glass Squid (squid: round, blunt tentacles, swims sideways; jelly: spiked hem, hangs vertically).</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Art Bible Anchors:</strong></td>
+<td></td>
+</tr>
+<tr>
+<td>- §3.2 hazard, at least 3 points; §3.1 sharp corners reserved for danger</td>
+<td></td>
+</tr>
+<tr>
+<td>- §4.2 Coral accent only; §6.2 flat fills</td>
+<td></td>
+</tr>
+<tr>
+<td>- §5.2 24–48 px, 2 frames; §5.4, §8.1, §8.2</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Generation Prompt:</strong> "pixel art sprite sheet, 2 frames of a thorny jellyfish hazard, each frame 24x40 pixels, front side view, transparent background, rounded periwinkle bell with a jagged hem of 5 sharp thorns, 3 stiff straight tentacles ending in sharp barbs, coral red only on the thorn and barb tips, frames: bell open wide, bell contracted tall, palette #0A1420 #8890C8 #6068A0 #C8D0F0 #F06050, flat 2-tone shading, 1 px dark ink outline #0A1420, no dithering, no anti-aliasing"</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Negative:</strong> translucency, glow, bioluminescence, soft flowing tentacles, face, gradients, dithering, anti-aliasing, background, more than 6 colours</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Cleanup after generation (§8.1):</strong> make every pixel fully opaque, sharpen thorns to hard corners, remap to 5 hexes, silhouette test against ASSET-012.</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Status:</strong> Needed</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="accent-colours-for-assetsdataspecies">Accent colours for Assets/Data/Species<a class="headerlink" href="#accent-colours-for-assetsdataspecies" title="Permanent link">&para;</a></h2>
+<p>Values for the <code>accentColor</code> field, set in the assets 2026-12-18. Rare accents come from species-dish-database.md and sit outside the main palette (§4.1). Common accents are the species' signature body colour, used for dishes, book cells and UI icons.
+<strong>Decision (2026-12-18):</strong> common species also get accent colours (dishes, book cells, UI icons); rare species keep the stronger accents (art-bible §4.1).</p>
+<table>
+<thead>
+<tr>
+<th>Species asset</th>
+<th>Rarity</th>
+<th>accentColor</th>
+<th>Name</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DappleSprat</td>
+<td>common</td>
+<td>#8CB878</td>
+<td>Sage dapple</td>
+<td>Spots on the back</td>
+</tr>
+<tr>
+<td>Silverling</td>
+<td>common</td>
+<td>#A8B8C8</td>
+<td>Slate silver</td>
+<td>Kept darker than pearl</td>
+</tr>
+<tr>
+<td>CopperSnapper</td>
+<td>common</td>
+<td>#B06830</td>
+<td>Dark copper</td>
+<td>Kept darker and browner than Amber and Coral</td>
+</tr>
+<tr>
+<td>RibbonShrimp</td>
+<td>common</td>
+<td>#E8A8B8</td>
+<td>Shell pink</td>
+<td>Pale, cool; not Coral</td>
+</tr>
+<tr>
+<td>HumpbackGrouper</td>
+<td>common</td>
+<td>#8A6A4A</td>
+<td>Umber</td>
+<td>Mottled back</td>
+</tr>
+<tr>
+<td>GlassSquid</td>
+<td>common</td>
+<td>#B0E0E8</td>
+<td>Ice glass</td>
+<td>Paler than any water band</td>
+</tr>
+<tr>
+<td>HollowSunfish</td>
+<td>rare</td>
+<td>#D8F8F0</td>
+<td>Pearl</td>
+<td>From species-dish-database.md; also Orrin's lamp lens</td>
+</tr>
+<tr>
+<td>VeilEel</td>
+<td>rare</td>
+<td>#C890E8</td>
+<td>Lilac</td>
+<td>From species-dish-database.md; also Pell's ribbon</td>
+</tr>
+</tbody>
+</table>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Trở lại mục lục
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Chân trang" >
+        
+          
+          <a href="../characters-assets/" class="md-footer__link md-footer__link--prev" aria-label="Trước: Asset Specs — System: Characters">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Trước
+              </span>
+              <div class="md-ellipsis">
+                Asset Specs — System: Characters
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../environment-assets/" class="md-footer__link md-footer__link--next" aria-label="Sau: Asset Specs — System: Environment &amp;amp; VFX">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Sau
+              </span>
+              <div class="md-ellipsis">
+                Asset Specs — System: Environment &amp; VFX
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.sections", "navigation.top", "navigation.footer", "toc.follow", "search.highlight", "search.suggest", "content.action.edit", "content.code.copy"], "search": "../../javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u0110\u00e3 sao ch\u00e9p", "clipboard.copy": "Sao ch\u00e9p v\u00e0o b\u1ed9 nh\u1edb t\u1ea1m", "search.result.more.one": "1 t\u1eeb kh\u00e1c trong trang", "search.result.more.other": "# t\u1eeb kh\u00e1c trong trang", "search.result.none": "Kh\u00f4ng t\u00ecm th\u1ea5y t\u00e0i li\u1ec7u li\u00ean quan", "search.result.one": "1 t\u00e0i li\u1ec7u li\u00ean quan", "search.result.other": "# t\u00e0i li\u1ec7u li\u00ean quan", "search.result.placeholder": "Nh\u1eadp \u0111\u1ec3 b\u1eaft \u0111\u1ea7u t\u00ecm ki\u1ebfm", "search.result.term.missing": "Kh\u00f4ng", "select.version": "Ch\u1ecdn phi\u00ean b\u1ea3n"}, "version": null}</script>
+    
+    
+      <script src="../../javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../../../wiki/playground.js"></script>
+      
+    
+  </body>
+</html>

@@ -1,0 +1,3417 @@
+
+<!doctype html>
+<html lang="vi" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Game design wiki of Ocean Restaurant">
+      
+      
+      
+        <link rel="canonical" href="https://whoohoo-game.github.io/ocean-restaurant-wiki/ux/hud/">
+      
+      
+        <link rel="prev" href="../interaction-patterns/">
+      
+      
+        <link rel="next" href="../bag-choice/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>HUD Design - Ocean Restaurant</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Be+Vietnam+Pro:300,300i,400,400i,700,700i%7CJetBrains+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Be Vietnam Pro";--md-code-font:"JetBrains Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../wiki/theme.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  <!-- The wiki is public but should not show up in search engines. -->
+  <meta name="robots" content="noindex, nofollow">
+
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#hud-design" class="md-skip">
+          Bỏ qua
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Đầu trang">
+    <a href="../.." title="Ocean Restaurant" class="md-header__button md-logo" aria-label="Ocean Restaurant" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Ocean Restaurant
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              HUD Design
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Tìm kiếm" placeholder="Tìm kiếm" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Tìm kiếm">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Xoá" aria-label="Xoá" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/Whoohoo-Game/ocean-restaurant" title="Xem mã nguồn" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Whoohoo-Game/ocean-restaurant
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Trang chủ
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../species/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Loài và món
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../needs-update/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Cần cập nhật (4)
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../gdd/game-concept/" class="md-tabs__link">
+          
+  
+  
+  Nền tảng
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../gdd/diver-movement/" class="md-tabs__link">
+          
+  
+  
+  Dưới nước
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../gdd/idle-restaurant/" class="md-tabs__link">
+          
+  
+  
+  Trên tàu
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../../gdd/hud-menus/" class="md-tabs__link">
+          
+  
+  
+  Giao diện và âm thanh
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../art/art-bible/" class="md-tabs__link">
+          
+  
+  
+  Art
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../gdd/gdd-cross-review-2026-12-16/" class="md-tabs__link">
+          
+  
+  
+  Nội bộ
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Thanh điều hướng" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Ocean Restaurant" class="md-nav__button md-logo" aria-label="Ocean Restaurant" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Ocean Restaurant
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/Whoohoo-Game/ocean-restaurant" title="Xem mã nguồn" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Whoohoo-Game/ocean-restaurant
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Trang chủ
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../species/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Loài và món
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../needs-update/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cần cập nhật (4)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Nền tảng
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Nền tảng
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gdd/game-concept/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Game Concept: Ocean Restaurant
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gdd/systems-index/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Systems Index: Ocean Restaurant
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gdd/game-flow/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Game Flow
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gdd/species-dish-database/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Species &amp; Dish Database
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gdd/save-offline-time/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Save &amp; Offline Time
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Dưới nước
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Dưới nước
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gdd/diver-movement/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Diver Movement &amp; One-Finger Controls
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gdd/lamp-colour-reveal/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lamp &amp; Colour Reveal
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gdd/oxygen-bag/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Oxygen &amp; Bag
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gdd/creature-behaviour/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Creature Behaviour
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gdd/hunting-tools/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Hunting Tools
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gdd/dive-generation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Dive Generation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gdd/rare-events/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Rare Events
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Trên tàu
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Trên tàu
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gdd/idle-restaurant/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Idle Restaurant
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gdd/meat-storage/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Meat Storage
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gdd/recipe-book/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Recipes &amp; Recipe Book
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gdd/upgrades/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Upgrades
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gdd/special-guests/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Special Guests
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Giao diện và âm thanh
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Giao diện và âm thanh
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gdd/hud-menus/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HUD &amp; Menus
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gdd/audio-haptics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Audio &amp; Haptics
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../accessibility-requirements/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Accessibility Requirements
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../interaction-patterns/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Interaction Pattern Library
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HUD Design
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HUD Design
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Mục lục">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Mục lục
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#hud-philosophy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        HUD Philosophy
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#information-architecture" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Information Architecture
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Information Architecture">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#full-information-inventory" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Full Information Inventory
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#categorization" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Categorization
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#layout-zones" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Layout Zones
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#hud-element-specifications" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        HUD Element Specifications
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="HUD Element Specifications">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#oxygen-ring-must-show" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Oxygen ring (Must Show)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#bag-must-show" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Bag (Must Show)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#depth-bar-must-show" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Depth bar (Must Show)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pause-must-show" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Pause (Must Show)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#hud-states-by-gameplay-context" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        HUD States by Gameplay Context
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#information-hierarchy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Information Hierarchy
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#visual-budget" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Visual Budget
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#feedback-notification-systems" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Feedback &amp; Notification Systems
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#platform-adaptation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Platform Adaptation
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#accessibility" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Accessibility
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tuning-knobs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tuning Knobs
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#acceptance-criteria" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Acceptance Criteria
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#open-questions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Open Questions
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../bag-choice/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UX Spec: Bag Choice (bag-full panel)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../haul/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UX Spec: Haul (after-dive results)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../hold/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UX Spec: Hold (packing screen)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../meat-store/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UX Spec: Meat Store (ship panel)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../pause/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UX Spec: Pause (dive pause menu)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ship/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UX Spec: Ship (main ship screen)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8" >
+        
+          
+          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Art
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Art
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../art/art-bible/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Art Bible: Ocean Restaurant
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../assets/asset-manifest/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Asset Manifest
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../assets/entity-inventory/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Visual Entity &amp; Screen Inventory
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../assets/specs/characters-assets/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Asset Specs — System: Characters
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../assets/specs/creatures-assets/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Asset Specs — System: Creatures
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../assets/specs/environment-assets/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Asset Specs — System: Environment &amp; VFX
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../assets/specs/ship-assets/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Asset Specs — System: Ship
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../assets/specs/ui-assets/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Asset Specs — System: UI
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_9" >
+        
+          
+          <label class="md-nav__link" for="__nav_9" id="__nav_9_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Nội bộ
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_9_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_9">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Nội bộ
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gdd/gdd-cross-review-2026-12-16/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Review chéo các GDD
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gdd/gdd-cross-review-2026-12-16-r2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Review chéo GDD lần 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gdd/gdd-cross-review-2026-12-16-r3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Review chéo GDD lần 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../gdd/reviews/meat-storage-review-log/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Review Log — Meat Storage
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Mục lục">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Mục lục
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#hud-philosophy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        HUD Philosophy
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#information-architecture" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Information Architecture
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Information Architecture">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#full-information-inventory" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Full Information Inventory
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#categorization" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Categorization
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#layout-zones" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Layout Zones
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#hud-element-specifications" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        HUD Element Specifications
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="HUD Element Specifications">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#oxygen-ring-must-show" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Oxygen ring (Must Show)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#bag-must-show" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Bag (Must Show)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#depth-bar-must-show" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Depth bar (Must Show)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pause-must-show" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Pause (Must Show)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#hud-states-by-gameplay-context" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        HUD States by Gameplay Context
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#information-hierarchy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Information Hierarchy
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#visual-budget" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Visual Budget
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#feedback-notification-systems" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Feedback &amp; Notification Systems
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#platform-adaptation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Platform Adaptation
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#accessibility" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Accessibility
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tuning-knobs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tuning Knobs
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#acceptance-criteria" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Acceptance Criteria
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#open-questions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Open Questions
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+    <a href="https://github.com/Whoohoo-Game/ocean-restaurant/edit/main/design/ux/hud.md" title="Chỉnh sửa" class="md-content__button md-icon" rel="edit">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20.71 7.04c.39-.39.39-1.04 0-1.41l-2.34-2.34c-.37-.39-1.02-.39-1.41 0l-1.84 1.83 3.75 3.75M3 17.25V21h3.75L17.81 9.93l-3.75-3.75z"/></svg>
+    </a>
+  
+  
+
+
+<h1 id="hud-design">HUD Design<a class="headerlink" href="#hud-design" title="Permanent link">&para;</a></h1>
+<aside class="wk-infobox"><div class="wk-ib-head"><img class="wk-sprite" src="../../art/UI/HUD/ui_ring.png" alt="" width="32" height="32" loading="lazy"><span class="wk-px">HUD Design</span></div><img class="wk-shot" src="../../shots/27-hud-flyin-hit-left-handed.png" alt="27-hud-flyin-hit-left-handed" loading="lazy"><div class="wk-ib-status"><span class="wk-chip wk-chip-ok">Approved</span></div><dl class="wk-facts"><dt>Author</dt><dd>user + ux-designer</dd><dt>Last Updated</dt><dd>2026-12-17</dd><dt>Platform Targets</dt><dd>Mobile, portrait (Android first, iOS after MVP); input: touch only, no gamepad</dd><dt>Template</dt><dd>HUD Design</dd><dt>Scope</dt><dd>Dive HUD only (oxygen ring, bag, depth bar, pause button). Bag-choice panel, pause menu and the ship bar are separate specs.</dd><dt>Source GDD</dt><dd>design/gdd/hud-menus.md rules 8–12</dd></dl><a class="wk-edit" href="https://github.com/Whoohoo-Game/ocean-restaurant/edit/main/design/ux/hud.md">Sửa trang này trên GitHub</a></aside>
+
+<hr />
+<h2 id="hud-philosophy">HUD Philosophy<a class="headerlink" href="#hud-philosophy" title="Permanent link">&para;</a></h2>
+<p><strong>Ocean Restaurant's dive HUD is minimal and in-world first.</strong> The player's eyes belong on the diver, the line and the creature, so only
+what cannot be shown in the scene goes on screen. That is four elements: oxygen, bag, depth and pause. Everything else is shown in
+the world. Line tension lives on the line, a creature's attack warning lives on the creature, the low-oxygen pulse lives in the
+lamp, and the way home lives in the buoy line. When adding to the HUD and showing it in the scene are both possible, the scene wins
+(art bible 7.5). The HUD never asks for attention: it takes no touches except Pause (<code>hud-menus.md</code> rule 9), it steps back during a
+struggle (rule 12), and it never shows failure text (<code>oxygen-bag.md</code>). It serves Pillar 2 (<em>Chill, có lúc tim đập nhanh</em>): calm by
+default, while the tense moments are carried by the scene and by sound and haptics rather than by on-screen alarms.</p>
+<p><strong>Conflict rule for every later section:</strong> an element proposed for the HUD must first show why the scene cannot carry it.</p>
+<hr />
+<h2 id="information-architecture">Information Architecture<a class="headerlink" href="#information-architecture" title="Permanent link">&para;</a></h2>
+<h3 id="full-information-inventory">Full Information Inventory<a class="headerlink" href="#full-information-inventory" title="Permanent link">&para;</a></h3>
+<p>Everything the system GDDs need the player to know during a dive. Sources: the UI Requirements of <code>hud-menus</code>, <code>oxygen-bag</code>,
+<code>diver-movement</code>, <code>hunting-tools</code>, <code>creature-behaviour</code>, <code>rare-events</code> and <code>game-flow</code>. Four system GDDs have no UI Requirements
+section (<code>audio-haptics</code>, <code>dive-generation</code>, <code>lamp-colour-reveal</code>, <code>species-dish-database</code>). They were read and confirmed with the
+user on 2026-12-17 to have no dive-HUD readout of their own. Layer boundaries come from <code>dive-generation</code> through the depth bar, and
+the low-oxygen lamp pulse is in-scene.</p>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Information</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Oxygen remaining</td>
+<td><code>hud-menus.md</code> rule 8; <code>oxygen-bag.md</code> UI Requirements</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Oxygen needed to get home (return notch)</td>
+<td><code>hud-menus.md</code> rule 8; <code>oxygen-bag.md</code></td>
+</tr>
+<tr>
+<td>3</td>
+<td>Bag slots used / total</td>
+<td><code>hud-menus.md</code> rule 8; <code>oxygen-bag.md</code></td>
+</tr>
+<tr>
+<td>4</td>
+<td>Depth position and the three water layers</td>
+<td><code>hud-menus.md</code> rules 8, 10</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Pause</td>
+<td><code>hud-menus.md</code> rule 8; <code>diver-movement.md</code></td>
+</tr>
+<tr>
+<td>6</td>
+<td>Low oxygen</td>
+<td><code>hud-menus.md</code> rule 8; art bible 4.5</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Return to ship is available (winch)</td>
+<td><code>hud-menus.md</code> rule 8</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Hit by a creature, oxygen lost</td>
+<td><code>creature-behaviour.md</code> UI Requirements</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Oxygen frozen during a rare event</td>
+<td><code>rare-events.md</code> UI Requirements</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Catch added to bag / bag full</td>
+<td><code>hud-menus.md</code> rule 11</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Deep layer locked / cage position</td>
+<td><code>hud-menus.md</code> rules 8, 10</td>
+</tr>
+<tr>
+<td>12</td>
+<td>Line tension, thrash warning, tool readiness</td>
+<td><code>hunting-tools.md</code> UI Requirements</td>
+</tr>
+<tr>
+<td>13</td>
+<td>Creature about to attack</td>
+<td><code>creature-behaviour.md</code> UI Requirements</td>
+</tr>
+<tr>
+<td>14</td>
+<td>Way back to the ship</td>
+<td>art bible 7.1</td>
+</tr>
+<tr>
+<td>15</td>
+<td>Out of oxygen</td>
+<td><code>oxygen-bag.md</code> UI Requirements</td>
+</tr>
+<tr>
+<td>16</td>
+<td>Drag ring, target outline, tap bubble</td>
+<td><code>diver-movement.md</code> UI Requirements</td>
+</tr>
+</tbody>
+</table>
+<h3 id="categorization">Categorization<a class="headerlink" href="#categorization" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Category</th>
+<th>Carried by</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><strong>Must Show</strong></td>
+<td>Oxygen ring</td>
+</tr>
+<tr>
+<td>2</td>
+<td><strong>Must Show</strong></td>
+<td>Notch on the oxygen ring (a shape, not only a colour)</td>
+</tr>
+<tr>
+<td>3</td>
+<td><strong>Must Show</strong></td>
+<td>Bag icon and <code>7/10</code></td>
+</tr>
+<tr>
+<td>4</td>
+<td><strong>Must Show</strong></td>
+<td>Depth bar. Kept always on (decided 2026-12-17) even though water colour and terrain also change per layer: without numbers, only the bar tells the player how far the floor is and where the cage sits</td>
+</tr>
+<tr>
+<td>5</td>
+<td><strong>Must Show</strong></td>
+<td>Pause button, the only touchable HUD element</td>
+</tr>
+<tr>
+<td>6</td>
+<td><strong>Contextual</strong></td>
+<td>Triangle on the ring; the lamp pulse, sound and haptics also signal it, in the scene</td>
+</tr>
+<tr>
+<td>7</td>
+<td><strong>Contextual</strong></td>
+<td>Small winch mark on the ring</td>
+</tr>
+<tr>
+<td>8</td>
+<td><strong>Contextual</strong></td>
+<td>Ring shakes and shows the chunk just lost; no full-screen red flash</td>
+</tr>
+<tr>
+<td>9</td>
+<td><strong>Contextual</strong></td>
+<td>Ring stops draining; no extra icon</td>
+</tr>
+<tr>
+<td>10</td>
+<td><strong>Contextual</strong></td>
+<td>Catch flies into the bag and the count rises; the bag icon swells when full</td>
+</tr>
+<tr>
+<td>11</td>
+<td><strong>Contextual</strong></td>
+<td>Hatching and lock on the deep segment; cage mark</td>
+</tr>
+<tr>
+<td>12</td>
+<td><strong>Hidden</strong></td>
+<td>On the line and the fish, plus haptics</td>
+</tr>
+<tr>
+<td>13</td>
+<td><strong>Hidden</strong></td>
+<td>On the creature: stops, turns, puffs up</td>
+</tr>
+<tr>
+<td>14</td>
+<td><strong>Hidden</strong></td>
+<td>Buoy line in the scene</td>
+</tr>
+<tr>
+<td>15</td>
+<td><strong>Hidden</strong></td>
+<td>No failure text; lost items sink as shadows</td>
+</tr>
+<tr>
+<td>16</td>
+<td><strong>Hidden</strong> (not HUD)</td>
+<td>Drawn by Diver Movement</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Must Show: 5 items. Contextual: 6. On Demand: none.</strong> Nothing during a dive needs a tap to view. <strong>Hidden: 5.</strong> The bag-choice
+panel is a state the HUD hands over to (see HUD States), not part of this inventory; it has its own spec.</p>
+<hr />
+<h2 id="layout-zones">Layout Zones<a class="headerlink" href="#layout-zones" title="Permanent link">&para;</a></h2>
+<p><strong>Arrangement A: a separate plate per element.</strong> Chosen by the user on 2026-12-17 over a single top strip, which covered about 10%
+of the view and sat where fish appear near the surface. Positions follow <code>hud-menus.md</code> rule 8. Canvas: 390 pt wide, portrait.</p>
+<div class="highlight"><pre><span></span><code>┌──────────────────────────────────────┐ ← safe area
+│ [bag 7/10]       ( ring )      [ II ]│  bag 88×48 · ring plate 80×80 · pause 48×48
+│                                      │
+│ ┃▔ ship mark                         │
+│ ┃ ● diver                            │  depth bar plate 24×176 (bar 160:
+│ ┃                                    │  segments 32 / 32 / 96)
+│ ┃╳ lock (no Deep suit)               │
+│ ┃▁                                   │
+│                                      │
+│              dive scene              │
+│         touches pass through         │
+│                                      │
+│          ── thumb zone ──            │
+└──────────────────────────────────────┘
+</code></pre></div>
+<table>
+<thead>
+<tr>
+<th>Zone</th>
+<th>Anchor</th>
+<th>Size (pt)</th>
+<th>Element</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Top-left</td>
+<td>Safe-area top-left, inset 12</td>
+<td>88 × 48 plate, wider to fit its text (about 110 × 48 for <code>30/30</code> with Large Text; see Bag)</td>
+<td>Bag</td>
+</tr>
+<tr>
+<td>Top-centre</td>
+<td>Safe-area top, centred, inset 12</td>
+<td>80 × 80 plate (ring 64)</td>
+<td>Oxygen ring</td>
+</tr>
+<tr>
+<td>Top-right</td>
+<td>Safe-area top-right, inset 12</td>
+<td>48 × 48 (touch target may grow to 56 inside the inset)</td>
+<td>Pause</td>
+</tr>
+<tr>
+<td>Left edge</td>
+<td>Below the bag plate, gap 16; left inset 12</td>
+<td>24 × 176 plate (bar 160)</td>
+<td>Depth bar</td>
+</tr>
+<tr>
+<td>Everything else</td>
+<td>—</td>
+<td>—</td>
+<td>Play area: touches pass through (rule 9)</td>
+</tr>
+</tbody>
+</table>
+<p>All four sit in the top ~40% of the screen, so the thumb zone (bottom half) stays clear. Each plate is solid <code>#102838</code> with a 1 px
+Kem border (art bible 4.4), and no text sits directly on water. Total coverage is about 17,200 pt², roughly 6.3% of a 16:9 screen
+(390 × 693 pt).</p>
+<blockquote>
+<p>Dimensions other than those in <code>hud-menus.md</code> rule 8 (inset 12, gap 16, plate sizes) were proposed by Claude and approved by the
+user on 2026-12-17.</p>
+</blockquote>
+<p><strong>Left-handed variant.</strong> This is committed in <code>design/accessibility-requirements.md</code> (Motor) as Standard's replacement for input
+remapping. Only the depth bar moves: it goes to the <strong>right edge</strong>, below the pause plate (gap 16, right inset 12), at the same
+height as in the default layout (top at 76 pt below the safe area). Bag, ring and pause keep their positions, so nothing else the
+player has learned moves. With the bar on the right, the left side is free of the HUD for a left thumb swimming from the bottom-left.
+Coverage is unchanged. The setting belongs to Settings &amp; Accessibility (Alpha); until then only the default layout ships.</p>
+<blockquote>
+<p>Built early on 2026-12-18 at the user's request (backlog): a "Left-handed HUD" switch in the MVP Settings panel, saved
+with the other settings.</p>
+</blockquote>
+<div class="highlight"><pre><span></span><code>│ [bag 7/10]       ( ring )      [ II ]│
+│                                   ▔┃ │  depth bar on the right,
+│                                   ●┃ │  below pause
+</code></pre></div>
+<hr />
+<h2 id="hud-element-specifications">HUD Element Specifications<a class="headerlink" href="#hud-element-specifications" title="Permanent link">&para;</a></h2>
+<h3 id="oxygen-ring-must-show">Oxygen ring (Must Show)<a class="headerlink" href="#oxygen-ring-must-show" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Content:</strong> oxygen left in the tank. A <strong>return notch</strong> marks the oxygen needed to get home.</li>
+<li><strong>Form:</strong> a 64 pt ring that empties toward the notch. <code>ring_fill = oxygen / oxygen_max</code>;
+  <code>notch_angle = 360° × min(1, return_cost / oxygen_max)</code> (<code>hud-menus.md</code> Formulas). The notch is a shaped cut, not only a colour change.</li>
+<li><strong>Update:</strong> real-time from Oxygen &amp; Bag. The notch moves when <code>return_cost</code> changes with depth.</li>
+<li><strong>Contextual marks on the same plate</strong> (no new plates):</li>
+<li><strong>Low oxygen:</strong> a pointed triangle icon (16 px art), Coral <code>#F06050</code> with a 1 px Mực outline, in the plate's <strong>bottom-right
+    corner</strong>. It shows when oxygen ≤ <code>low_threshold</code> and clears at <code>low_threshold</code> + <code>low_release</code> (<code>oxygen-bag.md</code> rule 7, state
+    table). Coral is the warning colour and amber never warns (art bible 4.1, 4.2). The lamp pulse, sound and haptics also signal low
+    oxygen, but they belong to the scene and to Audio &amp; Haptics.</li>
+<li><strong>Winch mark:</strong> a small winch icon (16 px art) in the plate's <strong>bottom-left corner</strong>, shown when <strong>Return to ship</strong> can be pressed,
+    that is, the ship has a winch and oxygen ≥ <code>return_cost</code>.</li>
+<li><strong>Hit:</strong> the ring shakes once (0.2 s) and the chunk just lost shows as a pale arc that fades over <code>hit_chunk_time</code>
+    (<code>creature-behaviour.md</code>). No full-screen red flash.</li>
+<li><strong>Rare-event freeze:</strong> the ring stops draining. No extra icon (<code>rare-events.md</code>).</li>
+<li><strong>Mark placement:</strong> the 64 pt ring is centred in the 80 × 80 plate. A corner icon of drawn size <code>s</code> pt, flush in the corner,
+  has its inner corner (40 − s) × √2 pt from the centre. It clears the ring's 32 pt radius while <code>s</code> ≤ 40 − 32 / √2 ≈ 17.37 pt, which the icon scale
+  rule below guarantees (17.3 pt on 720, 1080 and 1440 px wide phones, so about 32.1 pt from the centre). The plate was 72 × 72; in
+  that size a corner icon overlapped the ring, so it was enlarged on 2026-12-17. The two marks sit in opposite corners, so they never
+  overlap.</li>
+<li><strong>Colours:</strong> the ring fill and the notch are Kem <code>#F8F0D8</code> on the <code>#102838</code> plate. Below <code>low_threshold</code> the fill stays Kem: the
+  triangle carries the warning, so the ring never relies on colour. The winch mark is Amber <code>#F8B040</code>, because it means the way home
+  (art bible 4.2).</li>
+<li><strong>Animation:</strong> with Reduce Motion on, there is no shake. The lost chunk appears and disappears without fading.</li>
+</ul>
+<blockquote>
+<p><strong>Icon scale (applies to every HUD icon):</strong> icons are pixel art drawn at 16 or 24 px (art bible 7.3). One art pixel is nominally
+1 pt. Let <code>p</code> = screen pixels per pt (screen width / 390). Each art pixel is drawn as <code>n</code> screen pixels:</p>
+<p><code>n = round(p)</code>, at least 1; if <code>16 × n / p</code> &gt; 17.37 (= 40 − 32 / √2), use <code>n − 1</code> instead (never below 1).</p>
+<p>This is the nearest integer step, the same rule as the pixel font (art bible 7.2). The cap keeps corner marks off the ring. A
+16 px icon then draws at 17.3 pt on 720, 1080 and 1440 px wide phones. On an unusual width the cap can make it smaller, for
+example about 13.9 pt at 900 px. Checked for every width from 720 to 1440 px: a 16 px icon draws between 11.6 pt (the worst case,
+near 1077 px) and 17.37 pt, and never overlaps the ring. The same <code>n</code> applies to 24 px
+icons, so they keep their 1.5× ratio. Plate sizes are in pt and do not change with this rounding; the icon is centred in its slot.</p>
+</blockquote>
+<h3 id="bag-must-show">Bag (Must Show)<a class="headerlink" href="#bag-must-show" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Content:</strong> bag icon (24 px art) and <code>used/total</code> slots, for example <code>7/10</code>. Body text, 16 pt minimum.</li>
+<li><strong>Width:</strong> the plate grows to fit its text. <code>bag_plate_w = max(88, 8 + 24 + 8 + text_w + 8)</code> pt, where <code>text_w</code> is the measured
+  width of the count string. Worst case is <code>30/30</code>, since <code>bag_slots_max</code> can reach 30 (<code>oxygen-bag.md</code>). That is 5 glyphs with Large
+  Text ×1.3. <strong>Estimate, not measured:</strong> if a Pixelify Sans digit is about 0.6 em wide, the text is about 62 pt and the plate about
+  110 pt. That still clears the ring plate, whose left edge is at about 155 pt, and keeps coverage near 6.7% (see Visual Budget).
+  Measure with the real font before implementation.</li>
+<li><strong>Update:</strong> event-driven, when a catch lands or an item is released.</li>
+<li><strong>Catch:</strong> the caught creature's sprite flies from its position to the bag over <code>flyin_time</code>; the count rises when it arrives
+  (<code>hud-menus.md</code> rule 11).</li>
+<li><strong>Full:</strong> the icon swells (one bounce) and then stays in its full pose, a different sprite and not only a different colour.</li>
+<li><strong>Animation:</strong> with Reduce Motion on, there is no fly-in and no bounce. The count changes at once and the full pose appears directly.</li>
+</ul>
+<h3 id="depth-bar-must-show">Depth bar (Must Show)<a class="headerlink" href="#depth-bar-must-show" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Content:</strong> three segments of 32, 32 and 96 pt for the three water layers; a dot for the diver
+  (<code>depth_dot = depth / sea_depth_max × 160</code>); a ship mark at the top; a cage mark if the cage is deployed. No numbers (rule 10).</li>
+<li><strong>Update:</strong> real-time position. The segments and the cage mark update when the dive starts.</li>
+<li><strong>Locked:</strong> without the Deep suit, the deep segment is hatched and shows a lock icon.</li>
+<li><strong>Animation:</strong> none beyond the moving dot.</li>
+</ul>
+<h3 id="pause-must-show">Pause (Must Show)<a class="headerlink" href="#pause-must-show" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Content:</strong> pause icon, 48 × 48 pt. It is the only touchable HUD element.</li>
+<li><strong>Behaviour:</strong> a tap opens the pause menu (Game Flow → Paused). The Android Back button and the app going to background do the same
+  (<code>game-flow.md</code> rule 9 and edge cases).</li>
+<li><strong>Locked:</strong> in the Hidden state it stays visible but dimmed and ignores taps (<code>hud-menus.md</code> States).</li>
+<li><strong>Feedback:</strong> a press state on touch-down, plus the UI tap sound from Audio &amp; Haptics. No haptics: buttons never vibrate
+  (<code>audio-haptics.md</code> rule 19).</li>
+</ul>
+<blockquote>
+<p><code>flyin_time</code>, <code>hit_chunk_time</code> and the 0.2 s shake were proposed by Claude and approved by the user on 2026-12-17 (see Tuning Knobs).</p>
+</blockquote>
+<hr />
+<h2 id="hud-states-by-gameplay-context">HUD States by Gameplay Context<a class="headerlink" href="#hud-states-by-gameplay-context" title="Permanent link">&para;</a></h2>
+<p>The states follow <code>hud-menus.md</code> States and Transitions. They map to the review contexts as follows. <strong>Exploration</strong> is DiveHUD.
+<strong>Combat</strong> is the struggle. <strong>Cutscene</strong> is Departing/Returning and rare events; there is no dialogue during a dive. <strong>Paused</strong> is
+PauseMenu.</p>
+<table>
+<thead>
+<tr>
+<th>State / Variant</th>
+<th>Trigger</th>
+<th>What changes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>DiveHUD</strong> (exploration)</td>
+<td>Game Flow enters Diving</td>
+<td>All four elements at full opacity</td>
+</tr>
+<tr>
+<td><strong>Struggle</strong> (combat)</td>
+<td>Hunting Tools reports a struggle</td>
+<td>Bag, depth bar and pause fade to 50% over 0.2 s; the oxygen ring stays at 100% (rule 12). Pause still works</td>
+</tr>
+<tr>
+<td><strong>Low oxygen</strong></td>
+<td>Oxygen ≤ <code>low_threshold</code></td>
+<td>Triangle on the ring. The scene adds the lamp pulse; Audio &amp; Haptics adds sound and haptics</td>
+</tr>
+<tr>
+<td><strong>Bag full</strong></td>
+<td>Used = total</td>
+<td>Bag icon in its full pose</td>
+</tr>
+<tr>
+<td><strong>Diver under HUD</strong></td>
+<td>Diver within a plate's screen rect (only near the surface)</td>
+<td>That plate fades to 50% (<code>hud-menus.md</code> edge cases). If a struggle is also on, the fades do <strong>not</strong> stack: opacity is the lower of the two (50%), never 25%</td>
+</tr>
+<tr>
+<td><strong>Rare event</strong> (cutscene-like)</td>
+<td>Rare Events active</td>
+<td>HUD unchanged except that the ring stops draining</td>
+</tr>
+<tr>
+<td><strong>Choice</strong></td>
+<td>Oxygen &amp; Bag asks for a keep/release choice</td>
+<td>The bag-choice panel opens over the bottom half. The HUD stays visible above it, frozen like the dive; Pause still works and opens the pause menu over the panel (<code>design/ux/bag-choice.md</code>)</td>
+</tr>
+<tr>
+<td><strong>PauseMenu</strong> (paused)</td>
+<td>Pause, Back, or app to background</td>
+<td>Pause menu over a dark scrim. The HUD stays visible, dimmed under the scrim, so the player still sees oxygen (<code>design/ux/pause.md</code>)</td>
+</tr>
+<tr>
+<td><strong>Hidden</strong> (cutscene)</td>
+<td>Departing, Returning, Hauled out of oxygen</td>
+<td>Ring, bag and depth bar hidden. Pause shown dimmed and locked</td>
+</tr>
+<tr>
+<td><strong>Out of oxygen</strong></td>
+<td>Oxygen reaches 0</td>
+<td>No failure text. The HUD goes to Hidden as the diver is hauled; lost items sink as shadows in the scene</td>
+</tr>
+<tr>
+<td><strong>Empty / no data</strong></td>
+<td>Dive Generation or Diver Movement data missing</td>
+<td>Depth bar hidden (soft dependency, <code>hud-menus.md</code> Dependencies); the other three stay</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>The HUD under the Choice and PauseMenu states (visible, frozen, dimmed) was proposed by Claude and approved by the user on
+2026-12-17. <code>hud-menus.md</code> does not say whether the HUD shows under those overlays; this spec settles it.</p>
+</blockquote>
+<hr />
+<h2 id="information-hierarchy">Information Hierarchy<a class="headerlink" href="#information-hierarchy" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Element</th>
+<th>Tier</th>
+<th>Why</th>
+<th>When hidden, carried by</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Oxygen ring</td>
+<td><strong>MUST KEEP</strong></td>
+<td>The one number that decides when to turn back. It stays at 100% even during a struggle</td>
+<td>Never hidden while diving. In Hidden the dive is already over</td>
+</tr>
+<tr>
+<td>Pause</td>
+<td><strong>MUST KEEP</strong></td>
+<td>The only way out to Return to ship and Settings</td>
+<td>Android Back button</td>
+</tr>
+<tr>
+<td>Bag</td>
+<td><strong>SHOULD KEEP</strong></td>
+<td>Decides "one more fish or go home", but a full bag also forces the Choice panel</td>
+<td>The Choice panel when full</td>
+</tr>
+<tr>
+<td>Depth bar</td>
+<td><strong>SHOULD KEEP</strong></td>
+<td>Kept always on by user decision (2026-12-17): without numbers, only the bar shows how far the floor is and where the cage sits. The scene also shows the layers (art bible 4.5)</td>
+<td>Hidden only when its data is missing; then water colour, terrain and the boundary note carry the layers</td>
+</tr>
+<tr>
+<td>Line tension, attack warning, way home</td>
+<td><strong>ALWAYS HIDE</strong></td>
+<td>The Philosophy: the scene carries them</td>
+<td>The line, the creature, the buoy line; haptics and sound</td>
+</tr>
+</tbody>
+</table>
+<p>No dive-HUD element is dropped to meet the Visual Budget. All four plates fit within it in every state, including Large Text (see
+Visual Budget). The depth bar is hidden only when its data is missing.</p>
+<hr />
+<h2 id="visual-budget">Visual Budget<a class="headerlink" href="#visual-budget" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>At most four HUD plates at once.</strong> Contextual information (the triangle, winch, hit chunk, lock, cage) goes onto an existing plate
+  and never adds a fifth. A proposal for a fifth plate must pass the Philosophy's conflict rule and change this budget explicitly.</li>
+<li><strong>At most 7% of the screen covered</strong> in exploration, measured on the tightest supported screen (16:9, 390 × 693 pt) with Large Text
+  on. The design value is about 6.3% (6.7% with Large Text).</li>
+<li><strong>Struggle:</strong> the same area is covered, but three of the four plates are at 50% opacity.</li>
+<li><strong>Large Text:</strong> only the bag plate grows, to about 110 × 48 pt for <code>30/30</code>. Coverage rises from about 17,200 to about 18,200 pt²
+  (about 6.7%), still under 7% but with little margin. This depends on the font-width estimate in the Bag spec.</li>
+<li><strong>If the 7% budget is exceeded</strong> (for example the real font is wider than estimated), no element is dropped. Shrink the bag
+  plate's padding first (8 → 4 pt), then use the next smaller integer font step for the count only. If neither is enough, treat it as a
+  design bug and revise this spec.</li>
+</ul>
+<hr />
+<h2 id="feedback-notification-systems">Feedback &amp; Notification Systems<a class="headerlink" href="#feedback-notification-systems" title="Permanent link">&para;</a></h2>
+<p>The dive HUD has no toasts, banners or text pop-ups. Every notification is a change on an existing element.</p>
+<table>
+<thead>
+<tr>
+<th>Notification</th>
+<th>Trigger system</th>
+<th>Position</th>
+<th>Duration</th>
+<th>Max at once</th>
+<th>Priority</th>
+<th>Queue behaviour</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Catch fly-in</td>
+<td>Oxygen &amp; Bag (item added)</td>
+<td>Creature position → bag plate</td>
+<td><code>flyin_time</code> 0.4 s</td>
+<td>3 in flight</td>
+<td>Low</td>
+<td>More than 3: extra catches skip the flight and increment the count at once. The count always ends correct; increments are never lost. Not held during a struggle</td>
+</tr>
+<tr>
+<td>Bag full pose</td>
+<td>Oxygen &amp; Bag</td>
+<td>Bag plate</td>
+<td>Persistent until space frees</td>
+<td>1</td>
+<td>Medium</td>
+<td>Plays after the last in-flight catch lands</td>
+</tr>
+<tr>
+<td>Low-oxygen triangle</td>
+<td>Oxygen &amp; Bag (Low state)</td>
+<td>Oxygen ring</td>
+<td>Persistent while Low</td>
+<td>1</td>
+<td><strong>High</strong></td>
+<td>Never queued: shows the frame the state changes</td>
+</tr>
+<tr>
+<td>Hit chunk + shake</td>
+<td>Creature Behaviour</td>
+<td>Oxygen ring</td>
+<td>Shake 0.2 s; chunk fades over <code>hit_chunk_time</code> 0.6 s</td>
+<td>1</td>
+<td>High</td>
+<td>A new hit while the chunk shows merges into one chunk and restarts the fade. Never queued</td>
+</tr>
+<tr>
+<td>Winch mark</td>
+<td>Upgrades + Oxygen &amp; Bag</td>
+<td>Oxygen ring</td>
+<td>Persistent while available</td>
+<td>1</td>
+<td>Low</td>
+<td>Not queued; follows the condition</td>
+</tr>
+<tr>
+<td>Rare-event freeze</td>
+<td>Rare Events</td>
+<td>Oxygen ring</td>
+<td>For the event</td>
+<td>1</td>
+<td>Low</td>
+<td>Not queued</td>
+</tr>
+<tr>
+<td>Auto-release</td>
+<td>Oxygen &amp; Bag (<code>oxygen-bag.md</code> rule 20)</td>
+<td>Bag plate: release icon (16 px art)</td>
+<td>0.6 s</td>
+<td>1</td>
+<td>Low</td>
+<td>A new one restarts the 0.6 s. No text. With Reduce Motion it appears and disappears without fading (<code>design/ux/bag-choice.md</code>)</td>
+</tr>
+</tbody>
+</table>
+<p>Events that arrive during <strong>Choice</strong> or <strong>PauseMenu</strong> (both freeze the dive) apply when the dive resumes. Exception: the count
+change from Release in the Choice panel applies at once.</p>
+<blockquote>
+<p>Durations and the 3-in-flight cap were proposed by Claude and approved by the user on 2026-12-17.</p>
+</blockquote>
+<hr />
+<h2 id="platform-adaptation">Platform Adaptation<a class="headerlink" href="#platform-adaptation" title="Permanent link">&para;</a></h2>
+<p>Targets: Android phones for the MVP and iOS after it, portrait only, touch only, no gamepad (<code>.claude/docs/technical-preferences.md</code>
+Input &amp; Platform).</p>
+<ul>
+<li><strong>Units:</strong> 1 pt = play-area width / 390 (<code>hud-menus.md</code> Formulas), so the HUD scales with screen width.</li>
+<li><strong>Aspect ratios 16:9, 19.5:9, 20:9:</strong> every plate anchors to the top or left of the safe area. Taller phones only show more water
+  below. The 16:9 phone is the tightest case and the budget is measured there.</li>
+<li><strong>Safe area:</strong> plates sit inside the system safe area (notch, punch-hole camera, status bar). The scene still fills the full screen
+  behind them (<code>hud-menus.md</code> edge cases).</li>
+<li><strong>Tablets:</strong> the HUD anchors to the centred 9:16 play column, not to the screen edges (<code>hud-menus.md</code> edge cases; open question
+  there on tablet width).</li>
+<li><strong>Android Back:</strong> acts as Pause during a dive (<code>game-flow.md</code>).</li>
+<li><strong>Left-handed layout:</strong> the depth bar mirrors to the right edge (see Layout Zones). It is the only per-player layout change.</li>
+<li><strong>iOS (post-MVP):</strong> no change expected. The HUD is at the top, away from the home indicator.</li>
+</ul>
+<hr />
+<h2 id="accessibility">Accessibility<a class="headerlink" href="#accessibility" title="Permanent link">&para;</a></h2>
+<p>Committed tier: <strong>Standard</strong>, adapted for one-finger touch (<code>design/accessibility-requirements.md</code>, 2026-12-17), targeting WCAG 2.1
+AA for UI. That document has no colourblind palette mode; colour is never the only channel, which this section and HUD-AC-05 enforce.
+This section also follows art bible 4.4, 4.5 and 7.5.</p>
+<ul>
+<li><strong>Focus order:</strong> not applicable. The game has no gamepad or keyboard, and Pause is the only interactive HUD element.</li>
+<li><strong>Contrast:</strong> HUD text, the ring fill and the notch are Kem <code>#F8F0D8</code> on <code>#102838</code>, 13.34:1. The low-oxygen triangle is Coral
+  <code>#F06050</code> on the plate, 4.70:1. It is an icon, not text, so the bar is 3:1 for non-text contrast (WCAG 1.4.11), and its Mực
+  outline adds an edge. The winch mark is Amber, 8.15:1. Coral is never used for HUD text. No text sits on water.</li>
+<li><strong>Font size:</strong> the bag count is 16 pt minimum in Pixelify Sans, scaled by an integer step (art bible 7.2). Large Text (×1.3) widens
+  the bag plate; text wraps or the plate grows, and is never cut or shrunk (<code>hud-menus.md</code> edge cases).</li>
+<li><strong>Colour-independent:</strong></li>
+<li>The return notch is a cut in the ring.</li>
+<li>Low oxygen is a pointed triangle.</li>
+<li>Bag full is a different pose.</li>
+<li>The locked layer is hatching plus a lock.</li>
+<li>The struggle is shown by opacity, not hue.</li>
+<li><strong>Reduced motion:</strong> no catch fly-in, bag bounce, ring shake or lamp pulse. Low oxygen still shows through the ring level, the
+  triangle and sound (art bible 7.4).</li>
+<li><strong>Sound and haptics off:</strong> every audio or haptic cue has a visible partner (<code>audio-haptics.md</code> rule 1). The HUD's partners are the
+  triangle and the ring.</li>
+<li><strong>Screen readers:</strong> TalkBack and VoiceOver are out of scope for the Standard tier (<code>design/accessibility-requirements.md</code>, Known
+  Intentional Limitations). The pause button still gets an accessible label from the string table, so support can be added later.</li>
+<li><strong>One hand:</strong> Pause sits at the top on purpose, so it is hard to hit by accident (art bible 7.5). Its reachability is an open
+  question in <code>hud-menus.md</code> and is carried below.</li>
+</ul>
+<hr />
+<h2 id="tuning-knobs">Tuning Knobs<a class="headerlink" href="#tuning-knobs" title="Permanent link">&para;</a></h2>
+<p><strong>Player-adjustable</strong> (MVP Settings, <code>hud-menus.md</code> rule 27). There is no HUD scale, opacity or per-element toggle in the MVP; those
+are for Settings &amp; Accessibility (Alpha).</p>
+<table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>Range</th>
+<th>Default</th>
+<th>Effect on HUD</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Large Text</td>
+<td>Off / On (<code>large_text</code> 1.0–1.5, default 1.3)</td>
+<td>Off</td>
+<td>Bag count larger; bag plate widens</td>
+</tr>
+<tr>
+<td>Reduce Motion</td>
+<td>Off / On</td>
+<td>Off</td>
+<td>Removes fly-in, bounce, shake and fades (see Accessibility)</td>
+</tr>
+<tr>
+<td>Haptics</td>
+<td>Off / On</td>
+<td>On</td>
+<td>No visual change; the HUD's visual partners remain</td>
+</tr>
+<tr>
+<td>Left-handed layout (Alpha, Settings &amp; Accessibility)</td>
+<td>Off / On</td>
+<td>Off</td>
+<td>Depth bar moves to the right edge, below Pause</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Designer knobs</strong> (data-driven, not hard-coded):</p>
+<table>
+<thead>
+<tr>
+<th>Knob</th>
+<th>Range</th>
+<th>Default</th>
+<th>Too low</th>
+<th>Too high</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>hud_inset</code></td>
+<td>8–20 pt</td>
+<td>12</td>
+<td>Plates touch the screen edge</td>
+<td>Water area shrinks</td>
+</tr>
+<tr>
+<td><code>struggle_fade</code></td>
+<td>0.3–0.8</td>
+<td>0.5</td>
+<td>Bag and depth unreadable mid-struggle</td>
+<td>Struggle not quieter</td>
+</tr>
+<tr>
+<td><code>flyin_time</code></td>
+<td>0.2–0.6 s</td>
+<td>0.4</td>
+<td>Catch not noticed</td>
+<td>Count lags behind the catch</td>
+</tr>
+<tr>
+<td><code>flyin_max</code></td>
+<td>1–5</td>
+<td>3</td>
+<td>Feedback lost on multi-catch</td>
+<td>Sprites cluttering the top</td>
+</tr>
+<tr>
+<td><code>hit_chunk_time</code></td>
+<td>0.3–1.0 s</td>
+<td>0.6</td>
+<td>Loss not seen</td>
+<td>Ring hard to read</td>
+</tr>
+</tbody>
+</table>
+<p><code>touch_min</code> 48, <code>panel_time</code>, <code>large_text</code> and the ring and depth formulas belong to <code>hud-menus.md</code> and are not repeated here.</p>
+<hr />
+<h2 id="acceptance-criteria">Acceptance Criteria<a class="headerlink" href="#acceptance-criteria" title="Permanent link">&para;</a></h2>
+<p>These extend <code>hud-menus.md</code> AC-01 to AC-07 and AC-11 to AC-13, which are not repeated here.</p>
+<ul class="task-list">
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>HUD-AC-01 Safe area:</strong> on 16:9, 19.5:9 and 20:9 Android screens, including one with a punch-hole camera, every plate lies
+  inside the safe area, at least <code>hud_inset</code> from it. Evidence: a screenshot per ratio in <code>production/qa/evidence/</code>.</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>HUD-AC-02 Contexts:</strong> for each of DiveHUD, Struggle, Choice, PauseMenu and Hidden, the visible elements and their opacity
+  match the HUD States table. Evidence: a screenshot per state.</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>HUD-AC-03 Visual budget:</strong> on a 16:9 screen with Large Text on, the four plates cover no more than 7% of the screen in
+  DiveHUD. During a struggle, bag, depth bar and pause render at <code>struggle_fade</code> and the ring at 100%.</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>HUD-AC-04 Touch pass-through:</strong> a drag that starts on the bag, ring or depth plate moves the diver. A tap on Pause opens the
+  pause menu. In Hidden, a tap on Pause does nothing.</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>HUD-AC-05 Colour-independent (accessibility):</strong> in a greyscale screenshot, a tester can tell low oxygen from normal (the
+  triangle), bag full from not full (the pose), and the locked deep layer (hatching and lock).</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>HUD-AC-06 Reduced motion:</strong> with Reduce Motion on, a catch, a hit and low oxygen produce no fly-in, shake or bounce. The
+  count, chunk and triangle still appear.</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>HUD-AC-07 Notification queue:</strong> five catches landing within 0.5 s leave the count exactly +5. No more than <code>flyin_max</code>
+  sprites fly at once.</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>HUD-AC-08 Hit merge:</strong> two hits 0.3 s apart show a single lost chunk that covers both losses.</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>HUD-AC-09 No failure text:</strong> running out of oxygen shows no text on screen; the HUD goes to Hidden.</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>HUD-AC-10 Fades do not stack:</strong> during a struggle with the diver under the bag plate, the bag plate renders at 50%, not 25%.</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>HUD-AC-11 Marks and widest count:</strong> with low oxygen and the winch mark both on, the triangle (bottom-right) and the winch
+  (bottom-left) are fully inside the ring plate and do not overlap the ring or each other. With <code>30/30</code> and Large Text on, the bag
+  text is not clipped and the bag plate does not touch the ring plate.</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>HUD-AC-12 Icon scale:</strong> on 720, 1080 and 1440 px wide screens, the low-oxygen triangle draws at 17.3 pt (±0.1) with whole
+  screen pixels per art pixel, and does not touch the ring.</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>HUD-AC-13 Left-handed layout:</strong> with the setting on, the depth bar sits at the right edge below Pause, inside the safe area
+  and at least <code>hud_inset</code> from it. Bag, ring and pause are in the same place as with the setting off.</li>
+</ul>
+<hr />
+<h2 id="open-questions">Open Questions<a class="headerlink" href="#open-questions" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Question</th>
+<th>Who decides</th>
+<th>When</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>~~Review Claude's decisions.~~ <strong>Resolved 2026-12-17:</strong> the user approved every value Claude proposed from Layout Zones onward</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>No player journey map. Author <code>design/player-journey.md</code> from <code>.claude/docs/templates/player-journey.md</code> to confirm the player's state on entering a dive</td>
+<td>User</td>
+<td>Before Production</td>
+</tr>
+<tr>
+<td>~~No accessibility tier.~~ <strong>Resolved 2026-12-17:</strong> Standard, committed in <code>design/accessibility-requirements.md</code></td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Pause at the top is hard to reach one-handed, yet most dives from ship milestone 2 end through Pause → Return to ship. Keep it, or add a bottom-half gesture? (carried from <code>hud-menus.md</code>)</td>
+<td>User, after AC-14 playtest</td>
+<td>Playtest</td>
+</tr>
+<tr>
+<td>~~Mirror the depth bar for left-handed players?~~ <strong>Resolved 2026-12-17:</strong> yes, committed in <code>design/accessibility-requirements.md</code>; the layout is in Layout Zones. Settings &amp; Accessibility (Alpha) owns the toggle</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>~~UI Toolkit or uGUI?~~ <strong>Resolved:</strong> ADR-0007 uses uGUI + TextMesh Pro. For pass-through (HUD-AC-04), only Pause may be a raycast target; the touch input checks UI hits through <code>IUiHitTest</code> (ADR-0005)</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Should the pause button's touch target grow to 56 pt inside the inset?</td>
+<td>Playtest</td>
+<td>AC-14 playtest</td>
+</tr>
+</tbody>
+</table>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Trở lại mục lục
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Chân trang" >
+        
+          
+          <a href="../interaction-patterns/" class="md-footer__link md-footer__link--prev" aria-label="Trước: Interaction Pattern Library">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Trước
+              </span>
+              <div class="md-ellipsis">
+                Interaction Pattern Library
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../bag-choice/" class="md-footer__link md-footer__link--next" aria-label="Sau: UX Spec: Bag Choice (bag-full panel)">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Sau
+              </span>
+              <div class="md-ellipsis">
+                UX Spec: Bag Choice (bag-full panel)
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.sections", "navigation.top", "navigation.footer", "toc.follow", "search.highlight", "search.suggest", "content.action.edit", "content.code.copy"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u0110\u00e3 sao ch\u00e9p", "clipboard.copy": "Sao ch\u00e9p v\u00e0o b\u1ed9 nh\u1edb t\u1ea1m", "search.result.more.one": "1 t\u1eeb kh\u00e1c trong trang", "search.result.more.other": "# t\u1eeb kh\u00e1c trong trang", "search.result.none": "Kh\u00f4ng t\u00ecm th\u1ea5y t\u00e0i li\u1ec7u li\u00ean quan", "search.result.one": "1 t\u00e0i li\u1ec7u li\u00ean quan", "search.result.other": "# t\u00e0i li\u1ec7u li\u00ean quan", "search.result.placeholder": "Nh\u1eadp \u0111\u1ec3 b\u1eaft \u0111\u1ea7u t\u00ecm ki\u1ebfm", "search.result.term.missing": "Kh\u00f4ng", "select.version": "Ch\u1ecdn phi\u00ean b\u1ea3n"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../../wiki/playground.js"></script>
+      
+    
+  </body>
+</html>
